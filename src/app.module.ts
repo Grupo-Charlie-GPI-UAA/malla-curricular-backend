@@ -1,0 +1,60 @@
+import { Module } from '@nestjs/common';
+import { ConfigModule, ConfigService } from '@nestjs/config';
+import { createObserveModule } from '@nestjs/observe';
+import { TypeOrmModule } from '@nestjs/typeorm';
+import { AppController } from './app.controller';
+import { AppService } from './app.service';
+import { AsignaturasModule } from './asignaturas/asignaturas.module';
+import { AuthModule } from './auth/auth.module';
+import { CarrerasModule } from './carreras/carreras.module';
+import { DatabaseModule } from './database/database.module';
+import { FacultadesModule } from './facultades/facultades.module';
+import { PlanAsignaturasModule } from './plan-asignaturas/plan-asignaturas.module';
+import { PlanesEstudioModule } from './planes-estudio/planes-estudio.module';
+import { RolesModule } from './roles/roles.module';
+import { UsuariosModule } from './usuarios/usuarios.module';
+
+export const { ObserveModule, ObserveInstrument } = createObserveModule();
+
+@Module({
+  imports: [
+    ConfigModule.forRoot({
+      isGlobal: true,
+    }),
+    // Distributed tracing, auto-correlated logs, request/job metrics, error
+    // telemetry, alarms, and more — out of the box. Sign up at https://observe.nestjs.com,
+    // then run `npx @nestjs/observe link` to write your key pair into .env.
+    ObserveModule.forRoot({
+      appKey: process.env.OBSERVE_APP_KEY ?? 'YOUR_APP_KEY',
+      appSecret: process.env.OBSERVE_APP_SECRET ?? 'YOUR_APP_SECRET',
+      serviceId: 'malla-curricular-backend',
+    }),
+    TypeOrmModule.forRootAsync({
+      inject: [ConfigService],
+      useFactory: (configService: ConfigService) => ({
+        type: 'postgres',
+        host: configService.getOrThrow<string>('DB_HOST'),
+        port: Number(configService.get<string>('DB_PORT', '5432')),
+        username: configService.getOrThrow<string>('DB_USERNAME'),
+        password: configService.getOrThrow<string>('DB_PASSWORD'),
+        database: configService.getOrThrow<string>('DB_NAME'),
+        synchronize: true,
+        autoLoadEntities: true,
+        retryAttempts: 2,
+        retryDelay: 1000,
+      }),
+    }),
+    RolesModule,
+    UsuariosModule,
+    AuthModule,
+    FacultadesModule,
+    CarrerasModule,
+    PlanesEstudioModule,
+    AsignaturasModule,
+    PlanAsignaturasModule,
+    DatabaseModule,
+  ],
+  controllers: [AppController],
+  providers: [AppService],
+})
+export class AppModule {}

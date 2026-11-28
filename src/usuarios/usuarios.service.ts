@@ -1,0 +1,164 @@
+import {
+  ConflictException,
+  Injectable,
+  NotFoundException,
+} from '@nestjs/common';
+import { InjectRepository } from '@nestjs/typeorm';
+import * as bcrypt from 'bcryptjs';
+import { Repository } from 'typeorm';
+import { Rol } from '../roles/entities/rol.entity';
+import { CreateUsuarioDto } from './dto/create-usuario.dto';
+import { UpdateUsuarioDto } from './dto/update-usuario.dto';
+import { Usuario } from './entities/usuario.entity';
+
+const SALT_ROUNDS = 10;
+
+@Injectable()
+export class UsuariosService {
+  constructor(
+    @InjectRepository(Usuario)
+    private readonly usuarioRepository: Repository<Usuario>,
+    @InjectRepository(Rol)
+    private readonly rolRepository: Repository<Rol>,
+  ) {}
+
+  async findAll(): Promise<Usuario[]> {
+    return this.usuarioRepository.find({
+      relations: { rol: true },
+      order: { id: 'ASC' },
+    });
+  }
+
+  async findOne(id: number): Promise<Usuario> {
+    const usuario = await this.usuarioRepository.findOne({
+      where: { id },
+      relations: { rol: true },
+    });
+    if (!usuario) {
+      throw new NotFoundException(`Usuario con id ${id} no encontrado`);
+    }
+    return usuario;
+  }
+
+  async findByEmailWithPassword(email: string): Promise<Usuario | null> {
+    return this.usuarioRepository
+      .createQueryBuilder('usuario')
+      .addSelect('usuario.password_hash')
+      .leftJoinAndSelect('usuario.rol', 'rol')
+      .where('LOWER(usuario.email) = LOWER(:email)', { email: email.trim() })
+      .getOne();
+  }
+
+  async create(createUsuarioDto: CreateUsuarioDto): Promise<Usuario> {
+    const email = createUsuarioDto.email.trim().toLowerCase();
+    const ci = createUsuarioDto.ci.trim();
+
+    const [rol, existenteEmail, existenteCi] = await Promise.all([
+      this.rolRepository.findOne({ where: { id: createUsuarioDto.rol_id } }),
+      this.usuarioRepository.findOne({ where: { email } }),
+      this.usuarioRepository.findOne({ where: { ci } }),
+    ]);
+
+    if (!rol) {
+      throw new NotFoundException(
+        `Rol con id ${createUsuarioDto.rol_id} no encontrado`,
+      );
+    }
+    if (existenteEmail) {
+      throw new ConflictException(`Ya existe un usuario con el email "${email}"`);
+    }
+    if (existenteCi) {
+      throw new ConflictException(`Ya existe un usuario con el CI "${ci}"`);
+    }
+
+    const password_hash = await bcrypt.hash(
+      createUsuarioDto.password,
+      SALT_ROUNDS,
+    );
+
+    const usuario = this.usuarioRepository.create({
+      nombre_completo: createUsuarioDto.nombre_completo.trim(),
+      ci,
+      email,
+      password_hash,
+      activo: createUsuarioDto.activo ?? true,
+      rol_id: rol.id,
+      rol,
+    });
+
+    const guardado = await this.usuarioRepository.save(usuario);
+    return this.findOne(guardado.id);
+  }
+
+  async update(
+    id: number,
+    updateUsuarioDto: UpdateUsuarioDto,
+  ): Promise<Usuario> {
+    const usuario = await this.findOne(id);
+
+    if (updateUsuarioDto.email !== undefined) {
+      const email = updateUsuarioDto.email.trim().toLowerCase();
+      if (email !== usuario.email) {
+        const existenteEmail = await this.usuarioRepository.findOne({
+          where: { email },
+        });
+        if (existenteEmail) {
+          throw new ConflictException(
+            `Ya existe un usuario con el email "${email}"`,
+          );
+        }
+      }
+      usuario.email = email;
+    }
+
+    if (updateUsuarioDto.ci !== undefined) {
+      const ci = updateUsuarioDto.ci.trim();
+      if (ci !== usuario.ci) {
+        const existenteCi = await this.usuarioRepository.findOne({
+          where: { ci },
+        });
+        if (existenteCi) {
+          throw new ConflictException(`Ya existe un usuario con el CI "${ci}"`);
+        }
+      }
+      usuario.ci = ci;
+    }
+
+    if (updateUsuarioDto.rol_id !== undefined) {
+      const rol = await this.rolRepository.findOne({
+        where: { id: updateUsuarioDto.rol_id },
+      });
+      if (!rol) {
+        throw new NotFoundException(
+          `Rol con id ${updateUsuarioDto.rol_id} no encontrado`,
+        );
+      }
+      usuario.rol_id = rol.id;
+      usuario.rol = rol;
+    }
+
+    if (updateUsuarioDto.nombre_completo !== undefined) {
+      usuario.nombre_completo = updateUsuarioDto.nombre_completo.trim();
+    }
+
+    if (updateUsuarioDto.activo !== undefined) {
+      usuario.activo = updateUsuarioDto.activo;
+    }
+
+    if (updateUsuarioDto.password !== undefined) {
+      usuario.password_hash = await bcrypt.hash(
+        updateUsuarioDto.password,
+        SALT_ROUNDS,
+      );
+    }
+
+    await this.usuarioRepository.save(usuario);
+    return this.findOne(id);
+  }
+
+  async remove(id: number): Promise<{ message: string; id: number }> {
+    const usuario = await this.findOne(id);
+    await this.usuarioRepository.remove(usuario);
+    return { message: `Usuario con id ${id} eliminado correctamente`, id };
+  }
+}
