@@ -1,0 +1,1400 @@
+{
+  "facultad": "Facultad de Ciencias de la Salud",
+  "carrera": "Odontología",
+  "promocion": 23,
+  "anio_inicio": 2026,
+  "duracion": "5 años",
+  "pensum_materias": [
+    {
+      "codigo_materia": "LMO-106",
+      "codigo_sistema": "1377",
+      "nombre": "COMUNICACIÓN: ORAL Y ESCRITA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MAT-104",
+      "codigo_sistema": "2652",
+      "nombre": "MATEMÁTICAS APLICADAS A LAS CIENCIAS DE LA SALUD",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-110",
+      "codigo_sistema": "3170",
+      "nombre": "INTRODUCCIÓN A LAS TECNOLOGÍAS DE INFORMACIÓN Y LA COMUNICACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODON-80",
+      "codigo_sistema": "3709",
+      "nombre": "ANATOMÍA DENTARIA DESCRIPTIVA (TEORÍA)",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODON-39",
+      "codigo_sistema": "3821",
+      "nombre": "ANATOMÍA CABEZA Y CUELLO",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-501",
+      "codigo_sistema": "5078",
+      "nombre": "SUFICIENCIA EN LENGUA CASTELLANA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-516",
+      "codigo_sistema": "5079",
+      "nombre": "SUFICIENCIA EN INFORMÁTICA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-502",
+      "codigo_sistema": "5080",
+      "nombre": "SUFICIENCIA EN IDIOMA INGLÉS",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODON-12",
+      "codigo_sistema": "2095",
+      "nombre": "ANATOMÍA PATOLÓGICA GENERAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-75"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-75",
+      "codigo_sistema": "3185",
+      "nombre": "HISTOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODON-82",
+      "codigo_sistema": "3711",
+      "nombre": "MICROBIOLOGÍA GENERAL (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODLAB-3",
+      "codigo_sistema": "3712",
+      "nombre": "MICROBIOLOGÍA GENERAL (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODLAB-2",
+      "codigo_sistema": "3714",
+      "nombre": "FÍSICA Y QUÍMICA BIOLÓGICA (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODON-112",
+      "codigo_sistema": "3715",
+      "nombre": "ANATOMÍA DENTARIA FUNCIONAL (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-80",
+        "ODLAB-34"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-33",
+      "codigo_sistema": "3716",
+      "nombre": "ANATOMÍA DENTARIA FUNCIONAL (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-80",
+        "ODLAB-34"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-83",
+      "codigo_sistema": "3717",
+      "nombre": "MICROBIOLOGÍA ODONTOLÓGICA (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-82",
+        "ODLAB-3"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-4",
+      "codigo_sistema": "3718",
+      "nombre": "MICROBIOLOGÍA ODONTOLÓGICA (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-82",
+        "ODLAB-3"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-34",
+      "codigo_sistema": "3823",
+      "nombre": "ANATOMÍA DENTARIA DESCRIPTIVA (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODON-48",
+      "codigo_sistema": "3824",
+      "nombre": "PREVENCIÓN Y ODONTOLOGÍA COMUNITARIA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODON-115",
+      "codigo_sistema": "3852",
+      "nombre": "FÍSICA Y QUÍMICA BIOLÓGICA (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODLAB-56",
+      "codigo_sistema": "4914",
+      "nombre": "ANATOMIA GENERAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MAT-250",
+      "codigo_sistema": "1022",
+      "nombre": "ESTADÍSTICA DESCRIPTIVA E INFERENCIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MAT-104"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-10",
+      "codigo_sistema": "2092",
+      "nombre": "EMBRIOLOGÍA Y GENÉTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODLAB-2",
+        "ODON-115"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-17",
+      "codigo_sistema": "2275",
+      "nombre": "ANATOMÍA PATOLÓGICA BUCAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-12"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-19",
+      "codigo_sistema": "2277",
+      "nombre": "FISIOLOGÍA ESPECIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-71"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-25",
+      "codigo_sistema": "2283",
+      "nombre": "FARMACOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODLAB-2",
+        "ODON-115"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-27",
+      "codigo_sistema": "2285",
+      "nombre": "SEMIOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-71"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-42",
+      "codigo_sistema": "2298",
+      "nombre": "PATOLOGÍA BUCAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-17"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-53",
+      "codigo_sistema": "2307",
+      "nombre": "IMÁGENES DIGITALES (ARCHIVOS, RX, RADIOGRAFÍAS)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-86",
+        "ODLAB-7"
+      ]
+    },
+    {
+      "codigo_materia": "MKT-375",
+      "codigo_sistema": "2629",
+      "nombre": "MARKETING DE SERVICIOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "SOC-175",
+      "codigo_sistema": "2633",
+      "nombre": "METODOLOGÍA DE LA INVESTIGACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODON-71",
+      "codigo_sistema": "3181",
+      "nombre": "FISIOLOGÍA GENERAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODLAB-56"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-84",
+      "codigo_sistema": "3719",
+      "nombre": "MATERIALES DENTALES (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-80",
+        "ODLAB-34"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-5",
+      "codigo_sistema": "3720",
+      "nombre": "MATERIALES DENTALES (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-80",
+        "ODLAB-34"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-85",
+      "codigo_sistema": "3721",
+      "nombre": "OCLUSIÓN I (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-112",
+        "ODLAB-33"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-6",
+      "codigo_sistema": "3722",
+      "nombre": "OCLUSIÓN I (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-112",
+        "ODLAB-33"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-86",
+      "codigo_sistema": "3723",
+      "nombre": "DIAGNÓSTICO POR IMÁGENES (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-80",
+        "ODON-39",
+        "ODLAB-34"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-7",
+      "codigo_sistema": "3724",
+      "nombre": "DIAGNÓSTICO POR IMÁGENES (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-80",
+        "ODON-39",
+        "ODLAB-34"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-87",
+      "codigo_sistema": "3725",
+      "nombre": "OCLUSIÓN II (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-85",
+        "ODLAB-6"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-8",
+      "codigo_sistema": "3726",
+      "nombre": "OCLUSIÓN II (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-85",
+        "ODLAB-6"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-88",
+      "codigo_sistema": "3727",
+      "nombre": "CLÍNICA OPERATORIA I (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-85",
+        "ODLAB-6",
+        "ODON-68",
+        "ODLAB-52"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-89",
+      "codigo_sistema": "3729",
+      "nombre": "PREVENCIÓN Y ODONTOLOGÍA COMUNITARIA III (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-83",
+        "ODLAB-4",
+        "ODON-56"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-90",
+      "codigo_sistema": "3731",
+      "nombre": "CLÍNICA DE PRÓTESIS COMPLETA (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-84",
+        "ODLAB-5"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-11",
+      "codigo_sistema": "3732",
+      "nombre": "CLÍNICA DE PRÓTESIS COMPLETA (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-84",
+        "ODLAB-5"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-91",
+      "codigo_sistema": "3733",
+      "nombre": "CIRUGÍA I (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-86",
+        "ODLAB-7",
+        "ODON-39"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-92",
+      "codigo_sistema": "3735",
+      "nombre": "CLÍNICA DE PRÓTESIS REMOVIBLE (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-90",
+        "ODLAB-11"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-93",
+      "codigo_sistema": "3737",
+      "nombre": "CLÍNICA OPERATORIA II (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-88",
+        "ODLAB-40"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-94",
+      "codigo_sistema": "3739",
+      "nombre": "ENDODONCIA I (PRECLÍNICO) - TEORÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-112",
+        "ODLAB-33",
+        "ODON-68",
+        "ODLAB-52"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-95",
+      "codigo_sistema": "3741",
+      "nombre": "ENDODONCIA II (ANTERIOR Y POSTERIOR) - TEORÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-94",
+        "ODLAB-46"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-16",
+      "codigo_sistema": "3742",
+      "nombre": "ENDODONCIA II (ANTERIOR Y POSTERIOR) - PRÁCTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-94",
+        "ODLAB-46"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-96",
+      "codigo_sistema": "3743",
+      "nombre": "PERIODONCIA I (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-89",
+        "ODON-91",
+        "ODLAB-35",
+        "ODLAB-37"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-17",
+      "codigo_sistema": "3744",
+      "nombre": "PERIODONCIA I (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-89",
+        "ODON-91",
+        "ODLAB-35",
+        "ODLAB-37"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-97",
+      "codigo_sistema": "3745",
+      "nombre": "PERIODONCIA II (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-96",
+        "ODLAB-17"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-98",
+      "codigo_sistema": "3747",
+      "nombre": "REHABILITACIÓN ORAL I (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-93",
+        "ODLAB-41"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-100",
+      "codigo_sistema": "3751",
+      "nombre": "PREVENCIÓN Y ODONTOLOGÍA COMUNITARIA IV (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-89",
+        "ODLAB-35"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-101",
+      "codigo_sistema": "3753",
+      "nombre": "REHABILITACIÓN ORAL II (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-98",
+        "ODLAB-43"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-102",
+      "codigo_sistema": "3755",
+      "nombre": "CIRUGÍA II (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-91",
+        "ODLAB-37"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-103",
+      "codigo_sistema": "3757",
+      "nombre": "IMPLANTES (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-102",
+        "ODLAB-38"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-104",
+      "codigo_sistema": "3759",
+      "nombre": "ORTODONCIA I (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-87",
+        "ODLAB-8"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-25",
+      "codigo_sistema": "3760",
+      "nombre": "ORTODONCIA I (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-87",
+        "ODLAB-8"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-26",
+      "codigo_sistema": "3762",
+      "nombre": "REHABILITACIÓN ORAL III (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-101",
+        "ODLAB-44"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-106",
+      "codigo_sistema": "3763",
+      "nombre": "ORTODONCIA II (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-104",
+        "ODLAB-25"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-27",
+      "codigo_sistema": "3764",
+      "nombre": "ORTODONCIA II (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-104",
+        "ODLAB-25"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-110",
+      "codigo_sistema": "3771",
+      "nombre": "ODONTO-PEDIATRÍA I (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-88",
+        "ODLAB-40"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-111",
+      "codigo_sistema": "3773",
+      "nombre": "ODONTO-PEDIATRÍA II (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-110"
+      ]
+    },
+    {
+      "codigo_materia": "LMO-98",
+      "codigo_sistema": "3822",
+      "nombre": "INGLÉS TÉCNICO PARA ODONTOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODON-56",
+      "codigo_sistema": "3825",
+      "nombre": "PREVENCIÓN Y ODONTOLOGÍA COMUNITARIA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-48"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-35",
+      "codigo_sistema": "3826",
+      "nombre": "PREVENCIÓN Y ODONTOLOGÍA COMUNITARIA III (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-83",
+        "ODLAB-4",
+        "ODON-56"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-36",
+      "codigo_sistema": "3827",
+      "nombre": "PREVENCIÓN Y ODONTOLOGÍA COMUNITARIA IV (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-89",
+        "ODLAB-35"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-60",
+      "codigo_sistema": "3828",
+      "nombre": "PREVENCIÓN Y ODONTOLOGÍA COMUNITARIA V",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-100",
+        "ODLAB-36"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-37",
+      "codigo_sistema": "3829",
+      "nombre": "CIRUGÍA I (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "ODON-86",
+        "ODLAB-7",
+        "ODON-39"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-38",
+      "codigo_sistema": "3830",
+      "nombre": "CIRUGÍA II (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-91",
+        "ODLAB-37"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-39",
+      "codigo_sistema": "3831",
+      "nombre": "CLÍNICA DE PRÓTESIS REMOVIBLE (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-90",
+        "ODLAB-11"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-40",
+      "codigo_sistema": "3832",
+      "nombre": "CLÍNICA OPERATORIA I (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "ODON-85",
+        "ODLAB-6",
+        "ODON-68",
+        "ODLAB-52"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-41",
+      "codigo_sistema": "3833",
+      "nombre": "CLÍNICA OPERATORIA II (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "ODON-88",
+        "ODLAB-40"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-62",
+      "codigo_sistema": "3834",
+      "nombre": "CLÍNICA OPERATORIA III (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-93",
+        "ODLAB-41"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-42",
+      "codigo_sistema": "3835",
+      "nombre": "CLÍNICA OPERATORIA III (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-93",
+        "ODLAB-41"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-43",
+      "codigo_sistema": "3836",
+      "nombre": "REHABILITACIÓN ORAL I (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "ODON-93",
+        "ODLAB-41"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-44",
+      "codigo_sistema": "3837",
+      "nombre": "REHABILITACIÓN ORAL II (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "ODON-98",
+        "ODLAB-43"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-63",
+      "codigo_sistema": "3838",
+      "nombre": "REHABILITACIÓN ORAL III (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-101",
+        "ODLAB-44"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-45",
+      "codigo_sistema": "3840",
+      "nombre": "PERIODONCIA II (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-96",
+        "ODLAB-17"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-46",
+      "codigo_sistema": "3841",
+      "nombre": "ENDODONCIA I (PRECLÍNICO) - PRÁCTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "ODON-112",
+        "ODLAB-33",
+        "ODON-68",
+        "ODLAB-52"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-65",
+      "codigo_sistema": "3842",
+      "nombre": "ENDODONCIA III (MOLARES) - TEORÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-95",
+        "ODLAB-16"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-47",
+      "codigo_sistema": "3843",
+      "nombre": "ENDODONCIA III (MOLARES) - PRÁCTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-95",
+        "ODLAB-16"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-66",
+      "codigo_sistema": "3844",
+      "nombre": "ENDODONCIA IV (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-65",
+        "ODLAB-47"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-48",
+      "codigo_sistema": "3845",
+      "nombre": "ENDODONCIA IV (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-65",
+        "ODLAB-47"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-49",
+      "codigo_sistema": "3846",
+      "nombre": "ODONTO-PEDIATRIA I (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-88",
+        "ODLAB-40"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-50",
+      "codigo_sistema": "3847",
+      "nombre": "ODONTO-PEDIATRIA II (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-110",
+        "ODLAB-49"
+      ]
+    },
+    {
+      "codigo_materia": "LMO-99",
+      "codigo_sistema": "3848",
+      "nombre": "LENGUA GUARANÍ PARA ODONTOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODON-68",
+      "codigo_sistema": "3850",
+      "nombre": "OPERATORIA DENTAL PRECLÍNICA Y BIOMATERIALES (TEORÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "ODON-80",
+        "ODON-112",
+        "ODLAB-33",
+        "ODLAB-34"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-52",
+      "codigo_sistema": "3851",
+      "nombre": "OPERATORIA DENTAL PRECLÍNICA Y BIOMATERIALES (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-80",
+        "ODON-112",
+        "ODLAB-33",
+        "ODLAB-34"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-69",
+      "codigo_sistema": "3853",
+      "nombre": "ODONTOLOGÍA LEGAL Y EJERCICIO PROFESIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-19",
+        "ODON-39"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-70",
+      "codigo_sistema": "3854",
+      "nombre": "ODONTOLOGÍA GERIÁTRICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-42",
+        "ODON-90"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-51",
+      "codigo_sistema": "3855",
+      "nombre": "IMPLANTES (PRÁCTICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODON-102",
+        "ODLAB-38"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-113",
+      "codigo_sistema": "3856",
+      "nombre": "DISFUNCIÓN CRÁNEO MANDIBULAR",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-87",
+        "ODLAB-8"
+      ]
+    },
+    {
+      "codigo_materia": "ODON-116",
+      "codigo_sistema": "4064",
+      "nombre": "CLÍNICA INTEGRADA (Teoría)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODLAB-26",
+        "ODON-63",
+        "ODON-65",
+        "ODLAB-47"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-53",
+      "codigo_sistema": "4065",
+      "nombre": "CLÍNICA INTEGRADA (PRÁCTICA) Módulo Sin Materia Asignada                                                    0     0       0",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "ODLAB-26",
+        "ODON-63",
+        "ODON-65",
+        "ODLAB-47"
+      ]
+    },
+    {
+      "codigo_materia": "ODLAB-54",
+      "codigo_sistema": "4893",
+      "nombre": "PASANTÍA CLÍNICA SUPERVISADA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Grado Académico",
+      "creditos_presenciales": 7,
+      "practica_asistida": 0,
+      "creditos_totales": 7,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODLAB-55",
+      "codigo_sistema": "4894",
+      "nombre": "PASANTÍA CLÍNICA SUPERVISADA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Grado Académico",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-100",
+      "codigo_sistema": "382",
+      "nombre": "PSICOLOGÍA GENERAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-122",
+      "codigo_sistema": "2314",
+      "nombre": "PATOLOGÍA DEL LENGUAJE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODON-64",
+      "codigo_sistema": "2613",
+      "nombre": "PATOLOGÍA MÉDICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-27"
+      ]
+    }
+  ],
+  "resumen_creditos": {
+    "formacion_general": {
+      "presenciales": 22,
+      "practica_asistida": 6,
+      "total": 28
+    },
+    "especificas_obligatorias": {
+      "presenciales": 393,
+      "practica_asistida": 0,
+      "total": 393
+    },
+    "especificas_electivas_establecidas": {
+      "presenciales": 8,
+      "practica_asistida": 0,
+      "total": 8
+    },
+    "creditos_carrera_establecidos": 429,
+    "creditos_carga_usuario": 427
+  }
+}

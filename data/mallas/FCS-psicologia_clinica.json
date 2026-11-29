@@ -1,0 +1,692 @@
+{
+  "facultad": "Facultad de Ciencias de la Salud",
+  "carrera": "Psicología Clínica",
+  "promocion": 21,
+  "anio_inicio": 2026,
+  "duracion": "5 años",
+  "pensum_materias": [
+    {
+      "codigo_materia": "NEUR-100",
+      "codigo_sistema": "382",
+      "nombre": "PSICOLOGÍA GENERAL",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-106",
+      "codigo_sistema": "1377",
+      "nombre": "COMUNICACIÓN: ORAL Y ESCRITA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-114",
+      "codigo_sistema": "2108",
+      "nombre": "BASES BIOLÓGICAS DE LA ACTIVIDAD PSÍQUICA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MAT-104",
+      "codigo_sistema": "2652",
+      "nombre": "MATEMÁTICAS APLICADAS A LAS CIENCIAS DE LA SALUD",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-110",
+      "codigo_sistema": "3170",
+      "nombre": "INTRODUCCIÓN A LAS TECNOLOGÍAS DE INFORMACIÓN Y LA COMUNICACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-501",
+      "codigo_sistema": "5078",
+      "nombre": "SUFICIENCIA EN LENGUA CASTELLANA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-516",
+      "codigo_sistema": "5079",
+      "nombre": "SUFICIENCIA EN INFORMÁTICA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-502",
+      "codigo_sistema": "5080",
+      "nombre": "SUFICIENCIA EN IDIOMA INGLÉS",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-250",
+      "codigo_sistema": "1562",
+      "nombre": "PSICOLOGÍA DEL DESARROLLO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-230",
+      "codigo_sistema": "2612",
+      "nombre": "NEUROANATOMÍA FUNCIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-115",
+      "codigo_sistema": "2653",
+      "nombre": "PSICOSOCIOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-145",
+      "codigo_sistema": "2985",
+      "nombre": "PSICOLOGÍA DEL APRENDIZAJE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-171",
+      "codigo_sistema": "4779",
+      "nombre": "HISTORIA DE LA PSICOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-300",
+      "codigo_sistema": "1564",
+      "nombre": "PSICOLOGÍA DE LA PERSONALIDAD",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-205",
+      "codigo_sistema": "2109",
+      "nombre": "PSICOMETRÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-410",
+      "codigo_sistema": "2172",
+      "nombre": "TRASTORNOS DEL APRENDIZAJE ESCOLAR Y ESTUDIO DE CASOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-407"
+      ]
+    },
+    {
+      "codigo_materia": "NEUR-155",
+      "codigo_sistema": "2618",
+      "nombre": "ANÁLISIS EXPERIMENTAL DE LA CONDUCTA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "SOC-300",
+      "codigo_sistema": "2771",
+      "nombre": "TALLER DE METODOLOGÍA DE LA INVESTIGACIÓN EN CIENCIAS DEL COMPORTAMIENTO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-204",
+      "codigo_sistema": "2773",
+      "nombre": "PSICOFISIOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-207",
+      "codigo_sistema": "2775",
+      "nombre": "PSICOPATOLOGÍA I (PSICOSEMIOLOGÍA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-302",
+      "codigo_sistema": "2777",
+      "nombre": "NEUROPSICOLOGÍA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-304",
+      "codigo_sistema": "2779",
+      "nombre": "PSICOPATOLOGÍA II (PSICOLOGÍA CLÍNICA)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-207"
+      ]
+    },
+    {
+      "codigo_materia": "NEUR-306",
+      "codigo_sistema": "2781",
+      "nombre": "DIAGNOSTICO PSICOMÉTRICO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-205"
+      ]
+    },
+    {
+      "codigo_materia": "NEUR-307",
+      "codigo_sistema": "2782",
+      "nombre": "EVALUACIÓN DE LA PERSONALIDAD",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-309",
+      "codigo_sistema": "2784",
+      "nombre": "FUNDAMENTOS DE PSICOTERAPIA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-407",
+      "codigo_sistema": "2791",
+      "nombre": "NEUROPSICOLOGÍA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-302"
+      ]
+    },
+    {
+      "codigo_materia": "NEUR-406",
+      "codigo_sistema": "2792",
+      "nombre": "EVALUACIÓN CLÍNICA INFANTIL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-411",
+      "codigo_sistema": "2795",
+      "nombre": "INTERVENCIÓN EN PROBLEMAS DE FAMILIA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-309"
+      ]
+    },
+    {
+      "codigo_materia": "NEUR-418",
+      "codigo_sistema": "2798",
+      "nombre": "PSICOPATOLOGÍA, EVALUACIÓN Y TRATAMIENTO DE LOS TRASTORNOS DE ANSIEDAD Y ÁNIMO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-304"
+      ]
+    },
+    {
+      "codigo_materia": "NEUR-414",
+      "codigo_sistema": "2849",
+      "nombre": "PSICOPATOLOGÍA, EVALUACIÓN Y TRATAMIENTO DE LAS ADICCIONES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-304"
+      ]
+    },
+    {
+      "codigo_materia": "NEUR-419",
+      "codigo_sistema": "2850",
+      "nombre": "PSICOPATOLOGÍA Y TRATAMIENTO DE LOS TRASTORNOS DE PERSONALIDAD",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-304"
+      ]
+    },
+    {
+      "codigo_materia": "MAT-130",
+      "codigo_sistema": "3173",
+      "nombre": "PSICOESTADÍSTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MAT-104"
+      ]
+    },
+    {
+      "codigo_materia": "LMO-304",
+      "codigo_sistema": "4405",
+      "nombre": "LENGUA GUARANÍ",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-101",
+      "codigo_sistema": "4430",
+      "nombre": "INGLÉS TÉCNICO EN CIENCIAS DE LA SALUD",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-253",
+      "codigo_sistema": "4778",
+      "nombre": "FILOSOFIA Y EPISTEMOLOGIA DE LA MENTE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-172",
+      "codigo_sistema": "4780",
+      "nombre": "ETICA Y DEONTOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-337",
+      "codigo_sistema": "4781",
+      "nombre": "PSICOLOGÍA FORENSE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-336",
+      "codigo_sistema": "4782",
+      "nombre": "ESPECIALIDADES DE LA PSICOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-252",
+      "codigo_sistema": "4783",
+      "nombre": "ANALISIS DE LA CONDUCTA SOCIAL Y PROBLEMAS PSICOSOCIALES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-173",
+      "codigo_sistema": "4784",
+      "nombre": "PSICOHIGIENE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-331",
+      "codigo_sistema": "4785",
+      "nombre": "TÉCNICAS DE PSICODIAGNÓSTICO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-335",
+      "codigo_sistema": "4786",
+      "nombre": "INTERVENCIÓN EN CRISIS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-251",
+      "codigo_sistema": "4787",
+      "nombre": "METODOLOGÍA DEL TRABAJO INTELECTUAL EN PSICOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-333",
+      "codigo_sistema": "4788",
+      "nombre": "REALIDAD NACIONAL Y REGIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-338",
+      "codigo_sistema": "4789",
+      "nombre": "DISEÑO DE PROYECTOS EN EVALUACIÓN E INTERVENCIÓN PSICOLÓGICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-332",
+      "codigo_sistema": "4790",
+      "nombre": "TEORÍA COGNITIVO-CONDUCTUAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-339",
+      "codigo_sistema": "4791",
+      "nombre": "PSICOPATOLOGÍA Y PSICOTERAPIA INFANTO - JUVENIL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEULAB-10",
+      "codigo_sistema": "4989",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA EN PSICOLOGÍA CLÍNICA Módulo Sin Materia Asignada                                                0     0       0",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 16,
+      "creditos_totales": 24,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-508",
+      "codigo_sistema": "5135",
+      "nombre": "TRABAJO DE GRADO EN PSICOLOGÍA CLÍNICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Grado Académico",
+      "creditos_presenciales": 4,
+      "practica_asistida": 13,
+      "creditos_totales": 17,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-150",
+      "codigo_sistema": "2766",
+      "nombre": "PSICOLINGÜÍSTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-301",
+      "codigo_sistema": "2776",
+      "nombre": "PSICOFARMACOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-308",
+      "codigo_sistema": "2783",
+      "nombre": "ESTRATEGIAS DE INTERVENCIÓN PSICOLÓGICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-408",
+      "codigo_sistema": "2793",
+      "nombre": "TRASTORNOS DEL DESARROLLO PSICOMOTOR",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-409",
+      "codigo_sistema": "2794",
+      "nombre": "PSICOTERAPIA DE GRUPOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-309"
+      ]
+    },
+    {
+      "codigo_materia": "NEUR-412",
+      "codigo_sistema": "2796",
+      "nombre": "EVALUACIÓN E INTERVENCIÓN EN LOS DESÓRDENES DEL DESARROLLO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-302"
+      ]
+    },
+    {
+      "codigo_materia": "NEUR-415",
+      "codigo_sistema": "2799",
+      "nombre": "INTERVENCIÓN EN PROBLEMAS SEXUALES Y DE PAREJA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-411"
+      ]
+    },
+    {
+      "codigo_materia": "NEUR-417",
+      "codigo_sistema": "2801",
+      "nombre": "CONSTRUCCIÓN DE INSTRUMENTOS DE EVALUACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-205"
+      ]
+    },
+    {
+      "codigo_materia": "NEUR-445",
+      "codigo_sistema": "4795",
+      "nombre": "PATOLOGÍA DEL LENGUAJE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    }
+  ],
+  "resumen_creditos": {
+    "formacion_general": {
+      "presenciales": 20,
+      "practica_asistida": 6,
+      "total": 26
+    },
+    "especificas_obligatorias": {
+      "presenciales": 164,
+      "practica_asistida": 29,
+      "total": 193
+    },
+    "especificas_electivas_establecidas": {
+      "presenciales": 26,
+      "practica_asistida": 0,
+      "total": 26
+    },
+    "creditos_carrera_establecidos": 245,
+    "creditos_carga_usuario": 247
+  }
+}

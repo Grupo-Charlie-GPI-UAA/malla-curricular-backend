@@ -1,0 +1,876 @@
+{
+  "facultad": "Facultad de Ciencias de la Salud",
+  "carrera": "Nutrición",
+  "promocion": 20,
+  "anio_inicio": 2026,
+  "duracion": "4,5 años (4 años y un semestre)",
+  "pensum_materias": [
+    {
+      "codigo_materia": "LMO-106",
+      "codigo_sistema": "1377",
+      "nombre": "COMUNICACIÓN: ORAL Y ESCRITA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-110",
+      "codigo_sistema": "3170",
+      "nombre": "INTRODUCCIÓN A LAS TECNOLOGÍAS DE INFORMACIÓN Y LA COMUNICACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "QUIM-101",
+      "codigo_sistema": "3240",
+      "nombre": "QUÍMICA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MAT-146",
+      "codigo_sistema": "4175",
+      "nombre": "MATEMÁTICA APLICADA PARA CIENCIAS DE LA SALUD",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ODON-117",
+      "codigo_sistema": "4176",
+      "nombre": "ANATOMÍA GENERAL",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "BIOL-201",
+      "codigo_sistema": "4177",
+      "nombre": "BIOLOGÍA CELULAR",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-501",
+      "codigo_sistema": "5078",
+      "nombre": "SUFICIENCIA EN LENGUA CASTELLANA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-516",
+      "codigo_sistema": "5079",
+      "nombre": "SUFICIENCIA EN INFORMÁTICA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-502",
+      "codigo_sistema": "5080",
+      "nombre": "SUFICIENCIA EN IDIOMA INGLÉS",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NUT-205",
+      "codigo_sistema": "4183",
+      "nombre": "NUTRICIÓN I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-117"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-206",
+      "codigo_sistema": "4184",
+      "nombre": "NUTRICIÓN Y SALUD PÚBLICA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NUT-207",
+      "codigo_sistema": "4185",
+      "nombre": "INTRODUCCIÓN A LA NUTRICIÓN DEPORTIVA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NUT-411",
+      "codigo_sistema": "4212",
+      "nombre": "HISTOLOGÍA Y NUTRICIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-117"
+      ]
+    },
+    {
+      "codigo_materia": "QUIM-204",
+      "codigo_sistema": "4213",
+      "nombre": "BIOQUÍMICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "QUIM-101"
+      ]
+    },
+    {
+      "codigo_materia": "LMO-8",
+      "codigo_sistema": "1172",
+      "nombre": "FUNDAMENTOS DEL IDIOMA INGLÉS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "SOC-170",
+      "codigo_sistema": "2312",
+      "nombre": "METODOLOGÍA DE LA INVESTIGACIÓN I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "SOC-190",
+      "codigo_sistema": "2313",
+      "nombre": "METODOLOGÍA DE LA INVESTIGACIÓN II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "SOC-170"
+      ]
+    },
+    {
+      "codigo_materia": "FISI-200",
+      "codigo_sistema": "3041",
+      "nombre": "FISIOLOGÍA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ODON-117",
+        "QUIM-204"
+      ]
+    },
+    {
+      "codigo_materia": "FISI-300",
+      "codigo_sistema": "3043",
+      "nombre": "FISIOPATOLOGÍA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "FISI-204"
+      ]
+    },
+    {
+      "codigo_materia": "BIOL-202",
+      "codigo_sistema": "4178",
+      "nombre": "MICROBIOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "BIOL-201"
+      ]
+    },
+    {
+      "codigo_materia": "FISI-204",
+      "codigo_sistema": "4179",
+      "nombre": "FISIOLOGÍA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "FISI-200"
+      ]
+    },
+    {
+      "codigo_materia": "FISI-302",
+      "codigo_sistema": "4180",
+      "nombre": "FISIOPATOLOGÍA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "FISI-300"
+      ]
+    },
+    {
+      "codigo_materia": "MAT-248",
+      "codigo_sistema": "4181",
+      "nombre": "INTRODUCCIÓN A LA BIOESTADÍSTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MAT-146"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-208",
+      "codigo_sistema": "4186",
+      "nombre": "NUTRICIÓN II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-205"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-209",
+      "codigo_sistema": "4187",
+      "nombre": "NUTRICIÓN Y SALUD PÚBLICA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-206"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-210",
+      "codigo_sistema": "4188",
+      "nombre": "SANEAMIENTO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NUT-211",
+      "codigo_sistema": "4189",
+      "nombre": "NUTRICIÓN DEPORTIVA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-207"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-212",
+      "codigo_sistema": "4190",
+      "nombre": "EVALUACIÓN NUTRICIONAL I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "FISI-200",
+        "NUT-208"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-213",
+      "codigo_sistema": "4191",
+      "nombre": "NUTRICIÓN III",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-208"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-214",
+      "codigo_sistema": "4192",
+      "nombre": "TÉCNICA DIETÉTICA Y CULINARIA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "QUIM-206"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-215",
+      "codigo_sistema": "4193",
+      "nombre": "LEGISLACIÓN ALIMENTARIA Y AMBIENTAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "QUIM-206"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-305",
+      "codigo_sistema": "4194",
+      "nombre": "EVALUACIÓN NUTRICIONAL II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-212"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-306",
+      "codigo_sistema": "4195",
+      "nombre": "NUTRICIÓN DEPORTIVA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-211"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-307",
+      "codigo_sistema": "4196",
+      "nombre": "TÉCNICA DIETÉTICA Y CULINARIA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-214"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-308",
+      "codigo_sistema": "4197",
+      "nombre": "ADMINISTRACIÓN Y ECONOMÍA DE SERVICIOS DE ALIMENTOS I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-214",
+        "NUT-215"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-309",
+      "codigo_sistema": "4198",
+      "nombre": "EVALUACIÓN NUTRICIONAL III",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-305"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-311",
+      "codigo_sistema": "4200",
+      "nombre": "ADMINISTRACIÓN Y ECONOMÍA DE SERVICIOS DE ALIMENTOS II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-308"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-313",
+      "codigo_sistema": "4202",
+      "nombre": "DIETOTERAPIA DEL ADULTO I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "FISI-300",
+        "NUT-305",
+        "NUT-307"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-314",
+      "codigo_sistema": "4203",
+      "nombre": "DIETOTERAPIA DEL ADULTO II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-313"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-315",
+      "codigo_sistema": "4204",
+      "nombre": "PSICOPATOLOGÍA NUTRICIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-314"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-317",
+      "codigo_sistema": "4206",
+      "nombre": "EDUCACIÓN NUTRICIONAL I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-313"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-318",
+      "codigo_sistema": "4207",
+      "nombre": "DIETOTERAPIA DEL ADULTO III",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-314"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-407",
+      "codigo_sistema": "4208",
+      "nombre": "EDUCACIÓN NUTRICIONAL II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-317"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-408",
+      "codigo_sistema": "4209",
+      "nombre": "DIETOTERAPIA PEDIÁTRICA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-213",
+        "NUT-416"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-410",
+      "codigo_sistema": "4211",
+      "nombre": "DIETOTERAPIA PEDIÁTRICA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-408"
+      ]
+    },
+    {
+      "codigo_materia": "QUIM-206",
+      "codigo_sistema": "4215",
+      "nombre": "BROMATOLOGÍA Y TECNOLOGÍA DE ALIMENTOS I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "QUIM-207",
+      "codigo_sistema": "4216",
+      "nombre": "BROMATOLOGÍA Y TECNOLOGÍA DE ALIMENTOS II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "QUIM-206"
+      ]
+    },
+    {
+      "codigo_materia": "QUIM-209",
+      "codigo_sistema": "4218",
+      "nombre": "FARMACOLOGÍA EN NUTRICIÓN I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "FISI-302"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-416",
+      "codigo_sistema": "4221",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA - SALUD PÚBLICA (2)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "NUT-420"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-418",
+      "codigo_sistema": "4223",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA - CLÍNICA ADULTOS (1)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "NUT-314"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-412",
+      "codigo_sistema": "4224",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA - CLÍNICA ADULTOS (2)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "NUT-418"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-413",
+      "codigo_sistema": "4225",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA - CLÍNICA PEDIATRIA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "NUT-408"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-419",
+      "codigo_sistema": "4271",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA - CLÍNICA EMBARAZADAS, ADULTO MAYOR",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "NUT-318"
+      ]
+    },
+    {
+      "codigo_materia": "LMO-304",
+      "codigo_sistema": "4405",
+      "nombre": "LENGUA GUARANÍ",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NUT-420",
+      "codigo_sistema": "4406",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA - SALUD PÚBLICA (1)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "NUT-209"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-421",
+      "codigo_sistema": "4407",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA - SERVICIO DE ALIMENTOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": [
+        "NUT-311"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-505",
+      "codigo_sistema": "5127",
+      "nombre": "EXTENSIÓN EN NUTRICIÓN I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Extensión Universitaria",
+      "creditos_presenciales": 1,
+      "practica_asistida": 0,
+      "creditos_totales": 1,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NUT-506",
+      "codigo_sistema": "5128",
+      "nombre": "EXTENSIÓN EN NUTRICIÓN II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Extensión Universitaria",
+      "creditos_presenciales": 1,
+      "practica_asistida": 0,
+      "creditos_totales": 1,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NUT-504",
+      "codigo_sistema": "5102",
+      "nombre": "TRABAJO DE GRADO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Grado Académico",
+      "creditos_presenciales": 4,
+      "practica_asistida": 23,
+      "creditos_totales": 27,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "FIL-292",
+      "codigo_sistema": "2081",
+      "nombre": "ÉTICA SOCIAL Y PROFESIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NUT-204",
+      "codigo_sistema": "4182",
+      "nombre": "ALIMENTACIÓN Y CULTURA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-204",
+      "codigo_sistema": "4228",
+      "nombre": "TALLER DE LECTURA Y REDACCIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "LMO-106"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-216",
+      "codigo_sistema": "4229",
+      "nombre": "GASTRONOMÍA SALUDABLE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-307"
+      ]
+    },
+    {
+      "codigo_materia": "MKT-210",
+      "codigo_sistema": "4230",
+      "nombre": "MARKETING NUTRICIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-308",
+        "NUT-311"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-217",
+      "codigo_sistema": "4231",
+      "nombre": "EMPRENDIMIENTOS GASTRONÓMICOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-308",
+        "NUT-311"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-319",
+      "codigo_sistema": "4361",
+      "nombre": "SEGURIDAD ALIMENTARIA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-208"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-321",
+      "codigo_sistema": "4363",
+      "nombre": "SERVICIO DE ALIMENTACIÓN COLECTIVA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NUT-213"
+      ]
+    },
+    {
+      "codigo_materia": "NUT-322",
+      "codigo_sistema": "5077",
+      "nombre": "MICROBIOTA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    }
+  ],
+  "resumen_creditos": {
+    "formacion_general": {
+      "presenciales": 24,
+      "practica_asistida": 6,
+      "total": 30
+    },
+    "especificas_obligatorias": {
+      "presenciales": 216,
+      "practica_asistida": 23,
+      "total": 239
+    },
+    "especificas_electivas_establecidas": {
+      "presenciales": 14,
+      "practica_asistida": 0,
+      "total": 14
+    },
+    "creditos_carrera_establecidos": 283,
+    "creditos_carga_usuario": 301
+  }
+}

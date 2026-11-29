@@ -1,0 +1,576 @@
+{
+  "facultad": "Facultad de Ciencias Jurídicas, Políticas y Sociales",
+  "carrera": "Relaciones Internacionales",
+  "promocion": 4,
+  "anio_inicio": 2026,
+  "duracion": "5 años",
+  "pensum_materias": [
+    {
+      "codigo_materia": "FIL-120",
+      "codigo_sistema": "1001",
+      "nombre": "FUNDAMENTOS DE ÉTICA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MAT-110",
+      "codigo_sistema": "1370",
+      "nombre": "MATEMÁTICA APLICADA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-106",
+      "codigo_sistema": "1377",
+      "nombre": "COMUNICACIÓN: ORAL Y ESCRITA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "RRII-100",
+      "codigo_sistema": "2995",
+      "nombre": "INTRODUCCIÓN A LAS RELACIONES INTERNACIONALES",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-110",
+      "codigo_sistema": "3170",
+      "nombre": "INTRODUCCIÓN A LAS TECNOLOGÍAS DE INFORMACIÓN Y LA COMUNICACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-501",
+      "codigo_sistema": "5078",
+      "nombre": "SUFICIENCIA EN LENGUA CASTELLANA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-516",
+      "codigo_sistema": "5079",
+      "nombre": "SUFICIENCIA EN INFORMÁTICA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-502",
+      "codigo_sistema": "5080",
+      "nombre": "SUFICIENCIA EN IDIOMA INGLÉS",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "SOC-161",
+      "codigo_sistema": "2608",
+      "nombre": "METODOLOGÍA DE LA INVESTIGACIÓN SOCIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ECON-150",
+      "codigo_sistema": "69",
+      "nombre": "INTRODUCCIÓN A LA ECONOMÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "RRPP-220",
+      "codigo_sistema": "1039",
+      "nombre": "CEREMONIAL Y PROTOCOLO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "SOC-100",
+      "codigo_sistema": "390",
+      "nombre": "SOCIOLOGÍA GENERAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "SOC-161"
+      ]
+    },
+    {
+      "codigo_materia": "LMO-200",
+      "codigo_sistema": "3018",
+      "nombre": "INGLÉS I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-130",
+      "codigo_sistema": "2997",
+      "nombre": "INTRODUCCIÓN AL DERECHO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "RRII-110",
+      "codigo_sistema": "2996",
+      "nombre": "HISTORIA CONTEMPORÁNEA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-231",
+      "codigo_sistema": "1670",
+      "nombre": "FUNDAMENTOS DEL DERECHO POLÍTICO: LAS CIENCIAS POLÍTICAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-130"
+      ]
+    },
+    {
+      "codigo_materia": "RRII-0501",
+      "codigo_sistema": "5055",
+      "nombre": "GEOGRAFÍA POLÍTICA Y ECONÓMICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-304",
+      "codigo_sistema": "4405",
+      "nombre": "LENGUA GUARANÍ",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-300",
+      "codigo_sistema": "3019",
+      "nombre": "INGLÉS II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "LMO-200"
+      ]
+    },
+    {
+      "codigo_materia": "RRII-0505",
+      "codigo_sistema": "5059",
+      "nombre": "TEORÍA Y PRÁCTICA DIPLOMÁTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CIN-150",
+      "codigo_sistema": "1018",
+      "nombre": "FUNDAMENTOS DEL COMERCIO INTERNACIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "RRII-0508",
+      "codigo_sistema": "5062",
+      "nombre": "HISTORIA CONTEMPORÁNEA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "RRII-110"
+      ]
+    },
+    {
+      "codigo_materia": "COM-190",
+      "codigo_sistema": "1280",
+      "nombre": "HISTORIA DE LA CULTURA PARAGUAYA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "COM-210",
+      "codigo_sistema": "3015",
+      "nombre": "TALLER DE ORATORIA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "RRII-140",
+      "codigo_sistema": "3020",
+      "nombre": "TEORÍA DE LAS RELACIONES INTERNACIONALES I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "RRII-100",
+        "RRII-120"
+      ]
+    },
+    {
+      "codigo_materia": "RRII-0503",
+      "codigo_sistema": "5057",
+      "nombre": "SISTEMÁTICA DE LA POLÍTICA INTERNACIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ECON-320",
+      "codigo_sistema": "291",
+      "nombre": "ECONOMÍA INTERNACIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ECON-150"
+      ]
+    },
+    {
+      "codigo_materia": "RRII-0512",
+      "codigo_sistema": "5066",
+      "nombre": "RELACIONES INTERNACIONALES EN EL MERCOSUR Y AMÉRICA LATINA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "FIL-0200",
+      "codigo_sistema": "3017",
+      "nombre": "FILOSOFÍA SOCIAL Y POLÍTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "FIL-120",
+        "SOC-100"
+      ]
+    },
+    {
+      "codigo_materia": "RRII-0504",
+      "codigo_sistema": "5058",
+      "nombre": "SISTEMAS POLÍTICOS COMPARADOS I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "RRII-0503"
+      ]
+    },
+    {
+      "codigo_materia": "RRII-0506",
+      "codigo_sistema": "5060",
+      "nombre": "POLÍTICA EXTERIOR PARAGUAYA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "RRII-0503"
+      ]
+    },
+    {
+      "codigo_materia": "CIN-0380",
+      "codigo_sistema": "180",
+      "nombre": "NEGOCIACIONES COMERCIALES INTERNACIONALES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-490",
+      "codigo_sistema": "373",
+      "nombre": "DERECHO INTERNACIONAL PÚBLICO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-130"
+      ]
+    },
+    {
+      "codigo_materia": "COM-410",
+      "codigo_sistema": "3016",
+      "nombre": "TALLER DE ORATORIA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "COM-210"
+      ]
+    },
+    {
+      "codigo_materia": "DER-481",
+      "codigo_sistema": "1676",
+      "nombre": "DERECHO INTERNACIONAL PRIVADO: APLICACIÓN DE LAS LEYES EXTRANJERAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-130"
+      ]
+    },
+    {
+      "codigo_materia": "RRII-0510",
+      "codigo_sistema": "5064",
+      "nombre": "POLÍTICA INTERNACIONAL CONTEMPORÁNEA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-231"
+      ]
+    },
+    {
+      "codigo_materia": "RRII-0509",
+      "codigo_sistema": "5063",
+      "nombre": "REALIDAD SOCIAL Y ECONÓMICA EN PARAGUAY",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "RRII-0513",
+      "codigo_sistema": "5067",
+      "nombre": "SISTEMAS POLÍTICOS COMPARADOS II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "RRII-0504"
+      ]
+    },
+    {
+      "codigo_materia": "RRII-0502",
+      "codigo_sistema": "5056",
+      "nombre": "TEORÍA DE LAS RELACIONES INTERNACIONALES II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "RRII-140"
+      ]
+    },
+    {
+      "codigo_materia": "RRII-0511",
+      "codigo_sistema": "5065",
+      "nombre": "POLÍTICAS EXTERIORES COMPARADAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "RRII-0503",
+        "RRII-0510"
+      ]
+    },
+    {
+      "codigo_materia": "RRII-500",
+      "codigo_sistema": "3034",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA: RELACIONES INTERNACIONALES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 4,
+      "creditos_totales": 8,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "RRII-0514",
+      "codigo_sistema": "5068",
+      "nombre": "TRABAJO DE GRADO: RELACIONES INTERNACIONALES",
+      "categoria": "Grado Académico",
+      "subcategoria": "Grado Académico",
+      "creditos_presenciales": 4,
+      "practica_asistida": 6,
+      "creditos_totales": 10,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CIN-360",
+      "codigo_sistema": "1086",
+      "nombre": "INTEGRACIÓN COMERCIAL INTERNACIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ECON-320"
+      ]
+    },
+    {
+      "codigo_materia": "LMO-310",
+      "codigo_sistema": "3036",
+      "nombre": "FRANCÉS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-0132",
+      "codigo_sistema": "3528",
+      "nombre": "TEORÍA DEL ESTADO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CIN-0280",
+      "codigo_sistema": "1085",
+      "nombre": "LEGISLACIÓN ADUANERA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    }
+  ],
+  "resumen_creditos": {
+    "formacion_general": {
+      "presenciales": 18,
+      "practica_asistida": 6,
+      "total": 24
+    },
+    "especificas_obligatorias": {
+      "presenciales": 134,
+      "practica_asistida": 10,
+      "total": 144
+    },
+    "grado_academico": {
+      "presenciales": 4,
+      "practica_asistida": 6,
+      "total": 10
+    },
+    "electivas": {
+      "presenciales": 16,
+      "practica_asistida": 0,
+      "total": 16
+    },
+    "creditos_totales": 184,
+    "carga_horaria_total": 2760
+  }
+}

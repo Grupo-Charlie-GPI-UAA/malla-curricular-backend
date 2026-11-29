@@ -1,0 +1,923 @@
+{
+  "facultad": "Facultad de Ciencias Jurídicas, Políticas y Sociales",
+  "carrera": "Derecho",
+  "promocion": 34,
+  "anio_inicio": 2026,
+  "duracion": "5 años",
+  "pensum_materias": [
+    {
+      "codigo_materia": "LMO-106",
+      "codigo_sistema": "1377",
+      "nombre": "COMUNICACIÓN: ORAL Y ESCRITA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-110",
+      "codigo_sistema": "3170",
+      "nombre": "INTRODUCCIÓN A LAS TECNOLOGÍAS DE INFORMACIÓN Y LA COMUNICACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-151",
+      "codigo_sistema": "3523",
+      "nombre": "DERECHO ROMANO I",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-102",
+      "codigo_sistema": "3524",
+      "nombre": "INTRODUCCIÓN A LAS CIENCIAS JURÍDICAS I",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-501",
+      "codigo_sistema": "5078",
+      "nombre": "SUFICIENCIA EN LENGUA CASTELLANA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-516",
+      "codigo_sistema": "5079",
+      "nombre": "SUFICIENCIA EN INFORMÁTICA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-502",
+      "codigo_sistema": "5080",
+      "nombre": "SUFICIENCIA EN IDIOMA INGLÉS",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-221",
+      "codigo_sistema": "350",
+      "nombre": "DERECHO PENAL I: PARTE GENERAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-401"
+      ]
+    },
+    {
+      "codigo_materia": "DER-490",
+      "codigo_sistema": "373",
+      "nombre": "DERECHO INTERNACIONAL PÚBLICO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-380",
+      "codigo_sistema": "526",
+      "nombre": "DERECHO TRIBUTARIO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-370"
+      ]
+    },
+    {
+      "codigo_materia": "DER-420",
+      "codigo_sistema": "527",
+      "nombre": "DERECHO FINANCIERO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-427"
+      ]
+    },
+    {
+      "codigo_materia": "FIL-120",
+      "codigo_sistema": "1001",
+      "nombre": "FUNDAMENTOS DE ÉTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-340",
+      "codigo_sistema": "1068",
+      "nombre": "DERECHO LABORAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-270",
+      "codigo_sistema": "1091",
+      "nombre": "INTRODUCCIÓN AL DERECHO ADMINISTRATIVO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-370",
+      "codigo_sistema": "1098",
+      "nombre": "DERECHO ADMINISTRATIVO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-270"
+      ]
+    },
+    {
+      "codigo_materia": "DER-400",
+      "codigo_sistema": "1099",
+      "nombre": "DERECHO CIVIL: CONTRATOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-310"
+      ]
+    },
+    {
+      "codigo_materia": "DER-470",
+      "codigo_sistema": "1103",
+      "nombre": "DERECHO PROCESAL: LABORAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-340"
+      ]
+    },
+    {
+      "codigo_materia": "DER-440",
+      "codigo_sistema": "1133",
+      "nombre": "MEDICINA LEGAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-520",
+      "codigo_sistema": "1134",
+      "nombre": "DERECHO MARÍTIMO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-530",
+      "codigo_sistema": "1135",
+      "nombre": "DERECHO AERONÁUTICO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-485",
+      "codigo_sistema": "1328",
+      "nombre": "DERECHO DE LA INTEGRACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-490"
+      ]
+    },
+    {
+      "codigo_materia": "DER-545",
+      "codigo_sistema": "1384",
+      "nombre": "QUIEBRAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-310",
+      "codigo_sistema": "1673",
+      "nombre": "DERECHO CIVIL. OBLIGACIONES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-311"
+      ]
+    },
+    {
+      "codigo_materia": "DER-481",
+      "codigo_sistema": "1676",
+      "nombre": "DERECHO INTERNACIONAL PRIVADO: APLICACIÓN DE LEYES EXTRANJERAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-505",
+      "codigo_sistema": "1677",
+      "nombre": "FILOSOFÍA DEL DERECHO: PENSAMIENTOS FILOSÓFICOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "SOC-161",
+      "codigo_sistema": "2608",
+      "nombre": "METODOLOGÍA DE LA INVESTIGACIÓN SOCIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-401",
+      "codigo_sistema": "3190",
+      "nombre": "CRIMINOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-190",
+      "codigo_sistema": "3526",
+      "nombre": "DERECHOS HUMANOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-110",
+      "codigo_sistema": "3527",
+      "nombre": "SOCIOLOGÍA JURÍDICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-132",
+      "codigo_sistema": "3528",
+      "nombre": "TEORÍA DEL ESTADO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-222",
+      "codigo_sistema": "3544",
+      "nombre": "DERECHO PENAL II: PARTE ESPECIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-221"
+      ]
+    },
+    {
+      "codigo_materia": "DER-235",
+      "codigo_sistema": "3546",
+      "nombre": "DERECHO ELECTORAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-252",
+      "codigo_sistema": "3548",
+      "nombre": "DERECHO CIVIL: REALES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-151"
+      ]
+    },
+    {
+      "codigo_materia": "DER-259",
+      "codigo_sistema": "3549",
+      "nombre": "DERECHO MERCANTIL I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-352",
+      "codigo_sistema": "3552",
+      "nombre": "DERECHO CIVIL: SUCESIONES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-400"
+      ]
+    },
+    {
+      "codigo_materia": "DER-355",
+      "codigo_sistema": "3553",
+      "nombre": "DERECHO PROCESAL: CIVIL I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-311"
+      ]
+    },
+    {
+      "codigo_materia": "DER-359",
+      "codigo_sistema": "3554",
+      "nombre": "DERECHO MERCANTIL II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-259"
+      ]
+    },
+    {
+      "codigo_materia": "DER-366",
+      "codigo_sistema": "3555",
+      "nombre": "DERECHO PROCESAL PENAL I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-222"
+      ]
+    },
+    {
+      "codigo_materia": "DER-385",
+      "codigo_sistema": "3557",
+      "nombre": "DERECHO DE LA NIÑEZ Y LA ADOLESCENCIA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-203"
+      ]
+    },
+    {
+      "codigo_materia": "DER-455",
+      "codigo_sistema": "3562",
+      "nombre": "DERECHO PROCESAL: CIVIL II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-355"
+      ]
+    },
+    {
+      "codigo_materia": "DER-466",
+      "codigo_sistema": "3563",
+      "nombre": "DERECHO PROCESAL PENAL II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-366"
+      ]
+    },
+    {
+      "codigo_materia": "DER-542",
+      "codigo_sistema": "3569",
+      "nombre": "TÉCNICA JURÍDICA I: TRAMITACIÓN DE JUICIOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-352",
+        "DER-455"
+      ]
+    },
+    {
+      "codigo_materia": "DER-552",
+      "codigo_sistema": "3570",
+      "nombre": "TÉCNICA JURÍDICA II: CONSULTORIO JURÍDICO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-542"
+      ]
+    },
+    {
+      "codigo_materia": "LMO-111",
+      "codigo_sistema": "3572",
+      "nombre": "GUARANÍ PARA ABOGADOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-112",
+      "codigo_sistema": "3573",
+      "nombre": "INGLÉS PARA ABOGADOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-203",
+      "codigo_sistema": "3619",
+      "nombre": "DERECHO CIVIL: PERSONAS Y FAMILIA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-151"
+      ]
+    },
+    {
+      "codigo_materia": "DER-233",
+      "codigo_sistema": "3620",
+      "nombre": "DERECHO CONSTITUCIONAL: EL RÉGIMEN CONSTITUCIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-132"
+      ]
+    },
+    {
+      "codigo_materia": "DER-103",
+      "codigo_sistema": "3668",
+      "nombre": "DEONTOLOGÍA JURÍDICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-210",
+      "codigo_sistema": "3669",
+      "nombre": "DERECHO AGRARIO Y AMBIENTAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-242",
+      "codigo_sistema": "3684",
+      "nombre": "LÓGICA JURÍDICA: EL RAZONAMIENTO JURÍDICO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-253",
+      "codigo_sistema": "3685",
+      "nombre": "DERECHO ROMANO II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-151"
+      ]
+    },
+    {
+      "codigo_materia": "DER-204",
+      "codigo_sistema": "3686",
+      "nombre": "INTRODUCCIÓN A LAS CIENCIAS JURÍDICAS II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-102"
+      ]
+    },
+    {
+      "codigo_materia": "DER-479",
+      "codigo_sistema": "3687",
+      "nombre": "DERECHOS INTELECTUALES Y DE LA PROPIEDAD INDUSTRIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-427",
+      "codigo_sistema": "3688",
+      "nombre": "DERECHO ECONÓMICO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-516",
+      "codigo_sistema": "3689",
+      "nombre": "TÉCNICAS DE LITIGACIÓN ADVERSARIAL: JUICIO ORAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "DER-466"
+      ]
+    },
+    {
+      "codigo_materia": "DER-619",
+      "codigo_sistema": "3690",
+      "nombre": "ANÁLISIS DE JURISPRUDENCIA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "DER-455",
+        "DER-466"
+      ]
+    },
+    {
+      "codigo_materia": "DER-311",
+      "codigo_sistema": "4146",
+      "nombre": "DERECHO CIVIL: HECHOS Y ACTOS JURÍDICOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-252"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-150",
+      "codigo_sistema": "1007",
+      "nombre": "CONTABILIDAD FINANCIERA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-192",
+      "codigo_sistema": "1056",
+      "nombre": "PRÁCTICA CONTABLE DE SOCIEDADES",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": [
+        "CONT-150"
+      ]
+    },
+    {
+      "codigo_materia": "DER-575",
+      "codigo_sistema": "2907",
+      "nombre": "DERECHO ADUANERO",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-600",
+      "codigo_sistema": "3571",
+      "nombre": "DERECHO INFORMÁTICO",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-602",
+      "codigo_sistema": "3578",
+      "nombre": "DERECHO COOPERATIVO",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-203"
+      ]
+    },
+    {
+      "codigo_materia": "DER-610",
+      "codigo_sistema": "3582",
+      "nombre": "DERECHO PENAL ECONÓMICO",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-222"
+      ]
+    },
+    {
+      "codigo_materia": "DER-622",
+      "codigo_sistema": "3592",
+      "nombre": "DERECHO NOTARIAL Y REGISTRAL",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-630",
+      "codigo_sistema": "3595",
+      "nombre": "HISTORIA DIPLOMÁTICA DEL PARAGUAY",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-397",
+      "codigo_sistema": "3691",
+      "nombre": "DERECHO DEL CONSUMIDOR",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-482",
+      "codigo_sistema": "3692",
+      "nombre": "DERECHO PENITENCIARIO",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-484",
+      "codigo_sistema": "3694",
+      "nombre": "PSICOLOGÍA CRIMINAL",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-401"
+      ]
+    },
+    {
+      "codigo_materia": "DER-488",
+      "codigo_sistema": "3695",
+      "nombre": "DERECHO DE LAS ASOCIACIONES",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-203"
+      ]
+    },
+    {
+      "codigo_materia": "DER-489",
+      "codigo_sistema": "3696",
+      "nombre": "DERECHO DEPORTIVO",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-400"
+      ]
+    },
+    {
+      "codigo_materia": "DER-491",
+      "codigo_sistema": "3697",
+      "nombre": "DERECHO DE SEGUROS",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-400"
+      ]
+    },
+    {
+      "codigo_materia": "DER-493",
+      "codigo_sistema": "3699",
+      "nombre": "DERECHO BANCARIO",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "DER-400"
+      ]
+    },
+    {
+      "codigo_materia": "DER-497",
+      "codigo_sistema": "3701",
+      "nombre": "ORATORIA JURÍDICA",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-502",
+      "codigo_sistema": "3705",
+      "nombre": "MÉTODOS ALTERNATIVOS DE SOLUCIÓN DE CONFLICTOS",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-312",
+      "codigo_sistema": "4147",
+      "nombre": "DERECHO DIPLOMÁTICO Y CONSULAR",
+      "categoria": "Electivas",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    }
+  ],
+  "resumen_creditos": {
+    "formacion_general": {
+      "presenciales": 16,
+      "practica_asistida": 6,
+      "total": 22
+    },
+    "especificas_obligatorias": {
+      "presenciales": 176,
+      "practica_asistida": 0,
+      "total": 176
+    },
+    "especificas_electivas_establecidas": {
+      "presenciales": 12,
+      "practica_asistida": 0,
+      "total": 12
+    },
+    "creditos_carrera_establecidos": 210,
+    "creditos_carga_usuario": 264
+  }
+}

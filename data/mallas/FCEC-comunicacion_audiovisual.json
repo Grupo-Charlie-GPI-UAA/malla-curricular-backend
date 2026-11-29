@@ -1,0 +1,1063 @@
+{
+  "facultad": "Facultad de Ciencias de la Educación y la Comunicación",
+  "carrera": "Comunicación Audiovisual",
+  "promocion": 24,
+  "anio_inicio": 2026,
+  "pensum_materias": [
+    {
+      "codigo_materia": "SOC-100",
+      "codigo_sistema": "390",
+      "nombre": "SOCIOLOGÍA GENERAL",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-106",
+      "codigo_sistema": "1377",
+      "nombre": "COMUNICACIÓN: ORAL Y ESCRITA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-110",
+      "codigo_sistema": "3170",
+      "nombre": "INTRODUCCIÓN A LAS TECNOLOGÍAS DE INFORMACIÓN Y LA COMUNICACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "COM-104",
+      "codigo_sistema": "4690",
+      "nombre": "HISTORIA DE LA COMUNICACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-501",
+      "codigo_sistema": "5078",
+      "nombre": "SUFICIENCIA EN LENGUA CASTELLANA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-516",
+      "codigo_sistema": "5079",
+      "nombre": "SUFICIENCIA EN INFORMÁTICA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-502",
+      "codigo_sistema": "5080",
+      "nombre": "SUFICIENCIA EN IDIOMA INGLÉS",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-330",
+      "codigo_sistema": "391",
+      "nombre": "LENGUA GUARANÍ",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CAUD-235",
+      "codigo_sistema": "1283",
+      "nombre": "TEORÍA DE LA IMAGEN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CPER-300",
+      "codigo_sistema": "1290",
+      "nombre": "DERECHO A LA COMUNICACIÓN Y A LA INFORMACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CAUD-310",
+      "codigo_sistema": "1297",
+      "nombre": "TEORÍA Y TÉCNICA DE LA PRODUCCIÓN AUDIOVISUAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CLAB-180",
+      "codigo_sistema": "2568",
+      "nombre": "SISTEMAS GRÁFICOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "SOC-161",
+      "codigo_sistema": "2608",
+      "nombre": "METODOLOGÍA DE LA INVESTIGACIÓN SOCIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-200",
+      "codigo_sistema": "3018",
+      "nombre": "INGLÉS I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-300",
+      "codigo_sistema": "3019",
+      "nombre": "INGLÉS II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "LMO-200"
+      ]
+    },
+    {
+      "codigo_materia": "CLAB-215",
+      "codigo_sistema": "3192",
+      "nombre": "TALLER DE FOTOGRAFÍA DIGITAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CAUD-235"
+      ]
+    },
+    {
+      "codigo_materia": "CPER-205",
+      "codigo_sistema": "3248",
+      "nombre": "LOS MEDIOS DE COMUNICACIÓN EN INTERNET",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "COM-202",
+      "codigo_sistema": "3531",
+      "nombre": "TEORÍA DE LA COMUNICACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-303",
+      "codigo_sistema": "3585",
+      "nombre": "INGLÉS III",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "LMO-300"
+      ]
+    },
+    {
+      "codigo_materia": "COM-481",
+      "codigo_sistema": "3616",
+      "nombre": "TALLER DE GUIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "LMO-106"
+      ]
+    },
+    {
+      "codigo_materia": "CAUD-366",
+      "codigo_sistema": "3618",
+      "nombre": "DIRECCIÓN Y REALIZACIÓN DE TELEVISIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CLAB-333"
+      ]
+    },
+    {
+      "codigo_materia": "CLAB-131",
+      "codigo_sistema": "4380",
+      "nombre": "TALLER DE DISEÑO GRÁFICO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CPER-202",
+      "codigo_sistema": "4385",
+      "nombre": "ÉTICA Y DEONTOLOGÍA PROFESIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "COM-315",
+      "codigo_sistema": "4388",
+      "nombre": "REALIDAD SOCIAL DEL PARAGUAY",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CAUD-367",
+      "codigo_sistema": "4391",
+      "nombre": "ESCENOGRAFÍA Y VESTUARIO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "COM-317",
+      "codigo_sistema": "4398",
+      "nombre": "HISTORIA DEL PENSAMIENTO POLÍTICO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "FIL-125",
+      "codigo_sistema": "4691",
+      "nombre": "FILOSOFÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "COM-130",
+      "codigo_sistema": "4692",
+      "nombre": "TÉCNICAS DE REDACCIÓN Y ELOCUCIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "LMO-106"
+      ]
+    },
+    {
+      "codigo_materia": "CAUD-406",
+      "codigo_sistema": "4693",
+      "nombre": "CINE Y LITERATURA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CLAB-421",
+      "codigo_sistema": "4695",
+      "nombre": "EDICIÓN Y MONTAJE DE VIDEO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "COM-301",
+      "codigo_sistema": "4697",
+      "nombre": "EMPRESAS DE COMUNICACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CAUD-593",
+      "codigo_sistema": "4703",
+      "nombre": "HISTORIA DEL TEATRO Y LA REPRESENTACIÓN ESCÉNICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-115",
+      "codigo_sistema": "4704",
+      "nombre": "LENGUA ESPAÑOLA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "LMO-106"
+      ]
+    },
+    {
+      "codigo_materia": "COM-215",
+      "codigo_sistema": "4705",
+      "nombre": "LITERATURA UNIVERSAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CAUD-555",
+      "codigo_sistema": "4706",
+      "nombre": "CINEMATOGRAFÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CLAB-240",
+      "codigo_sistema": "4707",
+      "nombre": "ANIMACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CLAB-420",
+      "codigo_sistema": "4708",
+      "nombre": "PRODUCCIÓN DE CINE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "COM-302",
+      "codigo_sistema": "4709",
+      "nombre": "GUION DE FICCIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "COM-481"
+      ]
+    },
+    {
+      "codigo_materia": "COM-407",
+      "codigo_sistema": "4710",
+      "nombre": "COMUNICACIÓN PUBLICITARIA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CLAB-423",
+      "codigo_sistema": "4715",
+      "nombre": "DIRECCIÓN CINEMATOGRÁFICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CLAB-333"
+      ]
+    },
+    {
+      "codigo_materia": "ECON-411",
+      "codigo_sistema": "4716",
+      "nombre": "FUNDAMENTOS DE ECONOMÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CLAB-333",
+      "codigo_sistema": "4898",
+      "nombre": "TALLER DE CAMARA E ILUMINACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CLAB-334",
+      "codigo_sistema": "4899",
+      "nombre": "EDICIÓN DE SONIDO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CLAB-352",
+      "codigo_sistema": "4900",
+      "nombre": "TALLER DE AUDIOVISUALES I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "CLAB-333"
+      ]
+    },
+    {
+      "codigo_materia": "CLAB-353",
+      "codigo_sistema": "4901",
+      "nombre": "TALLER DE AUDIOVISUALES II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "CLAB-352"
+      ]
+    },
+    {
+      "codigo_materia": "CLAB-402",
+      "codigo_sistema": "4903",
+      "nombre": "PRODUCCIÓN DE TELEVISIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "COM-492",
+      "codigo_sistema": "4904",
+      "nombre": "TALLER DE METODOLOGÍA DE LA INVESTIGACIÓN SOCIAL - COMUNICACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CAUD-594",
+      "codigo_sistema": "5129",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA DE COMUNICACIÓN AUDIOVISUAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 6,
+      "creditos_totales": 8,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CAUD-595",
+      "codigo_sistema": "5130",
+      "nombre": "TRABAJO FINAL DE GRADO: COMUNICACIÓN AUDIOVISUAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Trabajo de Grado",
+      "creditos_presenciales": 4,
+      "practica_asistida": 6,
+      "creditos_totales": 10,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CAUD-407",
+      "codigo_sistema": "4711",
+      "nombre": "PROGRAMAS DE ENTRETENIMIENTO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CLAB-424",
+      "codigo_sistema": "4712",
+      "nombre": "ANIMACIÓN 3D",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CLAB-425",
+      "codigo_sistema": "4713",
+      "nombre": "EFECTOS VISUALES Y RETOQUE DE COLOR",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    }
+  ],
+  "malla_secuencia": [
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "CAUD-235",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "SOC-100",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "LMO-106",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "INFO-110",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "COM-104",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "LMO-115",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "SOC-161",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "CLAB-215",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "COM-130",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "COM-202",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "FIL-125",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "CLAB-131",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "CPER-300",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "COM-317",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "COM-215",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "COM-481",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "CLAB-333",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "CLAB-421",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "CAUD-367",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "COM-301",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "LMO-200",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "LMO-330",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "COM-315",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "CLAB-334",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "LMO-300",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "CPER-202",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "COM-302",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "CLAB-352",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "CAUD-366",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "CAUD-593",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "LMO-303",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "CPER-205",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "CLAB-353",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CAUD-555",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 4"
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CLAB-180",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "COM-407",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CLAB-240",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CAUD-310",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CAUD-406",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CLAB-420",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CLAB-423",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CLAB-402",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "ECON-411",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "LMO-501",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "INFO-516",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "LMO-502",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 4"
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": "COM-492",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": "CAUD-594",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2031,
+      "codigo_materia": "CAUD-595",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    }
+  ]
+}

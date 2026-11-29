@@ -1,0 +1,643 @@
+{
+  "facultad": "Facultad de Ciencias de la Salud",
+  "carrera": "Psicopedagogía",
+  "promocion": null,
+  "anio_inicio": 2026,
+  "duracion": "5 años",
+  "pensum_materias": [
+    {
+      "codigo_materia": "NEUR-100",
+      "codigo_sistema": "",
+      "nombre": "PSICOLOGÍA GENERAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-114",
+      "codigo_sistema": "",
+      "nombre": "BASES BIOLÓGICAS DE LA ACTIVIDAD PSÍQUICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-110",
+      "codigo_sistema": "",
+      "nombre": "INTRODUCCIÓN A LAS TECNOLOGÍAS DE INFORMACIÓN Y LA COMUNICACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-230",
+      "codigo_sistema": "",
+      "nombre": "NEUROANATOMÍA FUNCIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-106",
+      "codigo_sistema": "",
+      "nombre": "COMUNICACIÓN: ORAL Y ESCRITA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-250",
+      "codigo_sistema": "",
+      "nombre": "PSICOLOGÍA DEL DESARROLLO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-115",
+      "codigo_sistema": "",
+      "nombre": "PSICOSOCIOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-302",
+      "codigo_sistema": "",
+      "nombre": "NEUROPSICOLOGÍA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-230"
+      ]
+    },
+    {
+      "codigo_materia": "EDU-156",
+      "codigo_sistema": "",
+      "nombre": "PSICOPEDAGOGÍA E INSTRUMENTACIÓN DIDÁCTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MAT-104",
+      "codigo_sistema": "",
+      "nombre": "MATEMÁTICAS APLICADAS A LAS CIENCIAS DE LA SALUD",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-150",
+      "codigo_sistema": "",
+      "nombre": "PSICOLINGÜÍSTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MAT-130",
+      "codigo_sistema": "",
+      "nombre": "PSICOESTADÍSTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MAT-104"
+      ]
+    },
+    {
+      "codigo_materia": "NEUR-145",
+      "codigo_sistema": "",
+      "nombre": "PSICOLOGÍA DEL APRENDIZAJE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-183",
+      "codigo_sistema": "",
+      "nombre": "ANÁLISIS Y EVALUACIÓN CURRICULAR",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-407",
+      "codigo_sistema": "",
+      "nombre": "NEUROPSICOLOGÍA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-302"
+      ]
+    },
+    {
+      "codigo_materia": "NEUR-211",
+      "codigo_sistema": "",
+      "nombre": "DESARROLLO DE LA LECTURA Y ESCRITURA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-304",
+      "codigo_sistema": "",
+      "nombre": "LENGUA GUARANÍ",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-172",
+      "codigo_sistema": "",
+      "nombre": "ÉTICA Y DEONTOLOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-240",
+      "codigo_sistema": "",
+      "nombre": "PSICOPATOLOGÍA CLÍNICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-205",
+      "codigo_sistema": "",
+      "nombre": "PSICOMETRÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MAT-130"
+      ]
+    },
+    {
+      "codigo_materia": "PSP-N01",
+      "codigo_sistema": "",
+      "nombre": "CLÍNICA DE LOS TRASTORNOS DEL APRENDIZAJE I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-407"
+      ]
+    },
+    {
+      "codigo_materia": "PSP-N02",
+      "codigo_sistema": "",
+      "nombre": "NEUROPSICOLOGÍA DEL CÁLCULO Y PENSAMIENTO LÓGICO-MATEMÁTICO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-101",
+      "codigo_sistema": "",
+      "nombre": "INGLÉS TÉCNICO EN CIENCIAS DE LA SALUD",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-122",
+      "codigo_sistema": "",
+      "nombre": "PATOLOGÍA DEL LENGUAJE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-407"
+      ]
+    },
+    {
+      "codigo_materia": "PSP-N03",
+      "codigo_sistema": "",
+      "nombre": "EVALUACIÓN CLÍNICA PSICOPEDAGOGÍA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-205"
+      ]
+    },
+    {
+      "codigo_materia": "PSP-N04",
+      "codigo_sistema": "",
+      "nombre": "CLÍNICA DE LOS TRASTORNOS DEL APRENDIZAJE II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "PSP-N01"
+      ]
+    },
+    {
+      "codigo_materia": "NEUR-124",
+      "codigo_sistema": "",
+      "nombre": "REHABILITACIÓN COGNITIVA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-407"
+      ]
+    },
+    {
+      "codigo_materia": "PSP-N05",
+      "codigo_sistema": "",
+      "nombre": "PSICOMOTRICIDAD EN PSICOPEDAGOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSP-N06",
+      "codigo_sistema": "",
+      "nombre": "INTERVENCIÓN CONDUCTUAL Y FAMILIAR",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "NEUR-207"
+      ]
+    },
+    {
+      "codigo_materia": "PSP-N07",
+      "codigo_sistema": "",
+      "nombre": "EDUCACIÓN EMOCIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSP-EXT1",
+      "codigo_sistema": "",
+      "nombre": "EXTENSIÓN UNIVERSITARIA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Extensión Universitaria",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSP-N08",
+      "codigo_sistema": "",
+      "nombre": "PSICOPEDAGOGÍA SOCIAL Y LABORAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSP-N09",
+      "codigo_sistema": "",
+      "nombre": "EVALUACIÓN CLÍNICA PSICOPEDAGOGÍA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "PSP-N03"
+      ]
+    },
+    {
+      "codigo_materia": "PSP-N10",
+      "codigo_sistema": "",
+      "nombre": "INTERVENCIÓN PSICOPEDAGÓGICA EN TRASTORNOS DEL ESPECTRO AUTISTA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSP-N11",
+      "codigo_sistema": "",
+      "nombre": "INTERVENCIÓN PSICOPEDAGÓGICA EN TRASTORNOS SENSORIALES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-320",
+      "codigo_sistema": "",
+      "nombre": "ELABORACIÓN DE PROGRAMAS Y MATERIALES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "PSP-N04"
+      ]
+    },
+    {
+      "codigo_materia": "PSP-N12",
+      "codigo_sistema": "",
+      "nombre": "PSICOPEDAGOGÍA DE LA DIVERSIDAD",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSP-EXT2",
+      "codigo_sistema": "",
+      "nombre": "EXTENSIÓN UNIVERSITARIA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Extensión Universitaria",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSP-N13",
+      "codigo_sistema": "",
+      "nombre": "INTERVENCIÓN PSICOPEDAGÓGICA EN EL ADULTO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSP-N14",
+      "codigo_sistema": "",
+      "nombre": "REHABILITACIÓN PSICOPEDAGÓGICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "PSP-N09"
+      ]
+    },
+    {
+      "codigo_materia": "PSP-N15",
+      "codigo_sistema": "",
+      "nombre": "PSICOPEDAGOGÍA Y EDUCACIÓN BILINGÜE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "NEUR-330",
+      "codigo_sistema": "",
+      "nombre": "ADECUACIONES CURRICULARES EN PROBLEMAS DE APRENDIZAJE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSP-N16",
+      "codigo_sistema": "",
+      "nombre": "PRÁCTICA PSICOPEDAGÓGICA EMPRESARIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "PSP-N08"
+      ]
+    },
+    {
+      "codigo_materia": "PSP-N17",
+      "codigo_sistema": "",
+      "nombre": "INTERVENCIÓN PSICOPEDAGÓGICA EN DÉFICIT INTELECTUAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSP-N18",
+      "codigo_sistema": "",
+      "nombre": "PSICOPEDAGOGÍA DE LA ORIENTACIÓN VOCACIONAL Y PROFESIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "SOC-300",
+      "codigo_sistema": "",
+      "nombre": "TALLER DE METODOLOGÍA DE LA INVESTIGACIÓN EN CIENCIAS DEL COMPORTAMIENTO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSP-N19",
+      "codigo_sistema": "",
+      "nombre": "PRÁCTICA PSICOPEDAGÓGICA EDUCACIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 16,
+      "practica_asistida": 0,
+      "creditos_totales": 16,
+      "prerrequisitos": [
+        "NEUR-330"
+      ]
+    },
+    {
+      "codigo_materia": "PSP-N20",
+      "codigo_sistema": "",
+      "nombre": "ESTRATEGIAS LÚDICAS EN LA INTERVENCIÓN PSICOPEDAGÓGICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSP-N21",
+      "codigo_sistema": "",
+      "nombre": "EMPRENDEDURISMO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSP-N22",
+      "codigo_sistema": "",
+      "nombre": "METODOLOGÍA DEL TRABAJO INTELECTUAL EN PSICOPEDAGOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSP-N23",
+      "codigo_sistema": "",
+      "nombre": "SALUD PÚBLICA EN PSICOPEDAGOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSP-N24",
+      "codigo_sistema": "",
+      "nombre": "PRÁCTICA PSICOPEDAGÓGICA CLÍNICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 16,
+      "practica_asistida": 0,
+      "creditos_totales": 16,
+      "prerrequisitos": [
+        "PSP-N14"
+      ]
+    },
+    {
+      "codigo_materia": "PSP-N25",
+      "codigo_sistema": "",
+      "nombre": "TRABAJO DE GRADO EN PSICOPEDAGOGÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Grado Académico",
+      "creditos_presenciales": 21,
+      "practica_asistida": 0,
+      "creditos_totales": 21,
+      "prerrequisitos": []
+    }
+  ],
+  "resumen_creditos": {
+    "formacion_general": {
+      "presenciales": 8,
+      "practica_asistida": 0,
+      "total": 8
+    },
+    "especificas_obligatorias": {
+      "presenciales": 215,
+      "practica_asistida": 0,
+      "total": 215
+    },
+    "especificas_electivas_establecidas": {
+      "presenciales": 22,
+      "practica_asistida": 0,
+      "total": 22
+    },
+    "creditos_carrera_establecidos": 245,
+    "creditos_carga_usuario": 245
+  }
+}

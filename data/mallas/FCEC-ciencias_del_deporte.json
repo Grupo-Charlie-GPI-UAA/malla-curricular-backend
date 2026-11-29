@@ -1,0 +1,977 @@
+{
+  "facultad": "Facultad de Ciencias de la Educación y la Comunicación",
+  "carrera": "Ciencias del Deporte",
+  "promocion": 32,
+  "anio_inicio": 2026,
+  "pensum_materias": [
+    {
+      "codigo_materia": "EDU-180",
+      "codigo_sistema": "384",
+      "nombre": "FILOSOFÍA DE LA EDUCACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-330",
+      "codigo_sistema": "391",
+      "nombre": "LENGUA GUARANÍ",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-106",
+      "codigo_sistema": "1377",
+      "nombre": "COMUNICACIÓN: ORAL Y ESCRITA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-142",
+      "codigo_sistema": "2231",
+      "nombre": "CURRICULUM Y PLANIFICACIÓN CURRICULAR",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-110",
+      "codigo_sistema": "3170",
+      "nombre": "INTRODUCCIÓN A LAS TECNOLOGÍAS DE INFORMACIÓN Y LA COMUNICACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-114",
+      "codigo_sistema": "4439",
+      "nombre": "PEDAGOGÍA Y DIDÁCTICA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "SOC-103",
+      "codigo_sistema": "4470",
+      "nombre": "SOCIOLOGÍA DE LA EDUCACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-121",
+      "codigo_sistema": "4933",
+      "nombre": "PSICOLOGÍA EDUCACIONAL Y DEPORTIVA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-501",
+      "codigo_sistema": "5078",
+      "nombre": "SUFICIENCIA EN LENGUA CASTELLANA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-516",
+      "codigo_sistema": "5079",
+      "nombre": "SUFICIENCIA EN INFORMÁTICA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-502",
+      "codigo_sistema": "5080",
+      "nombre": "SUFICIENCIA EN IDIOMA INGLÉS",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MAT-250",
+      "codigo_sistema": "1022",
+      "nombre": "ESTADÍSTICA DESCRIPTIVA E INFERENCIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MAT-104"
+      ]
+    },
+    {
+      "codigo_materia": "EFI-370",
+      "codigo_sistema": "1025",
+      "nombre": "PSICOLOGÍA DEL DEPORTE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-450",
+      "codigo_sistema": "1126",
+      "nombre": "BIOMECÁNICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "EFI-188"
+      ]
+    },
+    {
+      "codigo_materia": "EFI-500",
+      "codigo_sistema": "1147",
+      "nombre": "PSICOMOTRICIDAD",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-182",
+      "codigo_sistema": "4443",
+      "nombre": "ANATOMÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-222",
+      "codigo_sistema": "4456",
+      "nombre": "ACONDICIONAMIENTO FÍSICO - FUERZA Y MUSCULACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-308",
+      "codigo_sistema": "4457",
+      "nombre": "GIMNASIA ARTÍSTICA Y AERÓBICA: TÉCNICA Y PRÁCTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "EFI-218"
+      ]
+    },
+    {
+      "codigo_materia": "EFI-402",
+      "codigo_sistema": "4468",
+      "nombre": "ELABORACIÓN DE PROYECTOS Y PLANIFICACIÓN ESTRATÉGICA DEPORTIVA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-403",
+      "codigo_sistema": "4469",
+      "nombre": "GIMNASIA PERSONALIZADA Y ESPECIALES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-189",
+      "codigo_sistema": "4934",
+      "nombre": "FISIOLOGÍA Y BIOQUIMICA DEL EJERCICIO FÍSICO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "EFI-182"
+      ]
+    },
+    {
+      "codigo_materia": "EFI-224",
+      "codigo_sistema": "4935",
+      "nombre": "FUNDAMENTOS DE LA EDUCACIÓN FÍSICA Y EDUCACIÓN FÍSICA ESCOLAR",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-218",
+      "codigo_sistema": "4936",
+      "nombre": "GIMNASIA BÁSICA, EDUCACIÓN RÍTMICA Y EXPRESIÓN CORPORAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "SOC-400",
+      "codigo_sistema": "4937",
+      "nombre": "METODOLOGÍA DE LA INVESTIGACIÓN CIENTIFICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-239",
+      "codigo_sistema": "4938",
+      "nombre": "CONTROL BIOMÉDICO Y FISIOTERAPIA DEPORTIVA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "EFI-189"
+      ]
+    },
+    {
+      "codigo_materia": "EFI-318",
+      "codigo_sistema": "4939",
+      "nombre": "FUNDAMENTACIÓN, PLANIFICACIÓN Y EVALUACIÓN DEL ENTRENAMIENTO DEPORTIVO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-406",
+      "codigo_sistema": "4940",
+      "nombre": "NUTRICIÓN Y DIETOLOGIA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-232",
+      "codigo_sistema": "4941",
+      "nombre": "DEPORTE: NATACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-209",
+      "codigo_sistema": "4942",
+      "nombre": "DEPORTE: ATLETISMO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-231",
+      "codigo_sistema": "4943",
+      "nombre": "DEPORTE: BALONCESTO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-228",
+      "codigo_sistema": "4944",
+      "nombre": "DEPORTE: VOLEIBOL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-227",
+      "codigo_sistema": "4945",
+      "nombre": "DEPORTE: HANDBOL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-233",
+      "codigo_sistema": "4946",
+      "nombre": "DEPORTE: FUTBOL Y FUTSAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-234",
+      "codigo_sistema": "4947",
+      "nombre": "DEPORTES OLÍMPICOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-235",
+      "codigo_sistema": "4948",
+      "nombre": "DEPORTES NO OLÍMPICOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-230",
+      "codigo_sistema": "4949",
+      "nombre": "JUEGOS TRADICIONALES E INCLUSIVOS Y RECREACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-407",
+      "codigo_sistema": "4950",
+      "nombre": "ORIENTACIÓN PROFESIONAL, LEGISLACIÓN Y DEONTOLOGÍA DEPORTIVA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-409",
+      "codigo_sistema": "4951",
+      "nombre": "PRIMEROS AUXILIOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "EFI-239"
+      ]
+    },
+    {
+      "codigo_materia": "LMO-415",
+      "codigo_sistema": "4952",
+      "nombre": "INGLÉS TÉCNICO EN EL DEPORTE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-237",
+      "codigo_sistema": "4953",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA A LA EDUCACIÓN FISICA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 9,
+      "creditos_totales": 13,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-322",
+      "codigo_sistema": "4954",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA A LA EDUCACIÓN FÍSICA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 10,
+      "creditos_totales": 14,
+      "prerrequisitos": [
+        "EFI-237"
+      ]
+    },
+    {
+      "codigo_materia": "EFI-411",
+      "codigo_sistema": "4955",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA DEPORTIVA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 9,
+      "creditos_totales": 13,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-414",
+      "codigo_sistema": "4956",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA DEPORTIVA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 10,
+      "creditos_totales": 14,
+      "prerrequisitos": [
+        "EFI-411"
+      ]
+    },
+    {
+      "codigo_materia": "EFI-598",
+      "codigo_sistema": "4957",
+      "nombre": "TRABAJO DE GRADO EN CIENCIAS DEL DEPORTE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Trabajo de Grado",
+      "creditos_presenciales": 4,
+      "practica_asistida": 8,
+      "creditos_totales": 12,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-404",
+      "codigo_sistema": "4471",
+      "nombre": "SELECCIÓN DE TALENTO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EFI-405",
+      "codigo_sistema": "4472",
+      "nombre": "PROYECTO EDUCATIVO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-417",
+      "codigo_sistema": "4958",
+      "nombre": "EVALUACIÓN EDUCATIVA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-418",
+      "codigo_sistema": "4959",
+      "nombre": "TÉCNICAS DE REDACCIÓN Y ELOCUCIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    }
+  ],
+  "malla_secuencia": [
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EFI-209",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EFI-218",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-180",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-114",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EFI-182",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "INFO-110",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EFI-189",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EFI-232",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EFI-231",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-121",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "LMO-106",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EFI-224",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EFI-500",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EFI-228",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EFI-233",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EFI-239",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "SOC-103",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "LMO-330",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EFI-227",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EFI-230",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EFI-450",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EFI-409",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EFI-308",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EFI-222",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EFI-237",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EFI-370",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EDU-142",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EFI-234",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "SOC-400",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EFI-403",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "EFI-406",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "LMO-415",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "EFI-235",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "EFI-318",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "EFI-322",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 4"
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "MAT-250",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "EDU-407",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "EFI-411",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 4"
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 4"
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": "EFI-402",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": "EFI-414",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": "LMO-501",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": "INFO-516",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": "LMO-502",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2031,
+      "codigo_materia": "EFI-598",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    }
+  ]
+}

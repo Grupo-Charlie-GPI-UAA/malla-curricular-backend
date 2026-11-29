@@ -1,0 +1,1249 @@
+{
+  "facultad": "Facultad de Ciencias Económicas y Empresariales",
+  "carrera": "200 228 -28",
+  "promocion": 17,
+  "anio_inicio": 2025,
+  "pensum_materias": [
+    {
+      "codigo_materia": "INFO-110",
+      "codigo_sistema": "3170",
+      "nombre": "INTRODUCCIÓN A LAS TECNOLOGÍAS DE INFORMACIÓN Y LA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MKT-200",
+      "codigo_sistema": "546",
+      "nombre": "MARKETING",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ADM-160",
+      "codigo_sistema": "1372",
+      "nombre": "PROCESOS Y FUNDAMENTOS DE GESTIÓN DE EMPRESAS",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MAT-110",
+      "codigo_sistema": "1370",
+      "nombre": "MATEMÁTICA APLICADA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-501",
+      "codigo_sistema": "5078",
+      "nombre": "SUFICIENCIA EN LENGUA CASTELLANA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-516",
+      "codigo_sistema": "5079",
+      "nombre": "SUFICIENCIA EN INFORMÁTICA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-502",
+      "codigo_sistema": "5080",
+      "nombre": "SUFICIENCIA EN IDIOMA INGLÉS",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CIN-150",
+      "codigo_sistema": "1018",
+      "nombre": "FUNDAMENTOS DEL COMERCIO INTERNACIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ADM-550",
+      "codigo_sistema": "1586",
+      "nombre": "ÉTICA EN LOS NEGOCIOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MKT-430",
+      "codigo_sistema": "112",
+      "nombre": "MARKETING INTERNACIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ECON-150",
+      "codigo_sistema": "69",
+      "nombre": "INTRODUCCIÓN A LA ECONOMÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-240",
+      "codigo_sistema": "1033",
+      "nombre": "FUNDAMENTOS DE COSTOS, PRECIOS Y COTIZACIONES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-150",
+        "MAT-110"
+      ]
+    },
+    {
+      "codigo_materia": "MKT-230",
+      "codigo_sistema": "194",
+      "nombre": "TÉCNICAS DE VENTAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MKT-200"
+      ]
+    },
+    {
+      "codigo_materia": "MKT-300",
+      "codigo_sistema": "1043",
+      "nombre": "COMPORTAMIENTO DEL CONSUMIDOR",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MKT-200"
+      ]
+    },
+    {
+      "codigo_materia": "MKT-301",
+      "codigo_sistema": "3356",
+      "nombre": "COMUNICACIÓN DE MARKETING INTEGRADA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MKT-200"
+      ]
+    },
+    {
+      "codigo_materia": "MKT-320",
+      "codigo_sistema": "203",
+      "nombre": "NEGOCIACIONES COMERCIALES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MKT-200"
+      ]
+    },
+    {
+      "codigo_materia": "MKT-350",
+      "codigo_sistema": "133",
+      "nombre": "INVESTIGACIÓN DE MERCADOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MKT-200"
+      ]
+    },
+    {
+      "codigo_materia": "MKT-370",
+      "codigo_sistema": "1046",
+      "nombre": "MARKETING DE SERVICIOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MKT-200"
+      ]
+    },
+    {
+      "codigo_materia": "MKT-450",
+      "codigo_sistema": "425",
+      "nombre": "GERENCIA DE MARKETING",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MKT-430"
+      ]
+    },
+    {
+      "codigo_materia": "MKT-475",
+      "codigo_sistema": "1561",
+      "nombre": "MARKETING ESTRATÉGICO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MKT-430",
+        "MKT-300"
+      ]
+    },
+    {
+      "codigo_materia": "MKT-480",
+      "codigo_sistema": "1052",
+      "nombre": "PLAN DE MARKETING",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MKT-430",
+        "MKT-350"
+      ]
+    },
+    {
+      "codigo_materia": "PUB-203",
+      "codigo_sistema": "3357",
+      "nombre": "FUNDAMENTOS DE LA PUBLICIDAD",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PUB-261",
+      "codigo_sistema": "1313",
+      "nombre": "GESTIÓN DE CUENTAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PUB-301",
+      "codigo_sistema": "3358",
+      "nombre": "ESTRATEGIA Y PLANIFICACIÓN DE MEDIOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PUB-401",
+      "codigo_sistema": "3359",
+      "nombre": "CREATIVIDAD PUBLICITARIA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "PUB-203"
+      ]
+    },
+    {
+      "codigo_materia": "PUB-402",
+      "codigo_sistema": "3360",
+      "nombre": "HERRAMIENTAS DIGITALES I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "PUB-301"
+      ]
+    },
+    {
+      "codigo_materia": "PUB-500",
+      "codigo_sistema": "3361",
+      "nombre": "HERRAMIENTAS DIGITALES II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "PUB-402"
+      ]
+    },
+    {
+      "codigo_materia": "PUB-501",
+      "codigo_sistema": "3362",
+      "nombre": "CAMPAÑAS PUBLICITARIAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "PUB-301"
+      ]
+    },
+    {
+      "codigo_materia": "SOC-161",
+      "codigo_sistema": "2608",
+      "nombre": "METODOLOGÍA DE LA INVESTIGACIÓN SOCIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MKT-485",
+      "codigo_sistema": "3010",
+      "nombre": "ESTRATEGIA Y PLAN DE NEGOCIOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MKT-420",
+      "codigo_sistema": "1051",
+      "nombre": "POLÍTICA DE PRECIOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MKT-350"
+      ]
+    },
+    {
+      "codigo_materia": "ADM-390",
+      "codigo_sistema": "3536",
+      "nombre": "DESARROLLO E INNOVACIÓN DE PRODUCTOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ECON-200",
+      "codigo_sistema": "1054",
+      "nombre": "MICROECONOMÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ECON-220",
+      "codigo_sistema": "1055",
+      "nombre": "MACROECONOMÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ADM-220",
+      "codigo_sistema": "1066",
+      "nombre": "ADMINISTRACIÓN GENERAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ADM-515",
+      "codigo_sistema": "1584",
+      "nombre": "E-BUSINESS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MKT-200"
+      ]
+    },
+    {
+      "codigo_materia": "LMO-404",
+      "codigo_sistema": "4639",
+      "nombre": "GUARANÍ PARA EMPRESARIALES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-106",
+      "codigo_sistema": "1377",
+      "nombre": "COMUNICACIÓN: ORAL Y ESCRITA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-150",
+      "codigo_sistema": "1007",
+      "nombre": "CONTABILIDAD FINANCIERA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MAT-250",
+      "codigo_sistema": "1022",
+      "nombre": "ESTADÍSTICA DESCRIPTIVA E INFERENCIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MAT-104"
+      ]
+    },
+    {
+      "codigo_materia": "ECON-320",
+      "codigo_sistema": "291",
+      "nombre": "ECONOMÍA INTERNACIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ECON-200",
+        "ECON-220"
+      ]
+    },
+    {
+      "codigo_materia": "MKT-455",
+      "codigo_sistema": "1560",
+      "nombre": "GERENCIA DE VENTAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MKT-230",
+        "MKT-320"
+      ]
+    },
+    {
+      "codigo_materia": "MKT-501",
+      "codigo_sistema": "3363",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA DE MARKETING Y",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 4,
+      "creditos_totales": 8,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MKT-330",
+      "codigo_sistema": "1107",
+      "nombre": "MERCHANDISING",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MKT-200"
+      ]
+    },
+    {
+      "codigo_materia": "LMO-212",
+      "codigo_sistema": "5069",
+      "nombre": "INGLES EMPRESARIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MKT-503",
+      "codigo_sistema": "3534",
+      "nombre": "EVALUACIÓN GENERAL DE GRADO - MARKETING Y PUBLICIDAD",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Trabajo de Grado",
+      "creditos_presenciales": 4,
+      "practica_asistida": 4,
+      "creditos_totales": 8,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ADM-300",
+      "codigo_sistema": "1067",
+      "nombre": "DISEÑO ORGANIZACIONAL Y DE PROCESOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ADM-220"
+      ]
+    },
+    {
+      "codigo_materia": "CIN-200",
+      "codigo_sistema": "235",
+      "nombre": "GEOGRAFÍA ECONÓMICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ECON-150",
+        "CIN-150"
+      ]
+    },
+    {
+      "codigo_materia": "ADM-410",
+      "codigo_sistema": "548",
+      "nombre": "GESTIÓN ESTRATÉGICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ECON-220",
+        "ADM-300"
+      ]
+    },
+    {
+      "codigo_materia": "CIN-260",
+      "codigo_sistema": "211",
+      "nombre": "DESARROLLO DE PRODUCTOS DE EXPORTACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MKT-200",
+        "CIN-150"
+      ]
+    },
+    {
+      "codigo_materia": "ADM-350",
+      "codigo_sistema": "227",
+      "nombre": "ADMINISTRACIÓN DE RECURSOS HUMANOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ADM-220"
+      ]
+    },
+    {
+      "codigo_materia": "LMO-305",
+      "codigo_sistema": "4411",
+      "nombre": "INGLÉS PARA NEGOCIOS II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ADM-540",
+      "codigo_sistema": "1159",
+      "nombre": "ANÁLISIS CUANTITATIVO PARA LA TOMA DE DECISIONES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ADM-402",
+      "codigo_sistema": "3533",
+      "nombre": "DESARROLLO DE EMPRENDEDORES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MKT-250",
+      "codigo_sistema": "1050",
+      "nombre": "MARKETING INTERMEDIO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ECON-150",
+        "MKT-200"
+      ]
+    },
+    {
+      "codigo_materia": "MKT-440",
+      "codigo_sistema": "2727",
+      "nombre": "RETAIL MARKETING",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MKT-200"
+      ]
+    },
+    {
+      "codigo_materia": "ADM-553",
+      "codigo_sistema": "5094",
+      "nombre": "LA INTELIGENCIA ARTIFICIAL APLICADA A LA GESTIÓN DE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    }
+  ],
+  "malla_secuencia": [
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "MKT-200",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "INFO-110",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "PUB-203",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "SOC-161",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "LMO-404",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "LMO-106",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "CIN-150",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "ADM-550",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "ADM-160",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "MKT-430",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "ADM-220",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 4"
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "MAT-110",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "MKT-330",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "LMO-212",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "MKT-230",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "MAT-250",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "ECON-200",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "PUB-261",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "MKT-370",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "ADM-515",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "MKT-301",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "ECON-220",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 4"
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "CONT-150",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "MKT-300",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "MKT-320",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "PUB-301",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "MKT-450",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "ECON-150",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "PUB-401",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "MKT-350",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 4"
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CONT-240",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "ECON-320",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "MKT-420",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "PUB-402",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "MKT-475",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "MKT-455",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "MKT-480",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": "MKT-485",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": "PUB-500",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": "PUB-501",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": "ADM-390",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 4"
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2031,
+      "codigo_materia": "MKT-486",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2031,
+      "codigo_materia": "MKT-503",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2031,
+      "codigo_materia": "LMO-501",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2031,
+      "codigo_materia": "INFO-516",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2031,
+      "codigo_materia": "LMO-502",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "ADM-300",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "CIN-200",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "ADM-410",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "ADM-350",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "CIN-260",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "LMO-305",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "ADM-540",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "ADM-402",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "MKT-250",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "MKT-440",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "ADM-553",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    }
+  ]
+}

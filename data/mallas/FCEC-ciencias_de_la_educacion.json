@@ -1,0 +1,1341 @@
+{
+  "facultad": "Facultad de Ciencias de la Educación y la Comunicación",
+  "carrera": "Ciencias de la Educación",
+  "promocion": 25,
+  "anio_inicio": 2026,
+  "pensum_materias": [
+    {
+      "codigo_materia": "EDU-105",
+      "codigo_sistema": "2409",
+      "nombre": "FILOSOFÍA DE LA EDUCACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "PSI-120",
+      "codigo_sistema": "2411",
+      "nombre": "PSICOLOGÍA EVOLUTIVA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "SOC-130",
+      "codigo_sistema": "2412",
+      "nombre": "SOCIOLOGÍA DE LA EDUCACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-613",
+      "codigo_sistema": "4799",
+      "nombre": "PSICOLOGÍA DE LA EDUCACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-611",
+      "codigo_sistema": "4802",
+      "nombre": "BASES BIOLÓGICAS DE LA EDUCACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-616",
+      "codigo_sistema": "4803",
+      "nombre": "ANTROPOLOGÍA DE LA EDUCACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-619",
+      "codigo_sistema": "4810",
+      "nombre": "ÉTICA Y COMPROMISO SOCIAL DEL DOCENTE",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "SOC-531",
+      "codigo_sistema": "4818",
+      "nombre": "METODOLOGÍA INVESTIGACIÓN EDUCATIVA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-614",
+      "codigo_sistema": "4831",
+      "nombre": "HISTORIA DE LA EDUCACIÓN",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-609",
+      "codigo_sistema": "4832",
+      "nombre": "PSICOLOGÍA GENERAL",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-610",
+      "codigo_sistema": "4833",
+      "nombre": "PEDAGOGÍA GENERAL",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-612",
+      "codigo_sistema": "4834",
+      "nombre": "TECNOLOGÍA EDUCATIVA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-617",
+      "codigo_sistema": "4837",
+      "nombre": "EDUCACIÓN COMPARADA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-618",
+      "codigo_sistema": "4838",
+      "nombre": "PSICOLOGÍA SOCIAL",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-615",
+      "codigo_sistema": "4841",
+      "nombre": "EDUCACIÓN INCLUSIVA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-501",
+      "codigo_sistema": "5078",
+      "nombre": "SUFICIENCIA EN LENGUA CASTELLANA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-516",
+      "codigo_sistema": "5079",
+      "nombre": "SUFICIENCIA EN INFORMÁTICA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-502",
+      "codigo_sistema": "5080",
+      "nombre": "SUFICIENCIA EN IDIOMA INGLÉS",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-621",
+      "codigo_sistema": "4796",
+      "nombre": "DIDÁCTICA GENERAL I (DGI)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-622",
+      "codigo_sistema": "4797",
+      "nombre": "LEGISLACIÓN EDUCATIVA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-623",
+      "codigo_sistema": "4798",
+      "nombre": "REALIDAD EDUCATIVA PARAGUAYA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-624",
+      "codigo_sistema": "4800",
+      "nombre": "DIDÁCTICA GENERAL II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "EDU-621"
+      ]
+    },
+    {
+      "codigo_materia": "EDU-627",
+      "codigo_sistema": "4801",
+      "nombre": "GESTIÓN INSTITUCIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-628",
+      "codigo_sistema": "4804",
+      "nombre": "DISEÑO Y DESARROLLO DEL CURRICULUM I (DDCI)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-629",
+      "codigo_sistema": "4805",
+      "nombre": "ADMINISTRACIÓN Y GESTIÓN EDUCATIVA I (AGEI)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-630",
+      "codigo_sistema": "4806",
+      "nombre": "EVALUACIÓN DE APRENDIZAJES I (EAI)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-631",
+      "codigo_sistema": "4807",
+      "nombre": "CULTURA PARAGUAYA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-632",
+      "codigo_sistema": "4808",
+      "nombre": "DISEÑO Y DESARROLLO DEL CURRICULUM II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "EDU-628"
+      ]
+    },
+    {
+      "codigo_materia": "EDU-633",
+      "codigo_sistema": "4809",
+      "nombre": "ADMINISTRACIÓN Y GESTIÓN EDUCATIVA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "EDU-629"
+      ]
+    },
+    {
+      "codigo_materia": "EDU-635",
+      "codigo_sistema": "4811",
+      "nombre": "EVALUACIÓN DE APRENDIZAJES II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "EDU-630"
+      ]
+    },
+    {
+      "codigo_materia": "EDU-636",
+      "codigo_sistema": "4812",
+      "nombre": "PRÁCTICAS PROFESIONALES I (PPI)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 6,
+      "practica_asistida": 0,
+      "creditos_totales": 6,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-637",
+      "codigo_sistema": "4813",
+      "nombre": "DIDÁCTICA MATEMÁTICAS I (DMI)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-638",
+      "codigo_sistema": "4814",
+      "nombre": "DIDÁCTICA LENGUA Y LITERATURA I (DLLI)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-639",
+      "codigo_sistema": "4815",
+      "nombre": "DIDÁCTICA CIENCIAS SOCIALES I (DCSI)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-641",
+      "codigo_sistema": "4816",
+      "nombre": "DESARROLLO PROFESIONAL DEL DOCENTE (PRÁCTICA PROFESIONAL)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-643",
+      "codigo_sistema": "4819",
+      "nombre": "DIDÁCTICA MATEMÁTICAS II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "EDU-637"
+      ]
+    },
+    {
+      "codigo_materia": "EDU-644",
+      "codigo_sistema": "4820",
+      "nombre": "DIDÁCTICA LENGUA Y LITERATURA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-645",
+      "codigo_sistema": "4821",
+      "nombre": "DIDÁCTICA CIENCIAS SOCIALES II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-647",
+      "codigo_sistema": "4822",
+      "nombre": "ORIENTACIÓN EDUCATIVA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-648",
+      "codigo_sistema": "4823",
+      "nombre": "ASPECTOS DIDÁCTICOS DE LA LENGUA ESPAÑOLA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-649",
+      "codigo_sistema": "4824",
+      "nombre": "PRÁCTICAS PROFESIONALES II (PPII)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "EDU-636"
+      ]
+    },
+    {
+      "codigo_materia": "EDU-650",
+      "codigo_sistema": "4825",
+      "nombre": "DIDÁCTICA DE LA EDUCACIÓN MUSICAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-651",
+      "codigo_sistema": "4826",
+      "nombre": "DIDÁCTICA DE LA EXPRESIÓN ARTÍSTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-652",
+      "codigo_sistema": "4827",
+      "nombre": "DIDÁCTICA DE LA ACTIVIDAD FÍSICA Y EL DEPORTE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-653",
+      "codigo_sistema": "4828",
+      "nombre": "ASPECTOS DIDÁCTICOS DE LA ENSEÑANZA DEL IDIOMA INGLÉS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-654",
+      "codigo_sistema": "4829",
+      "nombre": "PRÁCTICAS PROFESIONALES III",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 8,
+      "practica_asistida": 0,
+      "creditos_totales": 8,
+      "prerrequisitos": [
+        "EDU-649"
+      ]
+    },
+    {
+      "codigo_materia": "EDU-626",
+      "codigo_sistema": "4836",
+      "nombre": "METODOLOGÍA DEL TRABAJO INTELECTUAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-634",
+      "codigo_sistema": "4839",
+      "nombre": "LÓGICA MATEMÁTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-640",
+      "codigo_sistema": "4840",
+      "nombre": "EVALUACIÓN INSTITUCIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-646",
+      "codigo_sistema": "4842",
+      "nombre": "ESTADÍSTICA APLICADA A LA EDUCACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-625",
+      "codigo_sistema": "4843",
+      "nombre": "POLÍTICAS EDUCATIVAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-642",
+      "codigo_sistema": "4844",
+      "nombre": "ASPECTOS DIDÁCTICOS DE LA LENGUA GUARANÍ",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-655",
+      "codigo_sistema": "4830",
+      "nombre": "TRABAJO FIN DE CARRERA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Trabajo de Grado",
+      "creditos_presenciales": 22,
+      "practica_asistida": 0,
+      "creditos_totales": 22,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-656",
+      "codigo_sistema": "4845",
+      "nombre": "RESPUESTA EDUCATIVA ANTE LA DIVERSIDAD",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-657",
+      "codigo_sistema": "4846",
+      "nombre": "DIVERSIDAD FUNCIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-658",
+      "codigo_sistema": "4847",
+      "nombre": "DIVERSIDAD Y MIGRACIONES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-659",
+      "codigo_sistema": "4848",
+      "nombre": "ESTUDIO Y RESPUESTA EDUCATIVA EN POBLACIONES INDÍGENAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-660",
+      "codigo_sistema": "4849",
+      "nombre": "CONVIVENCIA Y CULTURA DE PAZ",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-661",
+      "codigo_sistema": "4850",
+      "nombre": "EDUCACIÓN AMBIENTAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-662",
+      "codigo_sistema": "4851",
+      "nombre": "EDUCACIÓN VIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-663",
+      "codigo_sistema": "4852",
+      "nombre": "EDUCACIÓN PARA LA VIDA SALUDABLE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-664",
+      "codigo_sistema": "4853",
+      "nombre": "EDUCACIÓN PARA LA CIUDADANÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-665",
+      "codigo_sistema": "4854",
+      "nombre": "DIDÁCTICA DE LA EDUCACIÓN SEXUAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-666",
+      "codigo_sistema": "4855",
+      "nombre": "MEDIACIÓN EN CONFLICTOS ESCOLARES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-667",
+      "codigo_sistema": "4856",
+      "nombre": "LOS ESPACIOS ESCOLARES: DISEÑOS Y ADECUACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-668",
+      "codigo_sistema": "4857",
+      "nombre": "RECURSOS TIC Y SU INCORPORACIÓN EDUCATIVA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "EDU-669",
+      "codigo_sistema": "4858",
+      "nombre": "USO EDUCATIVO DE LOS CUENTOS TRADICIONALES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "SOC-532",
+      "codigo_sistema": "5095",
+      "nombre": "METODOLOGÍA DE LA INVESTIGACIÓN CUALITATIVA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "SOC-533",
+      "codigo_sistema": "5096",
+      "nombre": "METODOLOGÍA DE LA INVESTIGACIÓN CUANTITATIVA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 3,
+      "practica_asistida": 0,
+      "creditos_totales": 3,
+      "prerrequisitos": []
+    }
+  ],
+  "malla_secuencia": [
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-609",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-610",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-105",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-612",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-621",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-622",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-623",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 3"
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 3"
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-613",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "SOC-130",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-624",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-614",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-625",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-626",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "EDU-627",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 3"
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 3"
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EDU-611",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EDU-616",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "PSI-120",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EDU-628",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EDU-617",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EDU-629",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EDU-630",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EDU-631",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 3"
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EDU-632",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EDU-633",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EDU-618",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EDU-619",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EDU-635",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EDU-636",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "EDU-634",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 3"
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EDU-637",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EDU-638",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EDU-639",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EDU-640",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EDU-641",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EDU-642",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "SOC-531",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EDU-615",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EDU-643",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EDU-644",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EDU-645",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EDU-646",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EDU-647",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EDU-648",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "EDU-649",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "EDU-650",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "EDU-651",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "EDU-652",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "EDU-653",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "EDU-654",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 3"
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 3"
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 3"
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "INFO-516",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "LMO-502",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "LMO-501",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "EDU-565",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    }
+  ]
+}

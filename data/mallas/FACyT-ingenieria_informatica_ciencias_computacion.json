@@ -1,0 +1,565 @@
+{
+  "facultad": "Facultad de Ciencias y Tecnología",
+  "carrera": "Ingeniería en Informática",
+  "enfasis": "Ciencias de la Computación",
+  "promocion": 20,
+  "anio_inicio": 2026,
+  "materias": [
+    {
+      "semestre": 1,
+      "anio_lectivo": 2026,
+      "codigo": "INFO-110",
+      "codigo_sistema": 3170,
+      "nombre": "INTRODUCCIÓN A LAS TECNOLOGÍAS DE INFORMACIÓN Y LA COMUNICACIÓN",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 1,
+      "anio_lectivo": 2026,
+      "codigo": "INFO-120",
+      "codigo_sistema": 260,
+      "nombre": "INTRODUCCIÓN A LA INFORMÁTICA",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 1,
+      "anio_lectivo": 2026,
+      "codigo": "INFO-181",
+      "codigo_sistema": 2445,
+      "nombre": "INTRODUCCIÓN AL DISEÑO Y CONSTRUCCIÓN DE PÁGINAS WEB",
+      "creditos_presenciales": 4,
+      "creditos_practica": 4,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 1,
+      "anio_lectivo": 2026,
+      "codigo": "LMO-106",
+      "codigo_sistema": 1377,
+      "nombre": "COMUNICACIÓN: ORAL Y ESCRITA",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 2,
+      "anio_lectivo": 2026,
+      "codigo": "INFO-150",
+      "codigo_sistema": 1016,
+      "nombre": "LÓGICA DE PROGRAMACIÓN DE COMPUTADORAS I",
+      "creditos_presenciales": 4,
+      "creditos_practica": 4,
+      "prerrequisitos": [
+        "INFO-120"
+      ]
+    },
+    {
+      "semestre": 2,
+      "anio_lectivo": 2026,
+      "codigo": "INFO-180",
+      "codigo_sistema": 1019,
+      "nombre": "INTRODUCCIÓN A LOS SISTEMAS DE GESTIÓN DE BASES DE DATOS",
+      "creditos_presenciales": 4,
+      "creditos_practica": 4,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 2,
+      "anio_lectivo": 2026,
+      "codigo": "LMO-110",
+      "codigo_sistema": 1706,
+      "nombre": "INGLÉS PARA INFORMÁTICA I",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 2,
+      "anio_lectivo": 2026,
+      "codigo": "MAT-100",
+      "codigo_sistema": 1005,
+      "nombre": "ÁLGEBRA",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 3,
+      "anio_lectivo": 2027,
+      "codigo": "INFO-162",
+      "codigo_sistema": 1540,
+      "nombre": "INTRODUCCIÓN A LA PROGRAMACIÓN ORIENTADA POR OBJETOS - JAVA",
+      "creditos_presenciales": 4,
+      "creditos_practica": 4,
+      "prerrequisitos": [
+        "INFO-150"
+      ]
+    },
+    {
+      "semestre": 3,
+      "anio_lectivo": 2027,
+      "codigo": "INFO-200",
+      "codigo_sistema": 1029,
+      "nombre": "LÓGICA DE PROGRAMACIÓN DE COMPUTADORAS II",
+      "creditos_presenciales": 4,
+      "creditos_practica": 4,
+      "prerrequisitos": [
+        "INFO-150"
+      ]
+    },
+    {
+      "semestre": 3,
+      "anio_lectivo": 2027,
+      "codigo": "LMO-210",
+      "codigo_sistema": 2077,
+      "nombre": "INGLÉS PARA INFORMÁTICA II",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "LMO-110"
+      ]
+    },
+    {
+      "semestre": 3,
+      "anio_lectivo": 2027,
+      "codigo": "MAT-154",
+      "codigo_sistema": 4475,
+      "nombre": "ESTRUCTURAS DISCRETAS I",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 4,
+      "anio_lectivo": 2027,
+      "codigo": "INFO-270",
+      "codigo_sistema": 41,
+      "nombre": "ESTRUCTURAS DE DATOS Y ARCHIVOS",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "INFO-200"
+      ]
+    },
+    {
+      "semestre": 4,
+      "anio_lectivo": 2027,
+      "codigo": "INFO-173",
+      "codigo_sistema": 3352,
+      "nombre": "INTRODUCCIÓN A LA PROGRAMACIÓN ORIENTADA POR OBJETOS - C#",
+      "creditos_presenciales": 4,
+      "creditos_practica": 4,
+      "prerrequisitos": [
+        "INFO-150"
+      ]
+    },
+    {
+      "semestre": 4,
+      "anio_lectivo": 2027,
+      "codigo": "INFO-242",
+      "codigo_sistema": 1542,
+      "nombre": "PROGRAMACIÓN ORIENTADA POR OBJETOS AVANZADA - JAVA",
+      "creditos_presenciales": 4,
+      "creditos_practica": 4,
+      "prerrequisitos": [
+        "INFO-200",
+        "INFO-162"
+      ]
+    },
+    {
+      "semestre": 4,
+      "anio_lectivo": 2027,
+      "codigo": "INFO-155",
+      "codigo_sistema": 1545,
+      "nombre": "INTRODUCCIÓN A LA COMUNICACIÓN DE DATOS",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "INFO-120"
+      ]
+    },
+    {
+      "semestre": 5,
+      "anio_lectivo": 2028,
+      "codigo": "INFO-175",
+      "codigo_sistema": 4438,
+      "nombre": "INTRODUCCIÓN A LA PROGRAMACIÓN EN C",
+      "creditos_presenciales": 4,
+      "creditos_practica": 4,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 5,
+      "anio_lectivo": 2028,
+      "codigo": "INFO-189",
+      "codigo_sistema": 1552,
+      "nombre": "FUNDAMENTOS DE LAS CIENCIAS DE COMPUTACIÓN",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "INFO-200",
+        "MAT-153"
+      ]
+    },
+    {
+      "semestre": 5,
+      "anio_lectivo": 2028,
+      "codigo": "INFO-325",
+      "codigo_sistema": 3065,
+      "nombre": "ANÁLISIS Y DISEÑO DE SISTEMAS INFORMÁTICOS I",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "INFO-120"
+      ]
+    },
+    {
+      "semestre": 5,
+      "anio_lectivo": 2028,
+      "codigo": "MAT-162",
+      "codigo_sistema": 4476,
+      "nombre": "ESTRUCTURAS DISCRETAS II",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 5,
+      "anio_lectivo": 2028,
+      "codigo": "MAT-251",
+      "codigo_sistema": 1702,
+      "nombre": "FÍSICA I",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "MAT-211"
+      ]
+    },
+    {
+      "semestre": 6,
+      "anio_lectivo": 2028,
+      "codigo": "INFO-176",
+      "codigo_sistema": 4643,
+      "nombre": "INTRODUCCIÓN A LA PROGRAMACIÓN PARA DISPOSITIVOS MÓVILES",
+      "creditos_presenciales": 4,
+      "creditos_practica": 4,
+      "prerrequisitos": [
+        "INFO-150"
+      ]
+    },
+    {
+      "semestre": 6,
+      "anio_lectivo": 2028,
+      "codigo": "INFO-300",
+      "codigo_sistema": 568,
+      "nombre": "GESTIÓN DE PROYECTOS INFORMÁTICOS",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "INFO-120"
+      ]
+    },
+    {
+      "semestre": 6,
+      "anio_lectivo": 2028,
+      "codigo": "INFO-335",
+      "codigo_sistema": 3066,
+      "nombre": "ANÁLISIS Y DISEÑO DE SISTEMAS INFORMÁTICOS II",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "INFO-325"
+      ]
+    },
+    {
+      "semestre": 6,
+      "anio_lectivo": 2028,
+      "codigo": "INFO-351",
+      "codigo_sistema": 1705,
+      "nombre": "DISEÑO DE BASES DE DATOS RELACIONALES",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "INFO-270"
+      ]
+    },
+    {
+      "semestre": 6,
+      "anio_lectivo": 2028,
+      "codigo": "MAT-311",
+      "codigo_sistema": 1819,
+      "nombre": "FÍSICA II",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "MAT-251"
+      ]
+    },
+    {
+      "semestre": 7,
+      "anio_lectivo": 2029,
+      "codigo": "INFO-178",
+      "codigo_sistema": 1539,
+      "nombre": "TALLER DE SISTEMAS OPERATIVOS MULTIUSUARIO - LINUX",
+      "creditos_presenciales": 4,
+      "creditos_practica": 4,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 7,
+      "anio_lectivo": 2029,
+      "codigo": "INFO-345",
+      "codigo_sistema": 3067,
+      "nombre": "ANÁLISIS Y DISEÑO DE SISTEMAS INFORMÁTICOS III",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "INFO-335"
+      ]
+    },
+    {
+      "semestre": 7,
+      "anio_lectivo": 2029,
+      "codigo": "INFO-530",
+      "codigo_sistema": 1814,
+      "nombre": "SISTEMAS OPERATIVOS PARA COMPUTADORAS",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "INFO-155"
+      ]
+    },
+    {
+      "semestre": 7,
+      "anio_lectivo": 2029,
+      "codigo": "INFO-540",
+      "codigo_sistema": 1815,
+      "nombre": "ARQUITECTURA DE COMPUTADORAS",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "INFO-270",
+        "MAT-251"
+      ]
+    },
+    {
+      "semestre": 7,
+      "anio_lectivo": 2029,
+      "codigo": "MAT-321",
+      "codigo_sistema": 1820,
+      "nombre": "INVESTIGACIÓN OPERATIVA",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "MAT-161"
+      ]
+    },
+    {
+      "semestre": 8,
+      "anio_lectivo": 2029,
+      "codigo": "INFO-256",
+      "codigo_sistema": 4645,
+      "nombre": "PROGRAMACIÓN AVANZADA PARA DISPOSITIVOS MÓVILES",
+      "creditos_presenciales": 4,
+      "creditos_practica": 4,
+      "prerrequisitos": [
+        "INFO-176"
+      ]
+    },
+    {
+      "semestre": 8,
+      "anio_lectivo": 2029,
+      "codigo": "INFO-411",
+      "codigo_sistema": 1812,
+      "nombre": "PROGRAMACIÓN SQL",
+      "creditos_presenciales": 4,
+      "creditos_practica": 4,
+      "prerrequisitos": [
+        "INFO-351"
+      ]
+    },
+    {
+      "semestre": 8,
+      "anio_lectivo": 2029,
+      "codigo": "INFO-550",
+      "codigo_sistema": 1816,
+      "nombre": "COMPILADORES",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "INFO-270",
+        "MAT-281"
+      ]
+    },
+    {
+      "semestre": 8,
+      "anio_lectivo": 2029,
+      "codigo": "MAT-280",
+      "codigo_sistema": 538,
+      "nombre": "MATEMÁTICA FINANCIERA",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "MAT-150"
+      ]
+    },
+    {
+      "semestre": 8,
+      "anio_lectivo": 2029,
+      "codigo": "LMO-211",
+      "codigo_sistema": 4610,
+      "nombre": "GUARANÍ PARA INFORMÁTICOS",
+      "creditos_presenciales": 2,
+      "creditos_practica": 0,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 9,
+      "anio_lectivo": 2030,
+      "codigo": "MAT-250",
+      "codigo_sistema": 1022,
+      "nombre": "ESTADÍSTICA DESCRIPTIVA E INFERENCIAL",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "MAT-104"
+      ]
+    },
+    {
+      "semestre": 9,
+      "anio_lectivo": 2030,
+      "codigo": "MAT-324",
+      "codigo_sistema": 4477,
+      "nombre": "CÁLCULO DIFERENCIAL E INTEGRAL",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 9,
+      "anio_lectivo": 2030,
+      "codigo": "INFO-520",
+      "codigo_sistema": 1813,
+      "nombre": "INTELIGENCIA ARTIFICIAL",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "INFO-270"
+      ]
+    },
+    {
+      "semestre": 9,
+      "anio_lectivo": 2030,
+      "codigo": "INFO-253",
+      "codigo_sistema": 3436,
+      "nombre": "PROGRAMACIÓN ORIENTADA POR OBJETOS AVANZADA - C#",
+      "creditos_presenciales": 4,
+      "creditos_practica": 4,
+      "prerrequisitos": [
+        "INFO-200",
+        "INFO-173"
+      ]
+    },
+    {
+      "semestre": 9,
+      "anio_lectivo": 2030,
+      "codigo": "ECON-100",
+      "codigo_sistema": 4434,
+      "nombre": "FUNDAMENTOS DE ECONOMÍA",
+      "creditos_presenciales": 2,
+      "creditos_practica": 0,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 9,
+      "anio_lectivo": 2030,
+      "codigo": "ADM-100",
+      "codigo_sistema": 4435,
+      "nombre": "FUNDAMENTOS DE ORGANIZACIÓN EMPRESARIAL",
+      "creditos_presenciales": 2,
+      "creditos_practica": 0,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 10,
+      "anio_lectivo": 2030,
+      "codigo": "INFO-570",
+      "codigo_sistema": 1861,
+      "nombre": "SISTEMAS DISTRIBUIDOS",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "INFO-155",
+        "MAT-281",
+        "MAT-321",
+        "MAT-153"
+      ]
+    },
+    {
+      "semestre": 10,
+      "anio_lectivo": 2030,
+      "codigo": "INFO-590",
+      "codigo_sistema": 1863,
+      "nombre": "REDES NEURONALES",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": [
+        "INFO-520"
+      ]
+    },
+    {
+      "semestre": 10,
+      "anio_lectivo": 2030,
+      "codigo": "INFO-515",
+      "codigo_sistema": 4436,
+      "nombre": "COMPUTACIÓN Y SOCIEDAD",
+      "creditos_presenciales": 2,
+      "creditos_practica": 0,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 10,
+      "anio_lectivo": 2030,
+      "codigo": "INFO-525",
+      "codigo_sistema": 4437,
+      "nombre": "PRÁCTICA PROFESIONAL DE LA COMPUTACIÓN",
+      "creditos_presenciales": 2,
+      "creditos_practica": 0,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 10,
+      "anio_lectivo": 2030,
+      "codigo": "SOC-164",
+      "codigo_sistema": 4433,
+      "nombre": "METODOLOGÍA DE LA INVESTIGACIÓN TECNOLÓGICA",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 10,
+      "anio_lectivo": 2030,
+      "codigo": "MAT-325",
+      "codigo_sistema": 4478,
+      "nombre": "ÁLGEBRA LINEAL",
+      "creditos_presenciales": 4,
+      "creditos_practica": 0,
+      "prerrequisitos": []
+    },
+    {
+      "semestre": 11,
+      "anio_lectivo": 2031,
+      "codigo": "INFO-586",
+      "codigo_sistema": 4527,
+      "nombre": "TRABAJO DE GRADO PARA INGENIERÍA EN INFORMÁTICA ÉNFASIS CIENCIAS DE COMPUTACIÓN",
+      "creditos_presenciales": 4,
+      "creditos_practica": 28,
+      "prerrequisitos": []
+    }
+  ]
+}

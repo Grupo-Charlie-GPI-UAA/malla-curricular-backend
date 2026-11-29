@@ -1,0 +1,1244 @@
+{
+  "facultad": "Facultad de Ciencias Económicas y Empresariales",
+  "carrera": "200 232 -32",
+  "promocion": 32,
+  "anio_inicio": 2026,
+  "pensum_materias": [
+    {
+      "codigo_materia": "INFO-110",
+      "codigo_sistema": "3170",
+      "nombre": "INTRODUCCIÓN A LAS TECNOLOGÍAS DE INFORMACIÓN Y LA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "MAT-250",
+      "codigo_sistema": "1022",
+      "nombre": "ESTADÍSTICA DESCRIPTIVA E INFERENCIAL",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MAT-104"
+      ]
+    },
+    {
+      "codigo_materia": "MAT-110",
+      "codigo_sistema": "1370",
+      "nombre": "MATEMÁTICA APLICADA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-106",
+      "codigo_sistema": "1377",
+      "nombre": "COMUNICACIÓN: ORAL Y ESCRITA",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-212",
+      "codigo_sistema": "5069",
+      "nombre": "INGLES EMPRESARIAL",
+      "categoria": "Formación General",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-501",
+      "codigo_sistema": "5078",
+      "nombre": "SUFICIENCIA EN LENGUA CASTELLANA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "INFO-516",
+      "codigo_sistema": "5079",
+      "nombre": "SUFICIENCIA EN INFORMÁTICA",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "LMO-502",
+      "codigo_sistema": "5080",
+      "nombre": "SUFICIENCIA EN IDIOMA INGLÉS",
+      "categoria": "Formación General",
+      "subcategoria": "Suficiencia",
+      "creditos_presenciales": 0,
+      "practica_asistida": 2,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-150",
+      "codigo_sistema": "1007",
+      "nombre": "CONTABILIDAD FINANCIERA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ADM-220",
+      "codigo_sistema": "1066",
+      "nombre": "ADMINISTRACIÓN GENERAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-380",
+      "codigo_sistema": "23",
+      "nombre": "TRIBUTACIÓN DE EMPRESAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ECON-150",
+      "codigo_sistema": "69",
+      "nombre": "INTRODUCCIÓN A LA ECONOMÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-360",
+      "codigo_sistema": "411",
+      "nombre": "CONTABILIDAD APLICADA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-211"
+      ]
+    },
+    {
+      "codigo_materia": "ADM-400",
+      "codigo_sistema": "420",
+      "nombre": "SISTEMAS DE INFORMACIÓN GERENCIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ADM-300"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-300",
+      "codigo_sistema": "458",
+      "nombre": "CONTABILIDAD DE GESTIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-150"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-420",
+      "codigo_sistema": "545",
+      "nombre": "CONTABILIDAD PÚBLICA Y DEL ESTADO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-211"
+      ]
+    },
+    {
+      "codigo_materia": "ADM-200",
+      "codigo_sistema": "1020",
+      "nombre": "TEORÍA GENERAL DE LA ADMINISTRACIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-280",
+      "codigo_sistema": "1059",
+      "nombre": "CONTABILIDAD FINANCIERA AVANZADA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-211"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-250",
+      "codigo_sistema": "1060",
+      "nombre": "CONTABILIDAD DE COSTOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-361",
+      "codigo_sistema": "1061",
+      "nombre": "CONTABILIDAD DE EMPRESAS FINANCIERAS Y DE SEGUROS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-280"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-370",
+      "codigo_sistema": "1062",
+      "nombre": "CONTABILIDAD DE GESTIÓN INTERMEDIA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-300"
+      ]
+    },
+    {
+      "codigo_materia": "ADM-300",
+      "codigo_sistema": "1067",
+      "nombre": "DISEÑO ORGANIZACIONAL Y DE PROCESOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ADM-220"
+      ]
+    },
+    {
+      "codigo_materia": "DER-341",
+      "codigo_sistema": "1109",
+      "nombre": "LEGISLACIÓN LABORAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-510",
+      "codigo_sistema": "1162",
+      "nombre": "AUDITORÍA INFORMÁTICA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-460"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-520",
+      "codigo_sistema": "1163",
+      "nombre": "EJERCICIO PROFESIONAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-380"
+      ]
+    },
+    {
+      "codigo_materia": "ADM-160",
+      "codigo_sistema": "1372",
+      "nombre": "PROCESOS Y FUNDAMENTOS DE GESTIÓN DE EMPRESAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-210",
+      "codigo_sistema": "1383",
+      "nombre": "CONTABILIDAD FINANCIERA INTERMEDIA I",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-150"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-211",
+      "codigo_sistema": "1538",
+      "nombre": "CONTABILIDAD FINANCIERA INTERMEDIA II",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-210"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-460",
+      "codigo_sistema": "1554",
+      "nombre": "CONTROL INTERNO",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-531"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-515",
+      "codigo_sistema": "1555",
+      "nombre": "AUDITORÍA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-460",
+        "CONT-531"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-531",
+      "codigo_sistema": "1556",
+      "nombre": "ANÁLISIS DE ESTADOS CONTABLES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-211"
+      ]
+    },
+    {
+      "codigo_materia": "ADM-550",
+      "codigo_sistema": "1586",
+      "nombre": "ÉTICA EN LOS NEGOCIOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-350",
+      "codigo_sistema": "2211",
+      "nombre": "IMPUESTO A LA RENTA: EMPRESAS Y PERSONAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-150"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-430",
+      "codigo_sistema": "2439",
+      "nombre": "AUDITORÍA GUBERNAMENTAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-460"
+      ]
+    },
+    {
+      "codigo_materia": "SOC-161",
+      "codigo_sistema": "2608",
+      "nombre": "METODOLOGÍA DE LA INVESTIGACIÓN SOCIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-521",
+      "codigo_sistema": "2725",
+      "nombre": "AUDITORÍA TRIBUTARIA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-460"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-230",
+      "codigo_sistema": "3000",
+      "nombre": "GABINETE DE CONTABILIDAD",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-211"
+      ]
+    },
+    {
+      "codigo_materia": "FIN-410",
+      "codigo_sistema": "3003",
+      "nombre": "FINANZAS GERENCIALES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ECON-150",
+        "CONT-300"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-402",
+      "codigo_sistema": "4404",
+      "nombre": "AUDITORÍA FORENSE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-460"
+      ]
+    },
+    {
+      "codigo_materia": "LMO-404",
+      "codigo_sistema": "4639",
+      "nombre": "GUARANÍ PARA EMPRESARIALES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 0,
+      "creditos_totales": 2,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-597",
+      "codigo_sistema": "5121",
+      "nombre": "PRÁCTICA PROFESIONAL SUPERVISADA DE CONTABILIDAD",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Obligatorias",
+      "creditos_presenciales": 2,
+      "practica_asistida": 10,
+      "creditos_totales": 12,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-598",
+      "codigo_sistema": "5125",
+      "nombre": "TRABAJO DE GRADO DE CONTABILIDAD",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Trabajo de Grado",
+      "creditos_presenciales": 4,
+      "practica_asistida": 8,
+      "creditos_totales": 12,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ADM-350",
+      "codigo_sistema": "227",
+      "nombre": "ADMINISTRACIÓN DE RECURSOS HUMANOS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "ADM-220"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-500",
+      "codigo_sistema": "520",
+      "nombre": "DISEÑO DE SISTEMAS CONTABLES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-250"
+      ]
+    },
+    {
+      "codigo_materia": "MAT-280",
+      "codigo_sistema": "538",
+      "nombre": "MATEMÁTICA FINANCIERA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MAT-150"
+      ]
+    },
+    {
+      "codigo_materia": "MAT-150",
+      "codigo_sistema": "1008",
+      "nombre": "MATEMÁTICAS FINITAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "MAT-110"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-545",
+      "codigo_sistema": "1466",
+      "nombre": "NORMAS INTERNACIONALES DE AUDITORÍA (NIA'S)",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-521"
+      ]
+    },
+    {
+      "codigo_materia": "CONT-550",
+      "codigo_sistema": "2450",
+      "nombre": "NORMAS INTERNACIONALES DE INFORMACIÓN FINANCIERA",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "CONT-521"
+      ]
+    },
+    {
+      "codigo_materia": "ADM-340",
+      "codigo_sistema": "2566",
+      "nombre": "SOCIOLOGÍA EMPRESARIAL",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ADM-402",
+      "codigo_sistema": "3533",
+      "nombre": "DESARROLLO DE EMPRENDEDORES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-401",
+      "codigo_sistema": "4375",
+      "nombre": "AUDITORÍA DE GESTIÓN",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ECON-502",
+      "codigo_sistema": "4376",
+      "nombre": "MERCADO DE CAPITALES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "CONT-552",
+      "codigo_sistema": "4402",
+      "nombre": "NORMAS INTERNACIONALES PARA PYMES",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "DER-291",
+      "codigo_sistema": "4403",
+      "nombre": "CONVOCACIÓN DE ACREEDORES Y QUIEBRAS",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    },
+    {
+      "codigo_materia": "ADM-553",
+      "codigo_sistema": "5094",
+      "nombre": "LA INTELIGENCIA ARTIFICIAL APLICADA A LA GESTIÓN DE",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": [
+        "INFO-110"
+      ]
+    },
+    {
+      "codigo_materia": "MKT-200",
+      "codigo_sistema": "546",
+      "nombre": "MARKETING",
+      "categoria": "Específicas de la Carrera",
+      "subcategoria": "Electivas",
+      "creditos_presenciales": 4,
+      "practica_asistida": 0,
+      "creditos_totales": 4,
+      "prerrequisitos": []
+    }
+  ],
+  "malla_secuencia": [
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "INFO-110",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "ADM-160",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "LMO-106",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 1,
+      "semestre_nombre": "Primero",
+      "anio_lectivo": 2027,
+      "codigo_materia": "LMO-212",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "CONT-150",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "ADM-220",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": "DER-341",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 1,
+      "semestre_nro": 2,
+      "semestre_nombre": "Segundo",
+      "anio_lectivo": 2027,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 4"
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "CONT-250",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "CONT-350",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "CONT-210",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "MAT-110",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 3,
+      "semestre_nombre": "Tercero",
+      "anio_lectivo": 2028,
+      "codigo_materia": "ADM-300",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "CONT-211",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "MAT-250",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "CONT-300",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "CONT-380",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 2,
+      "semestre_nro": 4,
+      "semestre_nombre": "Cuarto",
+      "anio_lectivo": 2028,
+      "codigo_materia": "ECON-150",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "CONT-360",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "ADM-200",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "CONT-420",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "CONT-370",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 5,
+      "semestre_nombre": "Quinto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "CONT-230",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "SOC-161",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "CONT-531",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "CONT-280",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 4"
+    },
+    {
+      "curso": 3,
+      "semestre_nro": 6,
+      "semestre_nombre": "Sexto",
+      "anio_lectivo": 2029,
+      "codigo_materia": "FIN-410",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "ADM-400",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CONT-361",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CONT-460",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CONT-520",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 7,
+      "semestre_nombre": "Séptimo",
+      "anio_lectivo": 2030,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 4"
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CONT-402",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CONT-521",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CONT-430",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CONT-515",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 4,
+      "semestre_nro": 8,
+      "semestre_nombre": "Octavo",
+      "anio_lectivo": 2030,
+      "codigo_materia": "CONT-510",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": "ADM-550",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 4"
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 4"
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": "LMO-404",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 9,
+      "semestre_nombre": "Noveno",
+      "anio_lectivo": 2031,
+      "codigo_materia": null,
+      "es_slot_electiva": true,
+      "slot_nombre": "ELECTIVA 4"
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2031,
+      "codigo_materia": "CONT-597",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2031,
+      "codigo_materia": "CONT-598",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2031,
+      "codigo_materia": "LMO-501",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2031,
+      "codigo_materia": "INFO-516",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2031,
+      "codigo_materia": "LMO-502",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "MKT-200",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "CONT-500",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "CONT-401",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "ADM-350",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "CONT-545",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "CONT-550",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "ADM-340",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "DER-291",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "MAT-280",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "ADM-402",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "CONT-552",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "ECON-502",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "MAT-150",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    },
+    {
+      "curso": 5,
+      "semestre_nro": 10,
+      "semestre_nombre": "Décimo",
+      "anio_lectivo": 2026,
+      "codigo_materia": "ADM-553",
+      "es_slot_electiva": false,
+      "slot_nombre": null
+    }
+  ]
+}
