@@ -9,6 +9,7 @@ import {
   Post,
   Put,
   Query,
+  UseGuards,
 } from '@nestjs/common';
 import {
   ApiBearerAuth,
@@ -16,18 +17,26 @@ import {
   ApiQuery,
   ApiTags,
 } from '@nestjs/swagger';
+import { ALL_ROLES, RoleName } from '../auth/constants/roles.constant';
+import { Roles } from '../auth/decorators/roles.decorator';
+import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
+import { RolesGuard } from '../auth/guards/roles.guard';
 import { CarrerasService } from './carreras.service';
 import { CreateCarreraDto } from './dto/create-carrera.dto';
 import { UpdateCarreraDto } from './dto/update-carrera.dto';
 
 @ApiTags('Carreras')
 @ApiBearerAuth()
+@UseGuards(JwtAuthGuard, RolesGuard)
 @Controller('carreras')
 export class CarrerasController {
   constructor(private readonly carrerasService: CarrerasService) {}
 
   @Get()
-  @ApiOperation({ summary: 'Listar todas las carreras (filtro opcional por facultadId)' })
+  @Roles(...ALL_ROLES)
+  @ApiOperation({
+    summary: 'Listar todas las carreras (filtro opcional por facultadId)',
+  })
   @ApiQuery({
     name: 'facultadId',
     required: false,
@@ -42,18 +51,21 @@ export class CarrerasController {
   }
 
   @Get(':id')
+  @Roles(...ALL_ROLES)
   @ApiOperation({ summary: 'Obtener una carrera por ID' })
   findOne(@Param('id', ParseIntPipe) id: number) {
     return this.carrerasService.findOne(id);
   }
 
   @Post()
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR)
   @ApiOperation({ summary: 'Crear una nueva carrera' })
   create(@Body() createCarreraDto: CreateCarreraDto) {
     return this.carrerasService.create(createCarreraDto);
   }
 
   @Patch(':id')
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR)
   @ApiOperation({ summary: 'Actualizar parcialmente una carrera' })
   update(
     @Param('id', ParseIntPipe) id: number,
@@ -63,6 +75,7 @@ export class CarrerasController {
   }
 
   @Put(':id')
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR)
   @ApiOperation({ summary: 'Actualizar una carrera' })
   replace(
     @Param('id', ParseIntPipe) id: number,
@@ -72,6 +85,7 @@ export class CarrerasController {
   }
 
   @Delete(':id')
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR)
   @ApiOperation({ summary: 'Eliminar una carrera' })
   remove(@Param('id', ParseIntPipe) id: number) {
     return this.carrerasService.remove(id);

@@ -2,6 +2,7 @@ import { Injectable, Logger, OnModuleInit } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import * as bcrypt from 'bcryptjs';
 import { DataSource, Repository } from 'typeorm';
+import { RoleName } from '../auth/constants/roles.constant';
 import { Rol } from '../roles/entities/rol.entity';
 import { Usuario } from '../usuarios/entities/usuario.entity';
 import { seedMallas } from './seed-mallas';
@@ -23,34 +24,46 @@ export class SeederService implements OnModuleInit {
   }
 
   private async seed(): Promise<void> {
-    const rolAdmin = await this.seedRoles();
-    await this.seedAdminUser(rolAdmin);
+    const rolesMap = await this.seedRoles();
+    await this.seedUsers(rolesMap);
     await seedMallas(this.dataSource, this.logger);
   }
 
-  private async seedRoles(): Promise<Rol> {
-    const rolesIniciales = [
+  private async seedRoles(): Promise<Map<RoleName, Rol>> {
+    const rolesIniciales: Array<{ nombre: RoleName; descripcion: string }> = [
       {
-        nombre: 'ADMIN',
-        descripcion: 'Administrador general del sistema',
+        nombre: RoleName.ADMIN,
+        descripcion: 'Administrador general del sistema con control total',
       },
       {
-        nombre: 'DIRECTOR',
-        descripcion: 'Director de carrera / coordinación académica',
+        nombre: RoleName.COORDINADOR,
+        descripcion:
+          'Coordinador académico con gestión de estructura académica y mallas',
       },
       {
-        nombre: 'ESTUDIANTE',
-        descripcion: 'Estudiante de la UAA con acceso de consulta',
+        nombre: RoleName.SECRETARIA,
+        descripcion:
+          'Secretaría académica con gestión de usuarios no administradores y consulta',
+      },
+      {
+        nombre: RoleName.DOCENTE,
+        descripcion: 'Docente universitario con acceso de consulta académica',
+      },
+      {
+        nombre: RoleName.ESTUDIANTE,
+        descripcion: 'Estudiante de la UAA con acceso de consulta académica',
       },
     ];
 
+    const rolesMap = new Map<RoleName, Rol>();
+
     for (const data of rolesIniciales) {
-      const existe = await this.rolRepository.findOne({
+      let rol = await this.rolRepository.findOne({
         where: { nombre: data.nombre },
       });
-      if (!existe) {
+      if (!rol) {
         this.logger.log(`Insertando rol inicial: ${data.nombre}`);
-        await this.rolRepository.save(
+        rol = await this.rolRepository.save(
           this.rolRepository.create({
             nombre: data.nombre,
             descripcion: data.descripcion,
@@ -58,46 +71,86 @@ export class SeederService implements OnModuleInit {
           }),
         );
       }
+      rolesMap.set(data.nombre, rol);
     }
 
-    const rolAdmin = await this.rolRepository.findOne({
-      where: { nombre: 'ADMIN' },
-    });
-    if (!rolAdmin) {
-      return this.rolRepository.save(
-        this.rolRepository.create({
-          nombre: 'ADMIN',
-          descripcion: 'Administrador general del sistema',
-          activo: true,
-        }),
-      );
-    }
-    return rolAdmin;
+    return rolesMap;
   }
 
-  private async seedAdminUser(rolAdmin: Rol): Promise<void> {
-    const adminExistente = await this.usuarioRepository.findOne({
-      where: { email: 'admin@uaa.edu.py' },
-    });
-    if (adminExistente) {
-      return;
-    }
-
-    this.logger.log(
-      'Insertando usuario administrador inicial (admin@uaa.edu.py)...',
-    );
-    const password_hash = await bcrypt.hash('admin123', 10);
-
-    await this.usuarioRepository.save(
-      this.usuarioRepository.create({
+  private async seedUsers(rolesMap: Map<RoleName, Rol>): Promise<void> {
+    const usuariosIniciales: Array<{
+      nombre_completo: string;
+      ci: string;
+      email: string;
+      password: string;
+      rol: RoleName;
+    }> = [
+      {
         nombre_completo: 'Administrador UAA',
         ci: '1000001',
         email: 'admin@uaa.edu.py',
-        password_hash,
-        activo: true,
-        rol_id: rolAdmin.id,
-        rol: rolAdmin,
-      }),
-    );
+        password: 'admin123',
+        rol: RoleName.ADMIN,
+      },
+      {
+        nombre_completo: 'Coordinador Académico UAA',
+        ci: '1000002',
+        email: 'coordinador@uaa.edu.py',
+        password: 'Uaa2026*',
+        rol: RoleName.COORDINADOR,
+      },
+      {
+        nombre_completo: 'Secretaría Académica UAA',
+        ci: '1000003',
+        email: 'secretaria@uaa.edu.py',
+        password: 'Uaa2026*',
+        rol: RoleName.SECRETARIA,
+      },
+      {
+        nombre_completo: 'Docente Universitario UAA',
+        ci: '1000004',
+        email: 'docente@uaa.edu.py',
+        password: 'Uaa2026*',
+        rol: RoleName.DOCENTE,
+      },
+      {
+        nombre_completo: 'Estudiante UAA',
+        ci: '1000005',
+        email: 'estudiante@uaa.edu.py',
+        password: 'Uaa2026*',
+        rol: RoleName.ESTUDIANTE,
+      },
+    ];
+
+    for (const data of usuariosIniciales) {
+      const existente = await this.usuarioRepository.findOne({
+        where: [{ email: data.email }, { ci: data.ci }],
+      });
+      if (existente) {
+        continue;
+      }
+
+      const rol = rolesMap.get(data.rol);
+      if (!rol) {
+        continue;
+      }
+
+      this.logger.log(
+        `Insertando usuario inicial: ${data.email} (rol ${data.rol})`,
+      );
+      const password_hash = await bcrypt.hash(data.password, 10);
+
+      await this.usuarioRepository.save(
+        this.usuarioRepository.create({
+          nombre_completo: data.nombre_completo,
+          ci: data.ci,
+          email: data.email,
+          password_hash,
+          activo: true,
+          rol_id: rol.id,
+          rol,
+        }),
+      );
+    }
   }
 }

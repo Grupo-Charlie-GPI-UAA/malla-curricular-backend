@@ -9,6 +9,7 @@ import {
   Post,
   Put,
   Query,
+  UseGuards,
 } from '@nestjs/common';
 import {
   ApiBearerAuth,
@@ -16,17 +17,23 @@ import {
   ApiQuery,
   ApiTags,
 } from '@nestjs/swagger';
+import { ALL_ROLES, RoleName } from '../auth/constants/roles.constant';
+import { Roles } from '../auth/decorators/roles.decorator';
+import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
+import { RolesGuard } from '../auth/guards/roles.guard';
 import { CreatePlanEstudioDto } from './dto/create-plan-estudio.dto';
 import { UpdatePlanEstudioDto } from './dto/update-plan-estudio.dto';
 import { PlanesEstudioService } from './planes-estudio.service';
 
 @ApiTags('Planes de Estudio')
 @ApiBearerAuth()
+@UseGuards(JwtAuthGuard, RolesGuard)
 @Controller('planes-estudio')
 export class PlanesEstudioController {
   constructor(private readonly planesEstudioService: PlanesEstudioService) {}
 
   @Get()
+  @Roles(...ALL_ROLES)
   @ApiOperation({
     summary: 'Listar todos los planes de estudio (filtro opcional por carreraId)',
   })
@@ -44,18 +51,21 @@ export class PlanesEstudioController {
   }
 
   @Get(':id')
+  @Roles(...ALL_ROLES)
   @ApiOperation({ summary: 'Obtener un plan de estudios por ID' })
   findOne(@Param('id', ParseIntPipe) id: number) {
     return this.planesEstudioService.findOne(id);
   }
 
   @Post()
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR)
   @ApiOperation({ summary: 'Crear un nuevo plan de estudios' })
   create(@Body() createPlanEstudioDto: CreatePlanEstudioDto) {
     return this.planesEstudioService.create(createPlanEstudioDto);
   }
 
   @Patch(':id')
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR)
   @ApiOperation({ summary: 'Actualizar parcialmente un plan de estudios' })
   update(
     @Param('id', ParseIntPipe) id: number,
@@ -65,6 +75,7 @@ export class PlanesEstudioController {
   }
 
   @Put(':id')
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR)
   @ApiOperation({ summary: 'Actualizar un plan de estudios' })
   replace(
     @Param('id', ParseIntPipe) id: number,
@@ -74,6 +85,7 @@ export class PlanesEstudioController {
   }
 
   @Delete(':id')
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR)
   @ApiOperation({ summary: 'Eliminar un plan de estudios' })
   remove(@Param('id', ParseIntPipe) id: number) {
     return this.planesEstudioService.remove(id);

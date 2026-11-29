@@ -9,6 +9,7 @@ import {
   Post,
   Put,
   Query,
+  UseGuards,
 } from '@nestjs/common';
 import {
   ApiBearerAuth,
@@ -16,12 +17,17 @@ import {
   ApiQuery,
   ApiTags,
 } from '@nestjs/swagger';
+import { ALL_ROLES, RoleName } from '../auth/constants/roles.constant';
+import { Roles } from '../auth/decorators/roles.decorator';
+import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
+import { RolesGuard } from '../auth/guards/roles.guard';
 import { CreatePlanAsignaturaDto } from './dto/create-plan-asignatura.dto';
 import { UpdatePlanAsignaturaDto } from './dto/update-plan-asignatura.dto';
 import { PlanAsignaturasService } from './plan-asignaturas.service';
 
 @ApiTags('Plan Asignaturas (Estructura Semestral)')
 @ApiBearerAuth()
+@UseGuards(JwtAuthGuard, RolesGuard)
 @Controller('plan-asignaturas')
 export class PlanAsignaturasController {
   constructor(
@@ -29,6 +35,7 @@ export class PlanAsignaturasController {
   ) {}
 
   @Get()
+  @Roles(...ALL_ROLES)
   @ApiOperation({
     summary:
       'Listar estructura semestral ordenada por numero_semestre y orden (filtro opcional por planEstudioId)',
@@ -47,18 +54,21 @@ export class PlanAsignaturasController {
   }
 
   @Get(':id')
+  @Roles(...ALL_ROLES)
   @ApiOperation({ summary: 'Obtener un registro plan-asignatura por ID' })
   findOne(@Param('id', ParseIntPipe) id: number) {
     return this.planAsignaturasService.findOne(id);
   }
 
   @Post()
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR)
   @ApiOperation({ summary: 'Agregar una asignatura o slot optativo a un plan' })
   create(@Body() createPlanAsignaturaDto: CreatePlanAsignaturaDto) {
     return this.planAsignaturasService.create(createPlanAsignaturaDto);
   }
 
   @Patch(':id')
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR)
   @ApiOperation({
     summary: 'Actualizar parcialmente un registro plan-asignatura',
   })
@@ -70,6 +80,7 @@ export class PlanAsignaturasController {
   }
 
   @Put(':id')
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR)
   @ApiOperation({ summary: 'Actualizar un registro plan-asignatura' })
   replace(
     @Param('id', ParseIntPipe) id: number,
@@ -79,6 +90,7 @@ export class PlanAsignaturasController {
   }
 
   @Delete(':id')
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR)
   @ApiOperation({ summary: 'Eliminar un registro plan-asignatura' })
   remove(@Param('id', ParseIntPipe) id: number) {
     return this.planAsignaturasService.remove(id);

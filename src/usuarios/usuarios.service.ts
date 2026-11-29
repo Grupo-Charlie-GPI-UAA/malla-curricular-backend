@@ -1,11 +1,13 @@
 import {
   ConflictException,
+  ForbiddenException,
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import * as bcrypt from 'bcryptjs';
 import { Repository } from 'typeorm';
+import { RoleName } from '../auth/constants/roles.constant';
 import { Rol } from '../roles/entities/rol.entity';
 import { CreateUsuarioDto } from './dto/create-usuario.dto';
 import { UpdateUsuarioDto } from './dto/update-usuario.dto';
@@ -21,6 +23,16 @@ export class UsuariosService {
     @InjectRepository(Rol)
     private readonly rolRepository: Repository<Rol>,
   ) {}
+
+  private isSecretaria(actor?: Usuario): boolean {
+    return (
+      actor?.rol?.nombre?.trim().toUpperCase() === String(RoleName.SECRETARIA)
+    );
+  }
+
+  private isAdminRole(rol?: Rol | null): boolean {
+    return rol?.nombre?.trim().toUpperCase() === String(RoleName.ADMIN);
+  }
 
   async findAll(): Promise<Usuario[]> {
     return this.usuarioRepository.find({
@@ -49,7 +61,10 @@ export class UsuariosService {
       .getOne();
   }
 
-  async create(createUsuarioDto: CreateUsuarioDto): Promise<Usuario> {
+  async create(
+    createUsuarioDto: CreateUsuarioDto,
+    actor?: Usuario,
+  ): Promise<Usuario> {
     const email = createUsuarioDto.email.trim().toLowerCase();
     const ci = createUsuarioDto.ci.trim();
 
@@ -64,6 +79,13 @@ export class UsuariosService {
         `Rol con id ${createUsuarioDto.rol_id} no encontrado`,
       );
     }
+
+    if (this.isSecretaria(actor) && this.isAdminRole(rol)) {
+      throw new ForbiddenException(
+        'El rol SECRETARIA no tiene permisos para crear usuarios con rol ADMIN',
+      );
+    }
+
     if (existenteEmail) {
       throw new ConflictException(`Ya existe un usuario con el email "${email}"`);
     }
@@ -93,8 +115,15 @@ export class UsuariosService {
   async update(
     id: number,
     updateUsuarioDto: UpdateUsuarioDto,
+    actor?: Usuario,
   ): Promise<Usuario> {
     const usuario = await this.findOne(id);
+
+    if (this.isSecretaria(actor) && this.isAdminRole(usuario.rol)) {
+      throw new ForbiddenException(
+        'El rol SECRETARIA no tiene permisos para editar usuarios con rol ADMIN',
+      );
+    }
 
     if (updateUsuarioDto.email !== undefined) {
       const email = updateUsuarioDto.email.trim().toLowerCase();
@@ -133,6 +162,11 @@ export class UsuariosService {
           `Rol con id ${updateUsuarioDto.rol_id} no encontrado`,
         );
       }
+      if (this.isSecretaria(actor) && this.isAdminRole(rol)) {
+        throw new ForbiddenException(
+          'El rol SECRETARIA no tiene permisos para asignar el rol ADMIN',
+        );
+      }
       usuario.rol_id = rol.id;
       usuario.rol = rol;
     }
@@ -156,7 +190,16 @@ export class UsuariosService {
     return this.findOne(id);
   }
 
-  async remove(id: number): Promise<{ message: string; id: number }> {
+  async remove(
+    id: number,
+    actor?: Usuario,
+  ): Promise<{ message: string; id: number }> {
+    if (this.isSecretaria(actor)) {
+      throw new ForbiddenException(
+        'El rol SECRETARIA no tiene permisos para eliminar usuarios',
+      );
+    }
+
     const usuario = await this.findOne(id);
     await this.usuarioRepository.remove(usuario);
     return { message: `Usuario con id ${id} eliminado correctamente`, id };
