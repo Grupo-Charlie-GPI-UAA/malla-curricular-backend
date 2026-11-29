@@ -258,8 +258,8 @@ function isGenericOptativaSlot(
 
 function resolveMallasDirectory(): string | null {
   const candidates = [
-    path.resolve(process.cwd(), 'data', 'mallas'),
-    path.resolve(__dirname, '..', '..', 'data', 'mallas'),
+    path.join(process.cwd(), 'data', 'mallas'),
+    path.join(__dirname, '..', '..', 'data', 'mallas'),
   ];
 
   for (const candidate of candidates) {
@@ -271,10 +271,10 @@ function resolveMallasDirectory(): string | null {
 }
 
 function loadEnvIfNeeded(): void {
-  if (process.env.DB_HOST && process.env.DB_NAME) {
+  if (process.env.DATABASE_URL || (process.env.DB_HOST && process.env.DB_NAME)) {
     return;
   }
-  const envPath = path.resolve(process.cwd(), '.env');
+  const envPath = path.join(process.cwd(), '.env');
   if (!fs.existsSync(envPath)) {
     return;
   }
@@ -702,13 +702,23 @@ export async function seedMallas(
 async function runCli(): Promise<void> {
   loadEnvIfNeeded();
 
+  const databaseUrl = process.env.DATABASE_URL?.trim();
+  const synchronize = process.env.DB_SYNCHRONIZE !== 'false';
+
   const dataSource = new DataSource({
     type: 'postgres',
-    host: process.env.DB_HOST ?? 'localhost',
-    port: Number(process.env.DB_PORT ?? '5432'),
-    username: process.env.DB_USERNAME ?? 'postgres',
-    password: process.env.DB_PASSWORD ?? '',
-    database: process.env.DB_NAME ?? 'malla_curricular_uaa',
+    ...(databaseUrl
+      ? {
+          url: databaseUrl,
+          ssl: { rejectUnauthorized: false },
+        }
+      : {
+          host: process.env.DB_HOST ?? 'localhost',
+          port: Number(process.env.DB_PORT ?? '5432'),
+          username: process.env.DB_USERNAME ?? 'postgres',
+          password: process.env.DB_PASSWORD ?? '',
+          database: process.env.DB_NAME ?? 'malla_curricular_uaa',
+        }),
     entities: [
       Rol,
       Usuario,
@@ -718,7 +728,7 @@ async function runCli(): Promise<void> {
       Asignatura,
       PlanAsignatura,
     ],
-    synchronize: true,
+    synchronize,
   });
 
   await dataSource.initialize();

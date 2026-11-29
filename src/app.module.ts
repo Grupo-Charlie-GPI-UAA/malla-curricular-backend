@@ -24,7 +24,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
       isGlobal: true,
     }),
     ServeStaticModule.forRoot({
-      rootPath: join(__dirname, '..', 'public'),
+      rootPath: join(process.cwd(), 'public'),
       exclude: /^\/api(\/|$)/,
     }),
     // Distributed tracing, auto-correlated logs, request/job metrics, error
@@ -37,18 +37,36 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     }),
     TypeOrmModule.forRootAsync({
       inject: [ConfigService],
-      useFactory: (configService: ConfigService) => ({
-        type: 'postgres',
-        host: configService.getOrThrow<string>('DB_HOST'),
-        port: Number(configService.get<string>('DB_PORT', '5432')),
-        username: configService.getOrThrow<string>('DB_USERNAME'),
-        password: configService.getOrThrow<string>('DB_PASSWORD'),
-        database: configService.getOrThrow<string>('DB_NAME'),
-        synchronize: true,
-        autoLoadEntities: true,
-        retryAttempts: 2,
-        retryDelay: 1000,
-      }),
+      useFactory: (configService: ConfigService) => {
+        const databaseUrl = configService.get<string>('DATABASE_URL')?.trim();
+        const synchronize =
+          configService.get<string>('DB_SYNCHRONIZE') !== 'false';
+
+        if (databaseUrl) {
+          return {
+            type: 'postgres' as const,
+            url: databaseUrl,
+            ssl: { rejectUnauthorized: false },
+            synchronize,
+            autoLoadEntities: true,
+            retryAttempts: 2,
+            retryDelay: 1000,
+          };
+        }
+
+        return {
+          type: 'postgres' as const,
+          host: configService.get<string>('DB_HOST', 'localhost'),
+          port: Number(configService.get<string>('DB_PORT', '5432')),
+          username: configService.getOrThrow<string>('DB_USERNAME'),
+          password: configService.getOrThrow<string>('DB_PASSWORD'),
+          database: configService.getOrThrow<string>('DB_NAME'),
+          synchronize,
+          autoLoadEntities: true,
+          retryAttempts: 2,
+          retryDelay: 1000,
+        };
+      },
     }),
     RolesModule,
     UsuariosModule,
