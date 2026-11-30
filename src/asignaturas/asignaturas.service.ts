@@ -8,12 +8,15 @@ import { Repository } from 'typeorm';
 import { CreateAsignaturaDto } from './dto/create-asignatura.dto';
 import { UpdateAsignaturaDto } from './dto/update-asignatura.dto';
 import { Asignatura } from './entities/asignatura.entity';
+import { PlanAsignatura } from '../plan-asignaturas/entities/plan-asignatura.entity';
 
 @Injectable()
 export class AsignaturasService {
   constructor(
     @InjectRepository(Asignatura)
     private readonly asignaturaRepository: Repository<Asignatura>,
+    @InjectRepository(PlanAsignatura)
+    private readonly planAsignaturaRepository: Repository<PlanAsignatura>,
   ) { }
 
   async findAll(): Promise<Asignatura[]> {
@@ -94,6 +97,19 @@ export class AsignaturasService {
 
   async remove(id: number): Promise<{ message: string; id: number }> {
     const asignatura = await this.findOne(id);
+    const referencias = await this.planAsignaturaRepository.count({
+      where: {
+        asignatura: {
+          id: id,
+        },
+      },
+    });
+
+    if (referencias > 0) {
+      throw new ConflictException(
+        'No se puede eliminar: la asignatura está asociada a un plan de estudio',
+      );
+    }
     try {
       await this.asignaturaRepository.remove(asignatura);
     } catch (error) {
@@ -104,6 +120,6 @@ export class AsignaturasService {
       }
       throw error;
     }
-    return { message: `Asignatura con id ${id} eliminada correctamente`, id };
+    return { message: `Asignatura con id ${id} eliminada correctamente`, id: Number(id), };
   }
 }
