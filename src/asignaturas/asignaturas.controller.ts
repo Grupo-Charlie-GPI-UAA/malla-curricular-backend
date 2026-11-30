@@ -24,7 +24,7 @@ import { UpdateAsignaturaDto } from './dto/update-asignatura.dto';
 @UseGuards(JwtAuthGuard, RolesGuard)
 @Controller('asignaturas')
 export class AsignaturasController {
-  constructor(private readonly asignaturasService: AsignaturasService) {}
+  constructor(private readonly asignaturasService: AsignaturasService) { }
 
   @Get()
   @Roles(...ALL_ROLES)
@@ -59,12 +59,12 @@ export class AsignaturasController {
 
   @Put(':id')
   @Roles(RoleName.ADMIN, RoleName.COORDINADOR)
-  @ApiOperation({ summary: 'Actualizar una asignatura' })
+  @ApiOperation({ summary: 'Reemplazar una asignatura' })
   replace(
     @Param('id', ParseIntPipe) id: number,
-    @Body() updateAsignaturaDto: UpdateAsignaturaDto,
+    @Body() createAsignaturaDto: CreateAsignaturaDto,
   ) {
-    return this.asignaturasService.update(id, updateAsignaturaDto);
+    return this.asignaturasService.update(id, createAsignaturaDto);
   }
 
   @Delete(':id')

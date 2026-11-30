@@ -5,6 +5,7 @@ import {
   IsNotEmpty,
   IsOptional,
   IsString,
+  Matches,
   MaxLength,
   Min,
 } from 'class-validator';
@@ -13,6 +14,7 @@ export class CreateAsignaturaDto {
   @ApiProperty({ example: 'INF101', description: 'Código único de la asignatura' })
   @IsString()
   @IsNotEmpty()
+  @Matches(/\S/, { message: 'codigo no puede estar vacío' })
   @MaxLength(30)
   codigo: string;
 
@@ -22,6 +24,7 @@ export class CreateAsignaturaDto {
   })
   @IsString()
   @IsNotEmpty()
+  @Matches(/\S/, { message: 'nombre no puede estar vacío' })
   @MaxLength(150)
   nombre: string;
 
