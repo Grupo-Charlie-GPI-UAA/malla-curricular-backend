@@ -6,6 +6,7 @@ import {
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 import { Facultad } from '../facultades/entities/facultad.entity';
+import { PlanEstudio } from '../planes-estudio/entities/plan-estudio.entity';
 import { CreateCarreraDto } from './dto/create-carrera.dto';
 import { UpdateCarreraDto } from './dto/update-carrera.dto';
 import { Carrera } from './entities/carrera.entity';
@@ -17,6 +18,8 @@ export class CarrerasService {
     private readonly carreraRepository: Repository<Carrera>,
     @InjectRepository(Facultad)
     private readonly facultadRepository: Repository<Facultad>,
+    @InjectRepository(PlanEstudio)
+    private readonly planEstudioRepository: Repository<PlanEstudio>,
   ) {}
 
   async findAll(facultadId?: number): Promise<Carrera[]> {
@@ -126,7 +129,31 @@ export class CarrerasService {
 
   async remove(id: number): Promise<{ message: string; id: number }> {
     const carrera = await this.findOne(id);
-    await this.carreraRepository.remove(carrera);
+    const planesAsociados = await this.planEstudioRepository.count({
+      where: { carrera_id: id },
+    });
+
+    if (planesAsociados > 0) {
+      throw new ConflictException(
+        'No se puede eliminar la carrera porque tiene planes de estudio asociados',
+      );
+    }
+
+    try {
+      await this.carreraRepository.remove(carrera);
+    } catch (error) {
+      const pgError = error as {
+        code?: string;
+        driverError?: { code?: string };
+      };
+      if (pgError.code === '23503' || pgError.driverError?.code === '23503') {
+        throw new ConflictException(
+          'No se puede eliminar la carrera porque tiene planes de estudio asociados',
+        );
+      }
+      throw error;
+    }
+
     return { message: `Carrera con id ${id} eliminada correctamente`, id };
   }
 }

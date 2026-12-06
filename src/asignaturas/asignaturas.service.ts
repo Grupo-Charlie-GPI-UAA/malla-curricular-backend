@@ -1,4 +1,5 @@
 import {
+  BadRequestException,
   ConflictException,
   Injectable,
   NotFoundException,
@@ -34,6 +35,15 @@ export class AsignaturasService {
   }
 
   async create(createAsignaturaDto: CreateAsignaturaDto): Promise<Asignatura> {
+    if (
+      createAsignaturaDto.creditos !==
+      createAsignaturaDto.horas_teoricas + createAsignaturaDto.horas_practicas
+    ) {
+      throw new BadRequestException(
+        'El total de créditos debe ser igual a la suma de créditos presenciales y créditos de práctica',
+      );
+    }
+
     const codigo = createAsignaturaDto.codigo.trim().toUpperCase();
     const existente = await this.asignaturaRepository.findOne({
       where: { codigo },
@@ -76,11 +86,28 @@ export class AsignaturasService {
       asignatura.codigo = codigo;
     }
 
+    const horasTeoricas =
+      updateAsignaturaDto.horas_teoricas ?? asignatura.horas_teoricas;
+    const horasPracticas =
+      updateAsignaturaDto.horas_practicas ?? asignatura.horas_practicas;
+    const sumaCreditos = horasTeoricas + horasPracticas;
+
+    if (updateAsignaturaDto.creditos !== undefined) {
+      if (updateAsignaturaDto.creditos !== sumaCreditos) {
+        throw new BadRequestException(
+          'El total de créditos debe ser igual a la suma de créditos presenciales y créditos de práctica',
+        );
+      }
+      asignatura.creditos = updateAsignaturaDto.creditos;
+    } else if (
+      updateAsignaturaDto.horas_teoricas !== undefined ||
+      updateAsignaturaDto.horas_practicas !== undefined
+    ) {
+      asignatura.creditos = sumaCreditos;
+    }
+
     if (updateAsignaturaDto.nombre !== undefined) {
       asignatura.nombre = updateAsignaturaDto.nombre.trim();
-    }
-    if (updateAsignaturaDto.creditos !== undefined) {
-      asignatura.creditos = updateAsignaturaDto.creditos;
     }
     if (updateAsignaturaDto.horas_teoricas !== undefined) {
       asignatura.horas_teoricas = updateAsignaturaDto.horas_teoricas;
