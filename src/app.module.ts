@@ -15,6 +15,7 @@ import { PlanAsignaturasModule } from './plan-asignaturas/plan-asignaturas.modul
 import { PlanesEstudioModule } from './planes-estudio/planes-estudio.module';
 import { RolesModule } from './roles/roles.module';
 import { UsuariosModule } from './usuarios/usuarios.module';
+import { HistorialAcademicoModule } from './historial-academico/historial-academico.module';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -77,6 +78,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     AsignaturasModule,
     PlanAsignaturasModule,
     DatabaseModule,
+    HistorialAcademicoModule,
   ],
   controllers: [AppController],
   providers: [AppService],
