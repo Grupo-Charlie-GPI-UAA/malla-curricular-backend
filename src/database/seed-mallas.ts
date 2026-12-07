@@ -10,7 +10,10 @@ import {
   TipoPlanAsignatura,
 } from '../plan-asignaturas/entities/plan-asignatura.entity';
 import { PlanEstudio } from '../planes-estudio/entities/plan-estudio.entity';
+import { Correlativa } from '../prerrequisitos/entities/correlativa.entity';
+import { RequisitoCreditos } from '../prerrequisitos/entities/requisito-creditos.entity';
 import { Rol } from '../roles/entities/rol.entity';
+import { seedCorrelativas } from './seed-correlativas';
 import { Usuario } from '../usuarios/entities/usuario.entity';
 
 interface MateriaFormatoA {
@@ -75,9 +78,17 @@ export interface AtypicalReportItem {
   notes: string[];
 }
 
+/** Plan de estudios creado (o encontrado) a partir de un archivo JSON. */
+export interface PlanCargado {
+  file: string;
+  filePath: string;
+  planEstudioId: number;
+}
+
 export interface SeedMallasSummary {
   filesProcessed: number;
   atypicalFiles: AtypicalReportItem[];
+  planesCargados: PlanCargado[];
   counts: {
     roles: number;
     usuarios: number;
@@ -312,6 +323,7 @@ export async function seedMallas(
   const usuarioRepo = dataSource.getRepository(Usuario);
 
   const atypicalFiles: AtypicalReportItem[] = [];
+  const planesCargados: PlanCargado[] = [];
 
   if (!mallasDir) {
     logger.warn(
@@ -320,6 +332,7 @@ export async function seedMallas(
     return {
       filesProcessed: 0,
       atypicalFiles,
+      planesCargados,
       counts: {
         roles: await rolRepo.count(),
         usuarios: await usuarioRepo.count(),
@@ -519,6 +532,8 @@ export async function seedMallas(
       );
     }
 
+    planesCargados.push({ file, filePath, planEstudioId: planEstudio.id });
+
     // Build subject catalog (find-or-create by codigo) and plan_asignaturas items
     interface PendingPlanAsignatura {
       numero_semestre: number;
@@ -695,6 +710,7 @@ export async function seedMallas(
   return {
     filesProcessed: files.length,
     atypicalFiles,
+    planesCargados,
     counts,
   };
 }
@@ -727,6 +743,8 @@ async function runCli(): Promise<void> {
       PlanEstudio,
       Asignatura,
       PlanAsignatura,
+      Correlativa,
+      RequisitoCreditos,
     ],
     synchronize,
   });
@@ -735,6 +753,7 @@ async function runCli(): Promise<void> {
 
   try {
     const summary = await seedMallas(dataSource, console);
+    await seedCorrelativas(dataSource, summary.planesCargados, console);
 
     console.log('\n=== CONTEO FINAL EN BASE DE DATOS ===');
     console.table(summary.counts);

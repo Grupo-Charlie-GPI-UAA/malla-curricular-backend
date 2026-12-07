@@ -13,6 +13,7 @@ import { DatabaseModule } from './database/database.module';
 import { FacultadesModule } from './facultades/facultades.module';
 import { PlanAsignaturasModule } from './plan-asignaturas/plan-asignaturas.module';
 import { PlanesEstudioModule } from './planes-estudio/planes-estudio.module';
+import { PrerrequisitosModule } from './prerrequisitos/prerrequisitos.module';
 import { RolesModule } from './roles/roles.module';
 import { UsuariosModule } from './usuarios/usuarios.module';
 
@@ -76,6 +77,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     PlanesEstudioModule,
     AsignaturasModule,
     PlanAsignaturasModule,
+    PrerrequisitosModule,
     DatabaseModule,
   ],
   controllers: [AppController],
