@@ -1,4 +1,4 @@
-import { BadRequestException , ConflictException, Injectable, NotFoundException } from '@nestjs/common';
+import { BadRequestException, ConflictException, Injectable, NotFoundException } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 import { EstadoHistorial, HistorialAcademico } from './entities/historial-academico.entity';
@@ -24,7 +24,12 @@ export class HistorialAcademicoService {
     if (!(await this.asignaturas.existsBy({ id: dto.asignatura_id })))
       throw new NotFoundException('La asignatura no existe');
 
-    // AQUÍ irá la validación de prerrequisitos y créditos (Módulo 4)
+
+
+
+
+
+
 
     try {
       const creado = await this.repo.save(
@@ -120,7 +125,9 @@ export class HistorialAcademicoService {
         continue;
       }
 
-      // AQUÍ irá la validación de prerrequisitos y créditos (Módulo 4)
+
+
+
 
       await this.repo.save(
         this.repo.create({
