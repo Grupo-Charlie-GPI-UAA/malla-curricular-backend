@@ -9,6 +9,7 @@ import {
 } from 'typeorm';
 import { Usuario } from '../../usuarios/entities/usuario.entity';
 import { Asignatura } from '../../asignaturas/entities/asignatura.entity';
+import { PlanEstudio } from '../../planes-estudio/entities/plan-estudio.entity';
 
 export enum EstadoHistorial {
     APROBADO = 'APROBADO',
@@ -68,4 +69,10 @@ export class HistorialAcademico {
     })
     @JoinColumn({ name: 'asignatura_id' })
     asignatura: Asignatura;
+
+    @Column({ name: 'plan_estudio_id', type: 'int', nullable: true })
+    plan_estudio_id: number | null;
+    @ManyToOne(() => PlanEstudio, { nullable: true, onDelete: 'SET NULL' })
+    @JoinColumn({ name: 'plan_estudio_id' })
+    plan_estudio: PlanEstudio | null;
 }

@@ -8,13 +8,16 @@ export class CreateHistorialAcademicoDto {
     @IsInt()
     asignatura_id: number;
 
+    @IsInt()
+    plan_estudio_id: number;
+
     @Matches(/^\d{4}-[12]$/, { message: 'periodo debe tener el formato 2026-1' })
     periodo: string;
 
     @IsOptional()
     @IsNumber()
     @Min(0)
-    @Max(5) // ajusta a tu escala de notas
+    @Max(5)
     nota?: number;
 
     @IsEnum(EstadoHistorial)
