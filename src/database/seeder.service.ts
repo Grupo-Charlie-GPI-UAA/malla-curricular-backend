@@ -5,6 +5,7 @@ import { DataSource, Repository } from 'typeorm';
 import { RoleName } from '../auth/constants/roles.constant';
 import { Rol } from '../roles/entities/rol.entity';
 import { Usuario } from '../usuarios/entities/usuario.entity';
+import { seedCorrelativas } from './seed-correlativas';
 import { seedMallas } from './seed-mallas';
 
 @Injectable()
@@ -26,7 +27,8 @@ export class SeederService implements OnModuleInit {
   private async seed(): Promise<void> {
     const rolesMap = await this.seedRoles();
     await this.seedUsers(rolesMap);
-    await seedMallas(this.dataSource, this.logger);
+    const { planesCargados } = await seedMallas(this.dataSource, this.logger);
+    await seedCorrelativas(this.dataSource, planesCargados, this.logger);
   }
 
   private async seedRoles(): Promise<Map<RoleName, Rol>> {
