@@ -1,11 +1,13 @@
 import {
   BadRequestException,
   ConflictException,
+  ForbiddenException,
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { In, Repository } from 'typeorm';
+import { RoleName } from '../auth/constants/roles.constant';
 import { EstadoHistorial, HistorialAcademico } from './entities/historial-academico.entity';
 import { Usuario } from '../usuarios/entities/usuario.entity';
 import { Asignatura } from '../asignaturas/entities/asignatura.entity';
@@ -134,10 +136,27 @@ export class HistorialAcademicoService {
     }
   }
 
-  findAll(usuario_id?: number, periodo?: string, estado?: EstadoHistorial) {
+  private isEstudiante(actor?: Usuario): boolean {
+    const roleName =
+      typeof actor?.rol === 'string' ? actor.rol : actor?.rol?.nombre;
+    return roleName?.trim().toUpperCase() === String(RoleName.ESTUDIANTE);
+  }
+
+  findAll(
+    usuario_id?: number,
+    periodo?: string,
+    estado?: EstadoHistorial,
+    actor?: Usuario,
+  ) {
+    const effectiveUsuarioId = this.isEstudiante(actor)
+      ? actor!.id
+      : usuario_id;
+
     return this.repo.find({
       where: {
-        ...(usuario_id && { usuario_id }),
+        ...(effectiveUsuarioId !== undefined && {
+          usuario_id: effectiveUsuarioId,
+        }),
         ...(periodo && { periodo }),
         ...(estado && { estado }),
       },
@@ -145,15 +164,33 @@ export class HistorialAcademicoService {
     });
   }
 
-  async findOne(id: number) {
+  async findOne(id: number, actor?: Usuario) {
     const h = await this.repo.findOneBy({ id });
     if (!h) throw new NotFoundException('Registro no encontrado');
+    if (this.isEstudiante(actor) && h.usuario_id !== actor!.id) {
+      throw new ForbiddenException(
+        'No tiene permisos para consultar el historial de otro estudiante',
+      );
+    }
     return h;
   }
 
   async update(id: number, dto: UpdateHistorialAcademicoDto) {
     await this.findOne(id);
-    await this.repo.update(id, dto);
+    try {
+      await this.repo.update(id, dto);
+    } catch (error) {
+      const pgError = error as {
+        code?: string;
+        driverError?: { code?: string };
+      };
+      if (pgError.code === '23505' || pgError.driverError?.code === '23505') {
+        throw new ConflictException(
+          'Ya existe un registro de historial académico para ese estudiante, asignatura y período',
+        );
+      }
+      throw error;
+    }
     return this.findOne(id);
   }
 

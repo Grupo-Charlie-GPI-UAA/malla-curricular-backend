@@ -9,16 +9,23 @@ import {
   Patch,
   Post,
   Query,
+  Request,
   UploadedFile,
   UseGuards,
   UseInterceptors,
 } from '@nestjs/common';
 import { FileInterceptor } from '@nestjs/platform-express';
-import { ApiBearerAuth, ApiOperation, ApiTags } from '@nestjs/swagger';
+import {
+  ApiBearerAuth,
+  ApiConsumes,
+  ApiOperation,
+  ApiTags,
+} from '@nestjs/swagger';
 import { ALL_ROLES, RoleName } from '../auth/constants/roles.constant';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
+import type { Usuario } from '../usuarios/entities/usuario.entity';
 import { HistorialAcademicoService } from './historial-academico.service';
 import { CreateHistorialAcademicoDto } from './dto/create-historial-academico.dto';
 import { UpdateHistorialAcademicoDto } from './dto/update-historial-academico.dto';
@@ -40,6 +47,7 @@ export class HistorialAcademicoController {
 
   @Post('importar')
   @Roles(RoleName.ADMIN, RoleName.COORDINADOR)
+  @ApiConsumes('multipart/form-data')
   @ApiOperation({ summary: 'Importar historial académico desde un archivo JSON' })
   @UseInterceptors(FileInterceptor('archivo'))
   importar(@UploadedFile() archivo: { buffer: Buffer }) {
@@ -57,18 +65,27 @@ export class HistorialAcademicoController {
   @Roles(...ALL_ROLES)
   @ApiOperation({ summary: 'Listar el historial académico (filtros: usuario_id, periodo, estado)' })
   findAll(
+    @Request() req: { user: Usuario },
     @Query('usuario_id') usuario_id?: string,
     @Query('periodo') periodo?: string,
     @Query('estado') estado?: EstadoHistorial,
   ) {
-    return this.service.findAll(usuario_id ? +usuario_id : undefined, periodo, estado);
+    return this.service.findAll(
+      usuario_id ? +usuario_id : undefined,
+      periodo,
+      estado,
+      req.user,
+    );
   }
 
   @Get(':id')
   @Roles(...ALL_ROLES)
   @ApiOperation({ summary: 'Obtener un registro de historial por ID' })
-  findOne(@Param('id', ParseIntPipe) id: number) {
-    return this.service.findOne(id);
+  findOne(
+    @Param('id', ParseIntPipe) id: number,
+    @Request() req: { user: Usuario },
+  ) {
+    return this.service.findOne(id, req.user);
   }
 
   @Patch(':id')
