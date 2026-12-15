@@ -2,7 +2,10 @@ import { Injectable, Logger, OnModuleInit } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import * as bcrypt from 'bcryptjs';
 import { DataSource, Repository } from 'typeorm';
-import { RoleName } from '../auth/constants/roles.constant';
+import {
+  RoleName,
+  SYSTEM_ROLE_PERMISSIONS,
+} from '../auth/constants/roles.constant';
 import { Rol } from '../roles/entities/rol.entity';
 import { Usuario } from '../usuarios/entities/usuario.entity';
 import { seedCorrelativas } from './seed-correlativas';
@@ -60,18 +63,32 @@ export class SeederService implements OnModuleInit {
     const rolesMap = new Map<RoleName, Rol>();
 
     for (const data of rolesIniciales) {
+      const permisosEsperados = { ...SYSTEM_ROLE_PERMISSIONS[data.nombre] };
       let rol = await this.rolRepository.findOne({
         where: { nombre: data.nombre },
       });
       if (!rol) {
-        this.logger.log(`Insertando rol inicial: ${data.nombre}`);
+        this.logger.log(`Insertando rol inicial del sistema: ${data.nombre}`);
         rol = await this.rolRepository.save(
           this.rolRepository.create({
             nombre: data.nombre,
             descripcion: data.descripcion,
             activo: true,
+            es_sistema: true,
+            permisos: permisosEsperados,
           }),
         );
+      } else {
+        const permisosActuales = JSON.stringify(rol.permisos ?? null);
+        const permisosObjetivo = JSON.stringify(permisosEsperados);
+        if (rol.es_sistema !== true || permisosActuales !== permisosObjetivo) {
+          this.logger.log(
+            `Sincronizando permisos del rol base del sistema: ${data.nombre}`,
+          );
+          rol.es_sistema = true;
+          rol.permisos = permisosEsperados;
+          rol = await this.rolRepository.save(rol);
+        }
       }
       rolesMap.set(data.nombre, rol);
     }

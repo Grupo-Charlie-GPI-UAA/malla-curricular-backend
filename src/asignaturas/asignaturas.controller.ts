@@ -11,7 +11,8 @@ import {
   UseGuards,
 } from '@nestjs/common';
 import { ApiBearerAuth, ApiOperation, ApiTags } from '@nestjs/swagger';
-import { ALL_ROLES, RoleName } from '../auth/constants/roles.constant';
+import { RoleName } from '../auth/constants/roles.constant';
+import { RequireModule } from '../auth/decorators/require-module.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
@@ -22,19 +23,20 @@ import { UpdateAsignaturaDto } from './dto/update-asignatura.dto';
 @ApiTags('Asignaturas')
 @ApiBearerAuth()
 @UseGuards(JwtAuthGuard, RolesGuard)
+@RequireModule('asignaturas')
 @Controller('asignaturas')
 export class AsignaturasController {
   constructor(private readonly asignaturasService: AsignaturasService) { }
 
   @Get()
-  @Roles(...ALL_ROLES)
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR, RoleName.DOCENTE)
   @ApiOperation({ summary: 'Listar todas las asignaturas' })
   findAll() {
     return this.asignaturasService.findAll();
   }
 
   @Get(':id')
-  @Roles(...ALL_ROLES)
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR, RoleName.DOCENTE)
   @ApiOperation({ summary: 'Obtener una asignatura por ID' })
   findOne(@Param('id', ParseIntPipe) id: number) {
     return this.asignaturasService.findOne(id);

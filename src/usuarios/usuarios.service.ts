@@ -24,10 +24,13 @@ export class UsuariosService {
     private readonly rolRepository: Repository<Rol>,
   ) {}
 
-  private isSecretaria(actor?: Usuario): boolean {
-    return (
-      actor?.rol?.nombre?.trim().toUpperCase() === String(RoleName.SECRETARIA)
-    );
+  private isSecretaria(
+    actor?: Usuario & { rol_nombre?: string },
+  ): boolean {
+    const roleName =
+      actor?.rol_nombre ??
+      (typeof actor?.rol === 'string' ? actor.rol : actor?.rol?.nombre);
+    return roleName?.trim().toUpperCase() === String(RoleName.SECRETARIA);
   }
 
   private isAdminRole(rol?: Rol | null): boolean {
@@ -154,21 +157,25 @@ export class UsuariosService {
     }
 
     if (updateUsuarioDto.rol_id !== undefined) {
-      const rol = await this.rolRepository.findOne({
-        where: { id: updateUsuarioDto.rol_id },
-      });
-      if (!rol) {
-        throw new NotFoundException(
-          `Rol con id ${updateUsuarioDto.rol_id} no encontrado`,
-        );
-      }
-      if (this.isSecretaria(actor) && this.isAdminRole(rol)) {
+      const currentRolId = usuario.rol_id ?? usuario.rol?.id;
+      if (this.isSecretaria(actor) && updateUsuarioDto.rol_id !== currentRolId) {
         throw new ForbiddenException(
-          'El rol SECRETARIA no tiene permisos para asignar el rol ADMIN',
+          'Secretaría no tiene permisos para modificar roles de usuarios',
         );
       }
-      usuario.rol_id = rol.id;
-      usuario.rol = rol;
+
+      if (updateUsuarioDto.rol_id !== currentRolId) {
+        const rol = await this.rolRepository.findOne({
+          where: { id: updateUsuarioDto.rol_id },
+        });
+        if (!rol) {
+          throw new NotFoundException(
+            `Rol con id ${updateUsuarioDto.rol_id} no encontrado`,
+          );
+        }
+        usuario.rol_id = rol.id;
+        usuario.rol = rol;
+      }
     }
 
     if (updateUsuarioDto.nombre_completo !== undefined) {

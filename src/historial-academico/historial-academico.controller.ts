@@ -21,7 +21,8 @@ import {
   ApiOperation,
   ApiTags,
 } from '@nestjs/swagger';
-import { ALL_ROLES, RoleName } from '../auth/constants/roles.constant';
+import { RoleName } from '../auth/constants/roles.constant';
+import { RequireModule } from '../auth/decorators/require-module.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
@@ -34,6 +35,7 @@ import { EstadoHistorial } from './entities/historial-academico.entity';
 @ApiTags('Historial Académico')
 @ApiBearerAuth()
 @UseGuards(JwtAuthGuard, RolesGuard)
+@RequireModule('historial')
 @Controller('historial-academico')
 export class HistorialAcademicoController {
   constructor(private readonly service: HistorialAcademicoService) { }
@@ -62,7 +64,12 @@ export class HistorialAcademicoController {
   }
 
   @Get()
-  @Roles(...ALL_ROLES)
+  @Roles(
+    RoleName.ADMIN,
+    RoleName.COORDINADOR,
+    RoleName.SECRETARIA,
+    RoleName.ESTUDIANTE,
+  )
   @ApiOperation({ summary: 'Listar el historial académico (filtros: usuario_id, periodo, estado)' })
   findAll(
     @Request() req: { user: Usuario },
@@ -79,7 +86,12 @@ export class HistorialAcademicoController {
   }
 
   @Get(':id')
-  @Roles(...ALL_ROLES)
+  @Roles(
+    RoleName.ADMIN,
+    RoleName.COORDINADOR,
+    RoleName.SECRETARIA,
+    RoleName.ESTUDIANTE,
+  )
   @ApiOperation({ summary: 'Obtener un registro de historial por ID' })
   findOne(
     @Param('id', ParseIntPipe) id: number,

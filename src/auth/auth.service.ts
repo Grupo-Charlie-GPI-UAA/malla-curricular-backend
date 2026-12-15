@@ -3,8 +3,48 @@ import { JwtService } from '@nestjs/jwt';
 import * as bcrypt from 'bcryptjs';
 import { Usuario } from '../usuarios/entities/usuario.entity';
 import { UsuariosService } from '../usuarios/usuarios.service';
+import {
+  isBaseRoleName,
+  resolveRolePermissions,
+} from './constants/roles.constant';
+import type { RolePermissions } from './constants/roles.constant';
 import { LoginDto } from './dto/login.dto';
 import type { JwtPayload } from './interfaces/jwt-payload.interface';
+
+export interface AuthenticatedUser extends Omit<Usuario, 'password_hash'> {
+  rol_nombre: string;
+  es_sistema: boolean;
+  permisos: RolePermissions;
+}
+
+export function buildAuthenticatedUser(usuario: Usuario): AuthenticatedUser {
+  const { password_hash: _passwordHash, ...usuarioSinPassword } = usuario;
+  const rolNombre = usuario.rol?.nombre?.trim().toUpperCase() ?? '';
+  const esSistema =
+    typeof usuario.rol?.es_sistema === 'boolean'
+      ? usuario.rol.es_sistema
+      : isBaseRoleName(rolNombre);
+  const permisos = resolveRolePermissions(
+    rolNombre,
+    usuario.rol?.permisos,
+    esSistema,
+  );
+
+  const rolSerializado = usuario.rol
+    ? Object.assign(Object.create(Object.getPrototypeOf(usuario.rol)), usuario.rol, {
+        es_sistema: esSistema,
+        permisos,
+      })
+    : usuario.rol;
+
+  return {
+    ...usuarioSinPassword,
+    rol: rolSerializado,
+    rol_nombre: rolNombre,
+    es_sistema: esSistema,
+    permisos,
+  };
+}
 
 @Injectable()
 export class AuthService {
@@ -15,7 +55,7 @@ export class AuthService {
 
   async login(loginDto: LoginDto): Promise<{
     access_token: string;
-    usuario: Omit<Usuario, 'password_hash'>;
+    usuario: AuthenticatedUser;
   }> {
     const usuario = await this.usuariosService.findByEmailWithPassword(
       loginDto.email,
@@ -38,23 +78,27 @@ export class AuthService {
       throw new UnauthorizedException('Credenciales inválidas');
     }
 
+    const authenticatedUser = buildAuthenticatedUser(usuario);
+
     const payload: JwtPayload = {
-      sub: usuario.id,
-      email: usuario.email,
-      rol: usuario.rol.nombre,
+      sub: authenticatedUser.id,
+      email: authenticatedUser.email,
+      rol: authenticatedUser.rol_nombre,
+      rol_nombre: authenticatedUser.rol_nombre,
+      es_sistema: authenticatedUser.es_sistema,
+      permisos: authenticatedUser.permisos,
     };
 
     const access_token = await this.jwtService.signAsync(payload);
 
-    const { password_hash: _passwordHash, ...usuarioSinPassword } = usuario;
-
     return {
       access_token,
-      usuario: usuarioSinPassword,
+      usuario: authenticatedUser,
     };
   }
 
-  async getProfile(userId: number): Promise<Usuario> {
-    return this.usuariosService.findOne(userId);
+  async getProfile(userId: number): Promise<AuthenticatedUser> {
+    const usuario = await this.usuariosService.findOne(userId);
+    return buildAuthenticatedUser(usuario);
   }
 }

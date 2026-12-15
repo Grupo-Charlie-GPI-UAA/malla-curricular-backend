@@ -61,10 +61,19 @@ export class MallaDinamicaService {
     private readonly usuarioRepository: Repository<Usuario>,
   ) {}
 
-  isEstudiante(actor?: Usuario): boolean {
+  private getRoleName(actor?: Usuario & { rol_nombre?: string }): string {
     const roleName =
-      typeof actor?.rol === 'string' ? actor.rol : actor?.rol?.nombre;
-    return roleName?.trim().toUpperCase() === String(RoleName.ESTUDIANTE);
+      actor?.rol_nombre ??
+      (typeof actor?.rol === 'string' ? actor.rol : actor?.rol?.nombre);
+    return roleName?.trim().toUpperCase() ?? '';
+  }
+
+  isEstudiante(actor?: Usuario & { rol_nombre?: string }): boolean {
+    return this.getRoleName(actor) === String(RoleName.ESTUDIANTE);
+  }
+
+  isDocente(actor?: Usuario & { rol_nombre?: string }): boolean {
+    return this.getRoleName(actor) === String(RoleName.DOCENTE);
   }
 
   async cargarEstructuraPlan(
@@ -208,9 +217,14 @@ export class MallaDinamicaService {
     usuarioId?: number,
     actor?: Usuario,
   ): Promise<MallaDinamicaResponse> {
-    const effectiveUsuarioId = this.isEstudiante(actor)
-      ? actor!.id
-      : usuarioId;
+    let effectiveUsuarioId: number | undefined;
+    if (this.isEstudiante(actor)) {
+      effectiveUsuarioId = actor!.id;
+    } else if (this.isDocente(actor)) {
+      effectiveUsuarioId = undefined;
+    } else {
+      effectiveUsuarioId = usuarioId;
+    }
 
     if (
       effectiveUsuarioId !== undefined &&

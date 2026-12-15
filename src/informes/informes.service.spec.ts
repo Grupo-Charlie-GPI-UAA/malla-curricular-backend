@@ -1,4 +1,8 @@
-import { BadRequestException, NotFoundException } from '@nestjs/common';
+import {
+  BadRequestException,
+  ForbiddenException,
+  NotFoundException,
+} from '@nestjs/common';
 import { Repository } from 'typeorm';
 import { Asignatura } from '../asignaturas/entities/asignatura.entity';
 import { RoleName } from '../auth/constants/roles.constant';
@@ -246,6 +250,14 @@ describe('InformesService', () => {
         where: { usuario_id: 15 },
         order: { periodo: 'ASC', id: 'ASC' },
       });
+    });
+
+    it('bloquea con ForbiddenException cuando el actor es DOCENTE', async () => {
+      const docente = makeActor(8, RoleName.DOCENTE);
+
+      await expect(
+        informesService.getAvanceEstudiante(1, 15, docente),
+      ).rejects.toBeInstanceOf(ForbiddenException);
     });
 
     it('exige usuarioId cuando el actor no es ESTUDIANTE', async () => {

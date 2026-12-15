@@ -1,5 +1,6 @@
 import {
   BadRequestException,
+  ForbiddenException,
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
@@ -137,6 +138,12 @@ export class InformesService {
     usuarioId?: number,
     actor?: Usuario,
   ): Promise<InformeAvanceEstudianteResponse> {
+    if (this.mallaDinamicaService.isDocente(actor)) {
+      throw new ForbiddenException(
+        'El rol DOCENTE no tiene permisos para consultar el avance académico de estudiantes',
+      );
+    }
+
     const esEstudiante = this.mallaDinamicaService.isEstudiante(actor);
     const effectiveUsuarioId = esEstudiante ? actor!.id : usuarioId;
 

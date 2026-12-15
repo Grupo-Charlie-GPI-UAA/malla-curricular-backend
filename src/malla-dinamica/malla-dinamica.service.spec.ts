@@ -337,6 +337,19 @@ describe('MallaDinamicaService', () => {
       expect(result.materias[0].estado).toBe('HABILITADA');
       expect(result.materias[1].estado).toBe('BLOQUEADA');
     });
+
+    it('ignora usuarioId cuando el actor es DOCENTE y devuelve el estado base sin historial personal', async () => {
+      const docente = makeActor(8, RoleName.DOCENTE);
+
+      const result = await service.getMallaPlan(1, 999, docente);
+
+      expect(result.usuario_id).toBeNull();
+      expect(result.creditos_aprobados).toBe(0);
+      expect(historialRepo.find).not.toHaveBeenCalled();
+      expect(usuarioRepo.existsBy).not.toHaveBeenCalled();
+      expect(result.materias[0].estado).toBe('HABILITADA');
+      expect(result.materias[1].estado).toBe('BLOQUEADA');
+    });
   });
 
   describe('simular - simulación en memoria', () => {

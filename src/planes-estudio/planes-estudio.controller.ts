@@ -17,7 +17,8 @@ import {
   ApiQuery,
   ApiTags,
 } from '@nestjs/swagger';
-import { ALL_ROLES, RoleName } from '../auth/constants/roles.constant';
+import { RoleName } from '../auth/constants/roles.constant';
+import { RequireModule } from '../auth/decorators/require-module.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
@@ -28,12 +29,13 @@ import { PlanesEstudioService } from './planes-estudio.service';
 @ApiTags('Planes de Estudio')
 @ApiBearerAuth()
 @UseGuards(JwtAuthGuard, RolesGuard)
+@RequireModule('estructura')
 @Controller('planes-estudio')
 export class PlanesEstudioController {
   constructor(private readonly planesEstudioService: PlanesEstudioService) {}
 
   @Get()
-  @Roles(...ALL_ROLES)
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR, RoleName.SECRETARIA)
   @ApiOperation({
     summary: 'Listar todos los planes de estudio (filtro opcional por carreraId)',
   })
@@ -51,7 +53,7 @@ export class PlanesEstudioController {
   }
 
   @Get(':id')
-  @Roles(...ALL_ROLES)
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR, RoleName.SECRETARIA)
   @ApiOperation({ summary: 'Obtener un plan de estudios por ID' })
   findOne(@Param('id', ParseIntPipe) id: number) {
     return this.planesEstudioService.findOne(id);

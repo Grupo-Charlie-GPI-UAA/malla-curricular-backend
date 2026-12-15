@@ -18,7 +18,8 @@ import {
   ApiQuery,
   ApiTags,
 } from '@nestjs/swagger';
-import { ALL_ROLES } from '../auth/constants/roles.constant';
+import { ALL_ROLES, RoleName } from '../auth/constants/roles.constant';
+import { RequireModule } from '../auth/decorators/require-module.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
@@ -29,6 +30,7 @@ import { MallaDinamicaService } from './malla-dinamica.service';
 @ApiTags('Malla Curricular Dinámica')
 @ApiBearerAuth()
 @UseGuards(JwtAuthGuard, RolesGuard)
+@RequireModule('malla_dinamica')
 @Controller('malla-dinamica')
 export class MallaDinamicaController {
   constructor(private readonly mallaDinamicaService: MallaDinamicaService) {}
@@ -49,7 +51,7 @@ export class MallaDinamicaController {
     required: false,
     type: Number,
     description:
-      'ID del estudiante a evaluar (si el usuario autenticado es ESTUDIANTE se fuerza a su propio ID)',
+      'ID del estudiante a evaluar (ESTUDIANTE fuerza su propio ID; DOCENTE recibe estado base sin historial personal)',
   })
   getMallaPlan(
     @Param('planEstudioId', ParseIntPipe) planEstudioId: number,
@@ -66,7 +68,12 @@ export class MallaDinamicaController {
 
   @Post('simular')
   @HttpCode(HttpStatus.OK)
-  @Roles(...ALL_ROLES)
+  @Roles(
+    RoleName.ADMIN,
+    RoleName.COORDINADOR,
+    RoleName.DOCENTE,
+    RoleName.ESTUDIANTE,
+  )
   @ApiOperation({
     summary:
       'Simular en memoria el avance y desbloqueo de materias sin alterar el historial académico',

@@ -15,6 +15,7 @@ import {
   ApiTags,
 } from '@nestjs/swagger';
 import { ALL_ROLES, RoleName } from '../auth/constants/roles.constant';
+import { RequireModule } from '../auth/decorators/require-module.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
@@ -24,6 +25,7 @@ import { InformesService } from './informes.service';
 @ApiTags('Informes')
 @ApiBearerAuth()
 @UseGuards(JwtAuthGuard, RolesGuard)
+@RequireModule('informes')
 @Controller('informes')
 export class InformesController {
   constructor(private readonly informesService: InformesService) {}
@@ -44,7 +46,12 @@ export class InformesController {
   }
 
   @Get('avance-estudiante')
-  @Roles(...ALL_ROLES)
+  @Roles(
+    RoleName.ADMIN,
+    RoleName.COORDINADOR,
+    RoleName.SECRETARIA,
+    RoleName.ESTUDIANTE,
+  )
   @ApiOperation({
     summary:
       'Generar reporte de avance curricular del estudiante con indicadores KPI y detalle por semestre',

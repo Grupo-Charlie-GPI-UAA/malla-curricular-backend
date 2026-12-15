@@ -17,7 +17,8 @@ import {
   ApiQuery,
   ApiTags,
 } from '@nestjs/swagger';
-import { ALL_ROLES, RoleName } from '../auth/constants/roles.constant';
+import { RoleName } from '../auth/constants/roles.constant';
+import { RequireModule } from '../auth/decorators/require-module.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
@@ -28,6 +29,7 @@ import { RequisitosCreditosService } from './requisitos-creditos.service';
 @ApiTags('Créditos Mínimos (Matriz de Prerrequisitos)')
 @ApiBearerAuth()
 @UseGuards(JwtAuthGuard, RolesGuard)
+@RequireModule('prerrequisitos')
 @Controller('requisitos-creditos')
 export class RequisitosCreditosController {
   constructor(
@@ -35,7 +37,7 @@ export class RequisitosCreditosController {
   ) {}
 
   @Get()
-  @Roles(...ALL_ROLES)
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR, RoleName.DOCENTE)
   @ApiOperation({
     summary:
       'Listar condiciones de créditos mínimos ordenadas por semestre (filtro opcional por plan)',
@@ -54,7 +56,7 @@ export class RequisitosCreditosController {
   }
 
   @Get(':id')
-  @Roles(...ALL_ROLES)
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR, RoleName.DOCENTE)
   @ApiOperation({ summary: 'Obtener una condición de créditos mínimos por ID' })
   findOne(@Param('id', ParseIntPipe) id: number) {
     return this.requisitosCreditosService.findOne(id);

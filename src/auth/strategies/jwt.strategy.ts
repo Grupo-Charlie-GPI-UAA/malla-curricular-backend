@@ -2,8 +2,9 @@ import { Injectable, UnauthorizedException } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { PassportStrategy } from '@nestjs/passport';
 import { ExtractJwt, Strategy } from 'passport-jwt';
-import { Usuario } from '../../usuarios/entities/usuario.entity';
 import { UsuariosService } from '../../usuarios/usuarios.service';
+import { buildAuthenticatedUser } from '../auth.service';
+import type { AuthenticatedUser } from '../auth.service';
 import type { JwtPayload } from '../interfaces/jwt-payload.interface';
 
 @Injectable()
@@ -19,13 +20,13 @@ export class JwtStrategy extends PassportStrategy(Strategy) {
     });
   }
 
-  async validate(payload: JwtPayload): Promise<Usuario> {
+  async validate(payload: JwtPayload): Promise<AuthenticatedUser> {
     try {
       const usuario = await this.usuariosService.findOne(payload.sub);
       if (!usuario.activo) {
         throw new UnauthorizedException('Usuario inactivo');
       }
-      return usuario;
+      return buildAuthenticatedUser(usuario);
     } catch {
       throw new UnauthorizedException('Token inválido o usuario no encontrado');
     }

@@ -17,7 +17,8 @@ import {
   ApiQuery,
   ApiTags,
 } from '@nestjs/swagger';
-import { ALL_ROLES, RoleName } from '../auth/constants/roles.constant';
+import { RoleName } from '../auth/constants/roles.constant';
+import { RequireModule } from '../auth/decorators/require-module.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
@@ -28,12 +29,13 @@ import { UpdateCorrelativaDto } from './dto/update-correlativa.dto';
 @ApiTags('Correlativas Directas (Matriz de Prerrequisitos)')
 @ApiBearerAuth()
 @UseGuards(JwtAuthGuard, RolesGuard)
+@RequireModule('prerrequisitos')
 @Controller('correlativas')
 export class CorrelativasController {
   constructor(private readonly correlativasService: CorrelativasService) {}
 
   @Get()
-  @Roles(...ALL_ROLES)
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR, RoleName.DOCENTE)
   @ApiOperation({
     summary:
       'Listar correlativas ordenadas por semestre (filtros opcionales por plan o por materia)',
@@ -60,7 +62,7 @@ export class CorrelativasController {
   }
 
   @Get(':id')
-  @Roles(...ALL_ROLES)
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR, RoleName.DOCENTE)
   @ApiOperation({ summary: 'Obtener una correlativa por ID' })
   findOne(@Param('id', ParseIntPipe) id: number) {
     return this.correlativasService.findOne(id);

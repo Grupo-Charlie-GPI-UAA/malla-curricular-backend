@@ -17,7 +17,8 @@ import {
   ApiQuery,
   ApiTags,
 } from '@nestjs/swagger';
-import { ALL_ROLES, RoleName } from '../auth/constants/roles.constant';
+import { RoleName } from '../auth/constants/roles.constant';
+import { RequireModule } from '../auth/decorators/require-module.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
@@ -28,12 +29,13 @@ import { UpdateCarreraDto } from './dto/update-carrera.dto';
 @ApiTags('Carreras')
 @ApiBearerAuth()
 @UseGuards(JwtAuthGuard, RolesGuard)
+@RequireModule('estructura')
 @Controller('carreras')
 export class CarrerasController {
   constructor(private readonly carrerasService: CarrerasService) {}
 
   @Get()
-  @Roles(...ALL_ROLES)
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR, RoleName.SECRETARIA)
   @ApiOperation({
     summary: 'Listar todas las carreras (filtro opcional por facultadId)',
   })
@@ -51,7 +53,7 @@ export class CarrerasController {
   }
 
   @Get(':id')
-  @Roles(...ALL_ROLES)
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR, RoleName.SECRETARIA)
   @ApiOperation({ summary: 'Obtener una carrera por ID' })
   findOne(@Param('id', ParseIntPipe) id: number) {
     return this.carrerasService.findOne(id);
