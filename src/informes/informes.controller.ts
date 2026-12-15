@@ -30,6 +30,17 @@ import { InformesService } from './informes.service';
 export class InformesController {
   constructor(private readonly informesService: InformesService) {}
 
+  @Get('estudiantes')
+  @RequireModule('informes', 'malla_dinamica')
+  @Roles(RoleName.ADMIN, RoleName.COORDINADOR, RoleName.SECRETARIA)
+  @ApiOperation({
+    summary:
+      'Listar directorio liviano de estudiantes activos para selección en Informes y Malla Dinámica',
+  })
+  getEstudiantes(@Request() req: { user: Usuario }) {
+    return this.informesService.getEstudiantes(req.user);
+  }
+
   @Get('malla/:planEstudioId')
   @Roles(...ALL_ROLES)
   @ApiOperation({

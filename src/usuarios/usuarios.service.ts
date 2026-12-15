@@ -8,6 +8,7 @@ import { InjectRepository } from '@nestjs/typeorm';
 import * as bcrypt from 'bcryptjs';
 import { Repository } from 'typeorm';
 import { RoleName } from '../auth/constants/roles.constant';
+import { PlanEstudio } from '../planes-estudio/entities/plan-estudio.entity';
 import { Rol } from '../roles/entities/rol.entity';
 import { CreateUsuarioDto } from './dto/create-usuario.dto';
 import { UpdateUsuarioDto } from './dto/update-usuario.dto';
@@ -22,6 +23,8 @@ export class UsuariosService {
     private readonly usuarioRepository: Repository<Usuario>,
     @InjectRepository(Rol)
     private readonly rolRepository: Repository<Rol>,
+    @InjectRepository(PlanEstudio)
+    private readonly planEstudioRepository: Repository<PlanEstudio>,
   ) {}
 
   private isSecretaria(
@@ -37,9 +40,30 @@ export class UsuariosService {
     return rol?.nombre?.trim().toUpperCase() === String(RoleName.ADMIN);
   }
 
+  private async resolvePlanEstudio(
+    planEstudioId?: number | null,
+  ): Promise<PlanEstudio | null> {
+    if (planEstudioId === undefined || planEstudioId === null) {
+      return null;
+    }
+    const plan = await this.planEstudioRepository.findOne({
+      where: { id: planEstudioId },
+      relations: { carrera: { facultad: true } },
+    });
+    if (!plan) {
+      throw new NotFoundException(
+        `Plan de estudio con id ${planEstudioId} no encontrado`,
+      );
+    }
+    return plan;
+  }
+
   async findAll(): Promise<Usuario[]> {
     return this.usuarioRepository.find({
-      relations: { rol: true },
+      relations: {
+        rol: true,
+        plan_estudio: { carrera: { facultad: true } },
+      },
       order: { id: 'ASC' },
     });
   }
@@ -47,7 +71,10 @@ export class UsuariosService {
   async findOne(id: number): Promise<Usuario> {
     const usuario = await this.usuarioRepository.findOne({
       where: { id },
-      relations: { rol: true },
+      relations: {
+        rol: true,
+        plan_estudio: { carrera: { facultad: true } },
+      },
     });
     if (!usuario) {
       throw new NotFoundException(`Usuario con id ${id} no encontrado`);
@@ -60,6 +87,9 @@ export class UsuariosService {
       .createQueryBuilder('usuario')
       .addSelect('usuario.password_hash')
       .leftJoinAndSelect('usuario.rol', 'rol')
+      .leftJoinAndSelect('usuario.plan_estudio', 'plan_estudio')
+      .leftJoinAndSelect('plan_estudio.carrera', 'carrera')
+      .leftJoinAndSelect('carrera.facultad', 'facultad')
       .where('LOWER(usuario.email) = LOWER(:email)', { email: email.trim() })
       .getOne();
   }
@@ -96,6 +126,10 @@ export class UsuariosService {
       throw new ConflictException(`Ya existe un usuario con el CI "${ci}"`);
     }
 
+    const planEstudio = await this.resolvePlanEstudio(
+      createUsuarioDto.plan_estudio_id,
+    );
+
     const password_hash = await bcrypt.hash(
       createUsuarioDto.password,
       SALT_ROUNDS,
@@ -109,6 +143,8 @@ export class UsuariosService {
       activo: createUsuarioDto.activo ?? true,
       rol_id: rol.id,
       rol,
+      plan_estudio_id: planEstudio ? planEstudio.id : null,
+      plan_estudio: planEstudio,
     });
 
     const guardado = await this.usuarioRepository.save(usuario);
@@ -175,6 +211,19 @@ export class UsuariosService {
         }
         usuario.rol_id = rol.id;
         usuario.rol = rol;
+      }
+    }
+
+    if (updateUsuarioDto.plan_estudio_id !== undefined) {
+      if (updateUsuarioDto.plan_estudio_id === null) {
+        usuario.plan_estudio_id = null;
+        usuario.plan_estudio = null;
+      } else {
+        const plan = await this.resolvePlanEstudio(
+          updateUsuarioDto.plan_estudio_id,
+        );
+        usuario.plan_estudio_id = plan!.id;
+        usuario.plan_estudio = plan;
       }
     }
 

@@ -55,4 +55,14 @@ export class CreateUsuarioDto {
   @IsInt()
   @IsPositive()
   rol_id: number;
+
+  @ApiPropertyOptional({
+    example: 1,
+    nullable: true,
+    description: 'ID del plan de estudio asignado al usuario (opcional)',
+  })
+  @IsOptional()
+  @IsInt()
+  @IsPositive()
+  plan_estudio_id?: number | null;
 }

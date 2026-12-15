@@ -11,8 +11,11 @@ import {
   UseGuards,
 } from '@nestjs/common';
 import { ApiBearerAuth, ApiOperation, ApiTags } from '@nestjs/swagger';
-import { RoleName } from '../auth/constants/roles.constant';
-import { RequireModule } from '../auth/decorators/require-module.decorator';
+import { ALL_ROLES, RoleName } from '../auth/constants/roles.constant';
+import {
+  AllowCatalogRead,
+  RequireModule,
+} from '../auth/decorators/require-module.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
@@ -29,14 +32,16 @@ export class FacultadesController {
   constructor(private readonly facultadesService: FacultadesService) {}
 
   @Get()
-  @Roles(RoleName.ADMIN, RoleName.COORDINADOR, RoleName.SECRETARIA)
+  @AllowCatalogRead()
+  @Roles(...ALL_ROLES)
   @ApiOperation({ summary: 'Listar todas las facultades' })
   findAll() {
     return this.facultadesService.findAll();
   }
 
   @Get(':id')
-  @Roles(RoleName.ADMIN, RoleName.COORDINADOR, RoleName.SECRETARIA)
+  @AllowCatalogRead()
+  @Roles(...ALL_ROLES)
   @ApiOperation({ summary: 'Obtener una facultad por ID' })
   findOne(@Param('id', ParseIntPipe) id: number) {
     return this.facultadesService.findOne(id);

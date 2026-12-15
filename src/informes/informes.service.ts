@@ -5,8 +5,9 @@ import {
   NotFoundException,
 } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
-import { Repository } from 'typeorm';
+import { In, Repository } from 'typeorm';
 import { Asignatura } from '../asignaturas/entities/asignatura.entity';
+import { RoleName } from '../auth/constants/roles.constant';
 import { Carrera } from '../carreras/entities/carrera.entity';
 import { Facultad } from '../facultades/entities/facultad.entity';
 import {
@@ -22,6 +23,7 @@ import { PlanEstudio } from '../planes-estudio/entities/plan-estudio.entity';
 import { Correlativa } from '../prerrequisitos/entities/correlativa.entity';
 import { Usuario } from '../usuarios/entities/usuario.entity';
 import {
+  EstudianteSelectorItem,
   InformeAvanceEstudianteResponse,
   InformeMallaResponse,
   MateriaAvanceEstudiante,
@@ -31,6 +33,24 @@ import {
   SemestreAvanceEstudiante,
   SemestreInformeMalla,
 } from './interfaces/informes.interface';
+
+function dividirNombreCompleto(nombreCompleto: string): {
+  nombre: string;
+  apellido: string;
+} {
+  const partes = nombreCompleto.trim().split(/\s+/).filter(Boolean);
+  if (partes.length === 0) {
+    return { nombre: '', apellido: '' };
+  }
+  if (partes.length === 1) {
+    return { nombre: partes[0], apellido: '' };
+  }
+  const corte = Math.ceil(partes.length / 2);
+  return {
+    nombre: partes.slice(0, corte).join(' '),
+    apellido: partes.slice(corte).join(' '),
+  };
+}
 
 @Injectable()
 export class InformesService {
@@ -54,9 +74,105 @@ export class InformesService {
     private readonly usuarioRepository: Repository<Usuario>,
   ) {}
 
+  async getEstudiantes(actor?: Usuario): Promise<EstudianteSelectorItem[]> {
+    if (
+      this.mallaDinamicaService.isEstudiante(actor) ||
+      this.mallaDinamicaService.isDocente(actor)
+    ) {
+      throw new ForbiddenException(
+        'No tiene permisos para listar el directorio de estudiantes',
+      );
+    }
+
+    const estudiantes = await this.usuarioRepository.find({
+      where: {
+        activo: true,
+        rol: { nombre: RoleName.ESTUDIANTE },
+      },
+      relations: {
+        rol: true,
+        plan_estudio: { carrera: { facultad: true } },
+      },
+      order: { nombre_completo: 'ASC', id: 'ASC' },
+    });
+
+    return estudiantes.map((u) => {
+      const { nombre, apellido } = dividirNombreCompleto(u.nombre_completo);
+      const plan = u.plan_estudio;
+
+      return {
+        id: u.id,
+        nombre,
+        apellido,
+        nombre_completo: u.nombre_completo,
+        ci: u.ci,
+        email: u.email,
+        plan_estudio_id: u.plan_estudio_id ?? null,
+        plan_estudio: plan
+          ? {
+              id: plan.id,
+              nombre_plan: plan.nombre_plan,
+              codigo_resolucion: plan.codigo_resolucion,
+              anio_vigencia: plan.anio_vigencia,
+              vigente: plan.vigente,
+              carrera: plan.carrera
+                ? {
+                    id: plan.carrera.id,
+                    codigo: plan.carrera.codigo,
+                    nombre: plan.carrera.nombre,
+                    titulo_otorgado: plan.carrera.titulo_otorgado,
+                    duracion_semestres: plan.carrera.duracion_semestres,
+                    facultad: plan.carrera.facultad
+                      ? {
+                          id: plan.carrera.facultad.id,
+                          codigo: plan.carrera.facultad.codigo,
+                          nombre: plan.carrera.facultad.nombre,
+                        }
+                      : null,
+                  }
+                : null,
+            }
+          : null,
+      };
+    });
+  }
+
   async getInformeMalla(planEstudioId: number): Promise<InformeMallaResponse> {
     const estructura =
       await this.mallaDinamicaService.cargarEstructuraPlan(planEstudioId);
+
+    const asignaturaIds = estructura.planAsignaturas
+      .map((pa) => pa.asignatura_id)
+      .filter((id): id is number => id !== null);
+
+    const historialEnCurso =
+      asignaturaIds.length > 0
+        ? await this.historialRepository.find({
+            where: {
+              estado: EstadoHistorial.EN_CURSO,
+              asignatura_id: In(asignaturaIds),
+            },
+            loadEagerRelations: false,
+          })
+        : [];
+
+    const alumnosPorAsignatura = new Map<number, Set<number>>();
+    const alumnosEnPlan = new Set<number>();
+
+    for (const registro of historialEnCurso) {
+      if (
+        registro.plan_estudio_id !== null &&
+        registro.plan_estudio_id !== undefined &&
+        registro.plan_estudio_id !== planEstudioId
+      ) {
+        continue;
+      }
+      alumnosEnPlan.add(registro.usuario_id);
+      const set =
+        alumnosPorAsignatura.get(registro.asignatura_id) ?? new Set<number>();
+      set.add(registro.usuario_id);
+      alumnosPorAsignatura.set(registro.asignatura_id, set);
+    }
 
     const semestresMap = new Map<number, MateriaInformeMalla[]>();
     let materiasObligatorias = 0;
@@ -87,6 +203,10 @@ export class InformesService {
         horas_practicas: pa.asignatura?.horas_practicas ?? 0,
         correlativas: estructura.correlativasPorPa.get(pa.id) ?? [],
         creditos_minimos: estructura.creditosMinimosPorPa.get(pa.id) ?? null,
+        alumnos_cursando:
+          pa.asignatura_id !== null
+            ? (alumnosPorAsignatura.get(pa.asignatura_id)?.size ?? 0)
+            : 0,
       };
 
       const lista = semestresMap.get(pa.numero_semestre) ?? [];
@@ -128,6 +248,7 @@ export class InformesService {
         creditos_sumados_materias: creditosSumadosMaterias,
         total_correlativas: estructura.correlativasCount,
         materias_con_requisito_creditos: estructura.requisitosCreditosCount,
+        alumnos_cursando: alumnosEnPlan.size,
       },
       semestres,
     };
@@ -284,6 +405,7 @@ export class InformesService {
           typeof estudiante.rol === 'string'
             ? estudiante.rol
             : (estudiante.rol?.nombre ?? null),
+        plan_estudio_id: estudiante.plan_estudio_id ?? null,
       },
       plan: malla.plan,
       carrera: malla.carrera,
@@ -312,6 +434,7 @@ export class InformesService {
       planAsignaturas,
       correlativas,
       totalAsignaturasCatalogo,
+      historialEnCurso,
     ] = await Promise.all([
       this.facultadRepository.find({ order: { nombre: 'ASC', id: 'ASC' } }),
       this.carreraRepository.find({ loadEagerRelations: false }),
@@ -319,6 +442,10 @@ export class InformesService {
       this.planAsignaturaRepository.find({ loadEagerRelations: false }),
       this.correlativaRepository.find({ loadEagerRelations: false }),
       this.asignaturaRepository.count(),
+      this.historialRepository.find({
+        where: { estado: EstadoHistorial.EN_CURSO },
+        loadEagerRelations: false,
+      }),
     ]);
 
     const carreraToFacultad = new Map<number, number>();
@@ -336,6 +463,7 @@ export class InformesService {
 
     const paToFacultad = new Map<number, number>();
     const asignaturasPorFacultad = new Map<number, Set<number>>();
+    const asignaturaToFacultades = new Map<number, Set<number>>();
     const espaciosPorFacultad = new Map<number, number>();
     const asignaturasEnPlanesGlobal = new Set<number>();
 
@@ -358,6 +486,11 @@ export class InformesService {
         const set = asignaturasPorFacultad.get(facultadId) ?? new Set<number>();
         set.add(pa.asignatura_id);
         asignaturasPorFacultad.set(facultadId, set);
+
+        const facSet =
+          asignaturaToFacultades.get(pa.asignatura_id) ?? new Set<number>();
+        facSet.add(facultadId);
+        asignaturaToFacultades.set(pa.asignatura_id, facSet);
       }
     }
 
@@ -369,6 +502,31 @@ export class InformesService {
           facultadId,
           (correlativasPorFacultad.get(facultadId) ?? 0) + 1,
         );
+      }
+    }
+
+    const alumnosPorFacultad = new Map<number, Set<number>>();
+    const alumnosGlobal = new Set<number>();
+
+    for (const h of historialEnCurso) {
+      alumnosGlobal.add(h.usuario_id);
+
+      if (h.plan_estudio_id !== null && h.plan_estudio_id !== undefined) {
+        const facultadId = planToFacultad.get(h.plan_estudio_id);
+        if (facultadId !== undefined) {
+          const set = alumnosPorFacultad.get(facultadId) ?? new Set<number>();
+          set.add(h.usuario_id);
+          alumnosPorFacultad.set(facultadId, set);
+        }
+      } else {
+        const facIds = asignaturaToFacultades.get(h.asignatura_id);
+        if (facIds) {
+          for (const facultadId of facIds) {
+            const set = alumnosPorFacultad.get(facultadId) ?? new Set<number>();
+            set.add(h.usuario_id);
+            alumnosPorFacultad.set(facultadId, set);
+          }
+        }
       }
     }
 
@@ -389,6 +547,7 @@ export class InformesService {
         total_asignaturas: asignaturasPorFacultad.get(facultad.id)?.size ?? 0,
         total_espacios_malla: espaciosPorFacultad.get(facultad.id) ?? 0,
         total_correlativas: correlativasPorFacultad.get(facultad.id) ?? 0,
+        alumnos_cursando: alumnosPorFacultad.get(facultad.id)?.size ?? 0,
       };
     });
 
@@ -403,6 +562,7 @@ export class InformesService {
         total_asignaturas_catalogo: totalAsignaturasCatalogo,
         total_asignaturas_en_planes: asignaturasEnPlanesGlobal.size,
         total_correlativas: correlativas.length,
+        alumnos_cursando: alumnosGlobal.size,
       },
       por_facultad: porFacultad,
     };

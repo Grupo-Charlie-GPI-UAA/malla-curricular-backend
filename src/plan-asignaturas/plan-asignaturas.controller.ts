@@ -17,8 +17,11 @@ import {
   ApiQuery,
   ApiTags,
 } from '@nestjs/swagger';
-import { RoleName } from '../auth/constants/roles.constant';
-import { RequireModule } from '../auth/decorators/require-module.decorator';
+import { ALL_ROLES, RoleName } from '../auth/constants/roles.constant';
+import {
+  AllowCatalogRead,
+  RequireModule,
+} from '../auth/decorators/require-module.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
@@ -37,7 +40,8 @@ export class PlanAsignaturasController {
   ) {}
 
   @Get()
-  @Roles(RoleName.ADMIN, RoleName.COORDINADOR, RoleName.DOCENTE)
+  @AllowCatalogRead()
+  @Roles(...ALL_ROLES)
   @ApiOperation({
     summary:
       'Listar estructura semestral ordenada por numero_semestre y orden (filtro opcional por planEstudioId)',
@@ -56,7 +60,8 @@ export class PlanAsignaturasController {
   }
 
   @Get(':id')
-  @Roles(RoleName.ADMIN, RoleName.COORDINADOR, RoleName.DOCENTE)
+  @AllowCatalogRead()
+  @Roles(...ALL_ROLES)
   @ApiOperation({ summary: 'Obtener un registro plan-asignatura por ID' })
   findOne(@Param('id', ParseIntPipe) id: number) {
     return this.planAsignaturasService.findOne(id);

@@ -1,6 +1,7 @@
 import { ForbiddenException } from '@nestjs/common';
 import { Repository } from 'typeorm';
 import { RoleName } from '../auth/constants/roles.constant';
+import { PlanEstudio } from '../planes-estudio/entities/plan-estudio.entity';
 import { Rol } from '../roles/entities/rol.entity';
 import { Usuario } from './entities/usuario.entity';
 import { UsuariosService } from './usuarios.service';
@@ -18,15 +19,18 @@ function makeUsuario(id: number, rol: Rol): Usuario {
     activo: true,
     rol_id: rol.id,
     rol,
+    plan_estudio_id: null,
+    plan_estudio: null,
   } as Usuario;
 }
 
-describe('UsuariosService (cierre O-02 para SECRETARIA)', () => {
+describe('UsuariosService (cierre O-02 para SECRETARIA y plan_estudio_id)', () => {
   let service: UsuariosService;
   let usuarioRepo: jest.Mocked<
     Pick<Repository<Usuario>, 'findOne' | 'create' | 'save' | 'remove'>
   >;
   let rolRepo: jest.Mocked<Pick<Repository<Rol>, 'findOne'>>;
+  let planEstudioRepo: jest.Mocked<Pick<Repository<PlanEstudio>, 'findOne'>>;
 
   const rolAdmin = makeRol(1, RoleName.ADMIN);
   const rolCoordinador = makeRol(2, RoleName.COORDINADOR);
@@ -48,9 +52,17 @@ describe('UsuariosService (cierre O-02 para SECRETARIA)', () => {
       findOne: jest.fn(),
     } as never;
 
+    planEstudioRepo = {
+      findOne: jest.fn().mockResolvedValue({
+        id: 7,
+        nombre_plan: 'Plan Informática',
+      } as PlanEstudio),
+    } as never;
+
     service = new UsuariosService(
       usuarioRepo as unknown as Repository<Usuario>,
       rolRepo as unknown as Repository<Rol>,
+      planEstudioRepo as unknown as Repository<PlanEstudio>,
     );
   });
 

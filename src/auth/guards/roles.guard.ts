@@ -13,12 +13,25 @@ import {
 import type {
   ModuleKey,
   PermissionLevel,
+  PermissionModuleKey,
   RolePermissions,
 } from '../constants/roles.constant';
-import { MODULE_KEY } from '../decorators/require-module.decorator';
+import {
+  CATALOG_READ_KEY,
+  MODULE_KEY,
+} from '../decorators/require-module.decorator';
 import { ROLES_KEY } from '../decorators/roles.decorator';
 
 const WRITE_HTTP_METHODS = new Set(['GET', 'POST', 'PATCH', 'PUT', 'DELETE']);
+
+const CATALOG_DEPENDENT_MODULES: readonly PermissionModuleKey[] = [
+  'estructura',
+  'asignaturas',
+  'prerrequisitos',
+  'historial',
+  'malla_dinamica',
+  'informes',
+];
 
 interface GuardUser {
   id?: number;
@@ -43,14 +56,24 @@ export class RolesGuard implements CanActivate {
       ROLES_KEY,
       [context.getHandler(), context.getClass()],
     );
-    const requiredModule = this.reflector.getAllAndOverride<ModuleKey>(
-      MODULE_KEY,
-      [context.getHandler(), context.getClass()],
-    );
+    const rawRequiredModule = this.reflector.getAllAndOverride<
+      ModuleKey | ModuleKey[]
+    >(MODULE_KEY, [context.getHandler(), context.getClass()]);
+    const requiredModules: ModuleKey[] = Array.isArray(rawRequiredModule)
+      ? rawRequiredModule
+      : rawRequiredModule !== undefined
+        ? [rawRequiredModule]
+        : [];
+    const allowCatalogRead =
+      this.reflector.getAllAndOverride<boolean>(CATALOG_READ_KEY, [
+        context.getHandler(),
+        context.getClass(),
+      ]) === true;
 
     if (
       (!requiredRoles || requiredRoles.length === 0) &&
-      requiredModule === undefined
+      requiredModules.length === 0 &&
+      !allowCatalogRead
     ) {
       return true;
     }
@@ -79,13 +102,13 @@ export class RolesGuard implements CanActivate {
       '?',
     )[0];
     const isSimularEndpoint =
-      requiredModule === 'malla_dinamica' &&
+      requiredModules.includes('malla_dinamica') &&
       httpMethod === 'POST' &&
       (requestPath.includes('/simular') ||
         context.getHandler()?.name === 'simular');
 
     // Módulo /api/roles: exclusivo de ADMIN (ningún rol dinámico ni otro rol base puede acceder)
-    if (requiredModule === 'roles') {
+    if (requiredModules.includes('roles')) {
       if (normalizedUserRole !== String(RoleName.ADMIN)) {
         throw new ForbiddenException(
           'Acceso denegado: solo el rol ADMIN puede administrar roles',
@@ -106,6 +129,31 @@ export class RolesGuard implements CanActivate {
       user?.permisos ??
       (typeof user?.rol === 'object' ? user.rol?.permisos : undefined);
 
+    const resolvedPermisos = resolveRolePermissions(
+      normalizedUserRole,
+      rawPermisos,
+      esSistema,
+    );
+
+    // Catálogos de referencia (solo lectura GET): permitido si posee al menos READ/WRITE
+    // en estructura, asignaturas, prerrequisitos, historial, malla_dinamica o informes
+    if (allowCatalogRead && httpMethod === 'GET') {
+      const canReadCatalog = CATALOG_DEPENDENT_MODULES.some(
+        (mod) =>
+          resolvedPermisos[mod] === 'READ' || resolvedPermisos[mod] === 'WRITE',
+      );
+      if (canReadCatalog) {
+        return true;
+      }
+      throw new ForbiddenException(
+        `Acceso denegado: el rol "${normalizedUserRole}" no tiene permisos de consulta sobre catálogos de referencia`,
+      );
+    }
+
+    const permissionModules = requiredModules.filter(
+      (m): m is PermissionModuleKey => m !== 'roles',
+    );
+
     if (esSistema) {
       if (requiredRoles && requiredRoles.length > 0) {
         const hasRole = requiredRoles.some(
@@ -118,17 +166,11 @@ export class RolesGuard implements CanActivate {
         }
       }
 
-      if (requiredModule) {
-        const permisos = resolveRolePermissions(
-          normalizedUserRole,
-          rawPermisos,
-          true,
-        );
-        const level = permisos[requiredModule] ?? 'NONE';
-        this.assertPermissionAllowsMethod(
-          level,
+      if (permissionModules.length > 0) {
+        this.assertAnyModuleAllowsMethod(
+          permissionModules,
+          resolvedPermisos,
           httpMethod,
-          requiredModule,
           isSimularEndpoint,
           normalizedUserRole,
         );
@@ -138,7 +180,7 @@ export class RolesGuard implements CanActivate {
     }
 
     // Roles dinámicos (es_sistema === false)
-    if (!requiredModule) {
+    if (permissionModules.length === 0) {
       if (requiredRoles && requiredRoles.length > 0) {
         const hasRole = requiredRoles.some(
           (role) => role.trim().toUpperCase() === normalizedUserRole,
@@ -152,16 +194,10 @@ export class RolesGuard implements CanActivate {
       return true;
     }
 
-    const permisos = resolveRolePermissions(
-      normalizedUserRole,
-      rawPermisos,
-      false,
-    );
-    const level = permisos[requiredModule] ?? 'NONE';
-    this.assertPermissionAllowsMethod(
-      level,
+    this.assertAnyModuleAllowsMethod(
+      permissionModules,
+      resolvedPermisos,
       httpMethod,
-      requiredModule,
       isSimularEndpoint,
       normalizedUserRole,
     );
@@ -169,39 +205,47 @@ export class RolesGuard implements CanActivate {
     return true;
   }
 
-  private assertPermissionAllowsMethod(
-    level: PermissionLevel,
+  private assertAnyModuleAllowsMethod(
+    modules: PermissionModuleKey[],
+    permisos: RolePermissions,
     httpMethod: string,
-    modulo: Exclude<ModuleKey, 'roles'>,
     isSimularEndpoint: boolean,
     roleName: string,
   ): void {
-    if (level === 'NONE') {
-      throw new ForbiddenException(
-        `Acceso denegado: el rol "${roleName}" no tiene acceso al módulo "${modulo}"`,
-      );
-    }
-
-    if (level === 'READ') {
-      if (httpMethod === 'GET' || isSimularEndpoint) {
-        return;
-      }
-      throw new ForbiddenException(
-        `Acceso denegado: el rol "${roleName}" solo tiene permiso de lectura en el módulo "${modulo}"`,
-      );
-    }
-
-    if (level === 'WRITE') {
-      if (WRITE_HTTP_METHODS.has(httpMethod)) {
-        return;
-      }
-      throw new ForbiddenException(
-        `Acceso denegado: método HTTP "${httpMethod}" no permitido para el rol "${roleName}"`,
-      );
-    }
-
-    throw new ForbiddenException(
-      `Acceso denegado: permiso inválido en el módulo "${modulo}" para el rol "${roleName}"`,
+    const allowed = modules.some((mod) =>
+      this.doesLevelAllowMethod(
+        permisos[mod] ?? 'NONE',
+        httpMethod,
+        isSimularEndpoint,
+      ),
     );
+    if (allowed) {
+      return;
+    }
+
+    const moduloLabel = modules.join(' o ');
+    const hasRead = modules.some((mod) => permisos[mod] === 'READ');
+    if (hasRead) {
+      throw new ForbiddenException(
+        `Acceso denegado: el rol "${roleName}" solo tiene permiso de lectura en el módulo "${moduloLabel}"`,
+      );
+    }
+    throw new ForbiddenException(
+      `Acceso denegado: el rol "${roleName}" no tiene acceso al módulo "${moduloLabel}"`,
+    );
+  }
+
+  private doesLevelAllowMethod(
+    level: PermissionLevel,
+    httpMethod: string,
+    isSimularEndpoint: boolean,
+  ): boolean {
+    if (level === 'READ') {
+      return httpMethod === 'GET' || isSimularEndpoint;
+    }
+    if (level === 'WRITE') {
+      return WRITE_HTTP_METHODS.has(httpMethod);
+    }
+    return false;
   }
 }

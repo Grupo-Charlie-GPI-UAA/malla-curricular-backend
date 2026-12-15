@@ -15,7 +15,10 @@ import { PlanEstudio } from '../planes-estudio/entities/plan-estudio.entity';
 import { PlanAsignatura } from '../plan-asignaturas/entities/plan-asignatura.entity';
 import { Correlativa } from '../prerrequisitos/entities/correlativa.entity';
 import { RequisitoCreditos } from '../prerrequisitos/entities/requisito-creditos.entity';
-import { CreateHistorialAcademicoDto } from './dto/create-historial-academico.dto';
+import {
+  CreateHistorialAcademicoDto,
+  PERIODO_HISTORIAL_REGEX,
+} from './dto/create-historial-academico.dto';
 import { UpdateHistorialAcademicoDto } from './dto/update-historial-academico.dto';
 
 
@@ -111,6 +114,36 @@ export class HistorialAcademicoService {
     return null;
   }
 
+  normalizarNotaYEstado(
+    estado: EstadoHistorial,
+    nota: number | null | undefined,
+  ): { estado: EstadoHistorial; nota: number | null } {
+    if (estado === EstadoHistorial.EN_CURSO) {
+      return { estado: EstadoHistorial.EN_CURSO, nota: null };
+    }
+
+    const notaNumerica =
+      nota !== null && nota !== undefined && !Number.isNaN(Number(nota))
+        ? Number(nota)
+        : null;
+
+    if (estado === EstadoHistorial.CONVALIDADO) {
+      return { estado: EstadoHistorial.CONVALIDADO, nota: notaNumerica };
+    }
+
+    if (notaNumerica !== null && notaNumerica >= 0 && notaNumerica <= 5) {
+      return {
+        estado:
+          notaNumerica >= 2
+            ? EstadoHistorial.APROBADO
+            : EstadoHistorial.REPROBADO,
+        nota: notaNumerica,
+      };
+    }
+
+    return { estado, nota: notaNumerica };
+  }
+
   async create(dto: CreateHistorialAcademicoDto) {
     if (!(await this.usuarios.existsBy({ id: dto.usuario_id })))
       throw new NotFoundException('El usuario no existe');
@@ -124,9 +157,19 @@ export class HistorialAcademicoService {
     );
     if (error) throw new BadRequestException(error);
 
+    const { estado, nota } = this.normalizarNotaYEstado(dto.estado, dto.nota);
+
     try {
       const creado = await this.repo.save(
-        this.repo.create({ ...dto, intento: dto.intento ?? 1 }),
+        this.repo.create({
+          usuario_id: dto.usuario_id,
+          asignatura_id: dto.asignatura_id,
+          plan_estudio_id: dto.plan_estudio_id,
+          periodo: dto.periodo,
+          nota,
+          estado,
+          intento: dto.intento ?? 1,
+        }),
       );
       return this.findOne(creado.id);
     } catch (e: any) {
@@ -176,9 +219,46 @@ export class HistorialAcademicoService {
   }
 
   async update(id: number, dto: UpdateHistorialAcademicoDto) {
-    await this.findOne(id);
+    const existente = await this.findOne(id);
+    const payload: Partial<HistorialAcademico> = {};
+
+    if (dto.usuario_id !== undefined) payload.usuario_id = dto.usuario_id;
+    if (dto.asignatura_id !== undefined) payload.asignatura_id = dto.asignatura_id;
+    if (dto.plan_estudio_id !== undefined) payload.plan_estudio_id = dto.plan_estudio_id;
+    if (dto.periodo !== undefined) payload.periodo = dto.periodo;
+    if (dto.intento !== undefined) payload.intento = dto.intento;
+
+    if (dto.estado !== undefined || dto.nota !== undefined) {
+      if (dto.estado === EstadoHistorial.EN_CURSO) {
+        payload.estado = EstadoHistorial.EN_CURSO;
+        payload.nota = null;
+      } else if (
+        dto.estado === EstadoHistorial.CONVALIDADO ||
+        (dto.estado === undefined &&
+          existente.estado === EstadoHistorial.CONVALIDADO)
+      ) {
+        payload.estado = EstadoHistorial.CONVALIDADO;
+        payload.nota = dto.nota !== undefined ? dto.nota : existente.nota;
+      } else {
+        const notaEfectiva =
+          dto.nota !== undefined ? dto.nota : existente.nota;
+        const estadoBase =
+          dto.estado ??
+          (existente.estado === EstadoHistorial.EN_CURSO &&
+          notaEfectiva !== null
+            ? EstadoHistorial.APROBADO
+            : existente.estado);
+        const normalizado = this.normalizarNotaYEstado(
+          estadoBase,
+          notaEfectiva,
+        );
+        payload.estado = normalizado.estado;
+        payload.nota = normalizado.nota;
+      }
+    }
+
     try {
-      await this.repo.update(id, dto);
+      await this.repo.update(id, payload);
     } catch (error) {
       const pgError = error as {
         code?: string;
@@ -223,8 +303,8 @@ export class HistorialAcademicoService {
         rechazar('plan_estudio_id es obligatorio y debe ser un número entero');
         continue;
       }
-      if (!/^\d{4}-[12]$/.test(f.periodo)) {
-        rechazar('Periodo inválido (ej: 2026-1)');
+      if (!PERIODO_HISTORIAL_REGEX.test(f.periodo)) {
+        rechazar('Periodo inválido (ej: 2026/Otoño, 2026/Primavera o 2026-1)');
         continue;
       }
       if (!Object.values(EstadoHistorial).includes(f.estado)) {
@@ -264,14 +344,16 @@ export class HistorialAcademicoService {
         continue;
       }
 
+      const { estado, nota } = this.normalizarNotaYEstado(f.estado, f.nota);
+
       await this.repo.save(
         this.repo.create({
           usuario_id: usuario.id,
           asignatura_id: asignatura.id,
           plan_estudio_id: f.plan_estudio_id,
           periodo: f.periodo,
-          nota: f.nota ?? null,
-          estado: f.estado,
+          nota,
+          estado,
           intento: f.intento ?? 1,
         }),
       );

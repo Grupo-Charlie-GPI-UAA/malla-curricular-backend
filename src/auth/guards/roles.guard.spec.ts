@@ -7,7 +7,10 @@ import {
   SYSTEM_ROLE_PERMISSIONS,
 } from '../constants/roles.constant';
 import type { ModuleKey, RolePermissions } from '../constants/roles.constant';
-import { MODULE_KEY } from '../decorators/require-module.decorator';
+import {
+  CATALOG_READ_KEY,
+  MODULE_KEY,
+} from '../decorators/require-module.decorator';
 import { ROLES_KEY } from '../decorators/roles.decorator';
 import { RolesGuard } from './roles.guard';
 
@@ -29,7 +32,8 @@ interface MockContextOptions {
   url: string;
   handlerName?: string;
   requiredRoles?: string[];
-  requiredModule?: ModuleKey;
+  requiredModule?: ModuleKey | ModuleKey[];
+  allowCatalogRead?: boolean;
 }
 
 function makeGuardAndContext(opts: MockContextOptions) {
@@ -37,6 +41,7 @@ function makeGuardAndContext(opts: MockContextOptions) {
     getAllAndOverride: jest.fn((key: string) => {
       if (key === ROLES_KEY) return opts.requiredRoles;
       if (key === MODULE_KEY) return opts.requiredModule;
+      if (key === CATALOG_READ_KEY) return opts.allowCatalogRead;
       return undefined;
     }),
   } as unknown as Reflector;
@@ -331,6 +336,127 @@ describe('RolesGuard (roles base del sistema + roles dinámicos)', () => {
         requiredModule: 'informes',
       });
       expect(malla.guard.canActivate(malla.context)).toBe(true);
+    });
+  });
+
+  describe('Catálogos de referencia (AllowCatalogRead) y GET /api/informes/estudiantes', () => {
+    it('permite GET en catálogos a DOCENTE, ESTUDIANTE y AUDITOR pero bloquea POST/DELETE', () => {
+      const rolesPrueba = [
+        {
+          rol_nombre: RoleName.DOCENTE,
+          es_sistema: true,
+          permisos: SYSTEM_ROLE_PERMISSIONS[RoleName.DOCENTE],
+        },
+        {
+          rol_nombre: RoleName.ESTUDIANTE,
+          es_sistema: true,
+          permisos: SYSTEM_ROLE_PERMISSIONS[RoleName.ESTUDIANTE],
+        },
+        {
+          rol_nombre: 'AUDITOR',
+          es_sistema: false,
+          permisos: { ...DEFAULT_EMPTY_PERMISSIONS, informes: 'READ' as const },
+        },
+      ];
+
+      for (const user of rolesPrueba) {
+        const getCatalog = makeGuardAndContext({
+          user,
+          method: 'GET',
+          url: '/api/planes-estudio',
+          requiredRoles: [...ALL_ROLES],
+          requiredModule: 'estructura',
+          allowCatalogRead: true,
+        });
+        expect(getCatalog.guard.canActivate(getCatalog.context)).toBe(true);
+
+        const postCatalog = makeGuardAndContext({
+          user,
+          method: 'POST',
+          url: '/api/planes-estudio',
+          requiredRoles: [RoleName.ADMIN, RoleName.COORDINADOR],
+          requiredModule: 'estructura',
+        });
+        expect(() => postCatalog.guard.canActivate(postCatalog.context)).toThrow(
+          ForbiddenException,
+        );
+      }
+    });
+
+    it('bloquea GET en catálogos a rol dinámico sin ningún permiso académico', () => {
+      const soloUsuarios = makeGuardAndContext({
+        user: {
+          rol_nombre: 'SOLO_USUARIOS',
+          es_sistema: false,
+          permisos: { ...DEFAULT_EMPTY_PERMISSIONS, usuarios: 'WRITE' },
+        },
+        method: 'GET',
+        url: '/api/facultades',
+        requiredRoles: [...ALL_ROLES],
+        requiredModule: 'estructura',
+        allowCatalogRead: true,
+      });
+
+      expect(() => soloUsuarios.guard.canActivate(soloUsuarios.context)).toThrow(
+        ForbiddenException,
+      );
+    });
+
+    it('GET /api/informes/estudiantes permite AUDITOR/SECRETARIA y bloquea ESTUDIANTE y DOCENTE', () => {
+      const auditor = makeGuardAndContext({
+        user: {
+          rol_nombre: 'AUDITOR',
+          es_sistema: false,
+          permisos: { ...DEFAULT_EMPTY_PERMISSIONS, informes: 'READ' },
+        },
+        method: 'GET',
+        url: '/api/informes/estudiantes',
+        requiredRoles: [
+          RoleName.ADMIN,
+          RoleName.COORDINADOR,
+          RoleName.SECRETARIA,
+        ],
+        requiredModule: ['informes', 'malla_dinamica'],
+      });
+      expect(auditor.guard.canActivate(auditor.context)).toBe(true);
+
+      const soloMalla = makeGuardAndContext({
+        user: {
+          rol_nombre: 'CONSULTOR_MALLA',
+          es_sistema: false,
+          permisos: { ...DEFAULT_EMPTY_PERMISSIONS, malla_dinamica: 'READ' },
+        },
+        method: 'GET',
+        url: '/api/informes/estudiantes',
+        requiredRoles: [
+          RoleName.ADMIN,
+          RoleName.COORDINADOR,
+          RoleName.SECRETARIA,
+        ],
+        requiredModule: ['informes', 'malla_dinamica'],
+      });
+      expect(soloMalla.guard.canActivate(soloMalla.context)).toBe(true);
+
+      for (const blockedRole of [RoleName.ESTUDIANTE, RoleName.DOCENTE]) {
+        const denied = makeGuardAndContext({
+          user: {
+            rol_nombre: blockedRole,
+            es_sistema: true,
+            permisos: SYSTEM_ROLE_PERMISSIONS[blockedRole],
+          },
+          method: 'GET',
+          url: '/api/informes/estudiantes',
+          requiredRoles: [
+            RoleName.ADMIN,
+            RoleName.COORDINADOR,
+            RoleName.SECRETARIA,
+          ],
+          requiredModule: ['informes', 'malla_dinamica'],
+        });
+        expect(() => denied.guard.canActivate(denied.context)).toThrow(
+          ForbiddenException,
+        );
+      }
     });
   });
 });

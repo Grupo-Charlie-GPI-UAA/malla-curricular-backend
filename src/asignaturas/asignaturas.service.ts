@@ -9,7 +9,15 @@ import { Repository } from 'typeorm';
 import { CreateAsignaturaDto } from './dto/create-asignatura.dto';
 import { UpdateAsignaturaDto } from './dto/update-asignatura.dto';
 import { Asignatura } from './entities/asignatura.entity';
+import {
+  EstadoHistorial,
+  HistorialAcademico,
+} from '../historial-academico/entities/historial-academico.entity';
 import { PlanAsignatura } from '../plan-asignaturas/entities/plan-asignatura.entity';
+
+export type AsignaturaConEstadisticas = Asignatura & {
+  alumnos_cursando: number;
+};
 
 @Injectable()
 export class AsignaturasService {
@@ -18,10 +26,34 @@ export class AsignaturasService {
     private readonly asignaturaRepository: Repository<Asignatura>,
     @InjectRepository(PlanAsignatura)
     private readonly planAsignaturaRepository: Repository<PlanAsignatura>,
+    @InjectRepository(HistorialAcademico)
+    private readonly historialRepository: Repository<HistorialAcademico>,
   ) { }
 
-  async findAll(): Promise<Asignatura[]> {
-    return this.asignaturaRepository.find({ order: { id: 'ASC' } });
+  async findAll(): Promise<AsignaturaConEstadisticas[]> {
+    const [asignaturas, conteos] = await Promise.all([
+      this.asignaturaRepository.find({ order: { id: 'ASC' } }),
+      this.historialRepository
+        .createQueryBuilder('h')
+        .select('h.asignatura_id', 'asignatura_id')
+        .addSelect('COUNT(DISTINCT h.usuario_id)', 'total')
+        .where('h.estado = :estado', { estado: EstadoHistorial.EN_CURSO })
+        .groupBy('h.asignatura_id')
+        .getRawMany<{ asignatura_id: string | number; total: string | number }>(),
+    ]);
+
+    const conteoPorAsignatura = new Map<number, number>();
+    for (const row of conteos) {
+      conteoPorAsignatura.set(Number(row.asignatura_id), Number(row.total) || 0);
+    }
+
+    return asignaturas.map((asignatura) =>
+      Object.assign(
+        Object.create(Object.getPrototypeOf(asignatura)) as Asignatura,
+        asignatura,
+        { alumnos_cursando: conteoPorAsignatura.get(asignatura.id) ?? 0 },
+      ),
+    );
   }
 
   async findOne(id: number): Promise<Asignatura> {

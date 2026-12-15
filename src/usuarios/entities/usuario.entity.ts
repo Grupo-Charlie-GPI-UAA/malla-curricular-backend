@@ -6,6 +6,7 @@ import {
   ManyToOne,
   PrimaryGeneratedColumn,
 } from 'typeorm';
+import { PlanEstudio } from '../../planes-estudio/entities/plan-estudio.entity';
 import { Rol } from '../../roles/entities/rol.entity';
 
 @Entity('usuarios')
@@ -40,4 +41,14 @@ export class Usuario {
   })
   @JoinColumn({ name: 'rol_id' })
   rol: Rol;
+
+  @Column({ name: 'plan_estudio_id', type: 'int', nullable: true })
+  plan_estudio_id: number | null;
+
+  @ManyToOne(() => PlanEstudio, {
+    nullable: true,
+    onDelete: 'SET NULL',
+  })
+  @JoinColumn({ name: 'plan_estudio_id' })
+  plan_estudio: PlanEstudio | null;
 }

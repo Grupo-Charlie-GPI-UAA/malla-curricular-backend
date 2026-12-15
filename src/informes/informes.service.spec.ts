@@ -167,6 +167,7 @@ describe('InformesService', () => {
     } as never;
     historialRepo = { find: jest.fn().mockResolvedValue([]) } as never;
     usuarioRepo = {
+      find: jest.fn().mockResolvedValue([]),
       findOne: jest.fn().mockResolvedValue(makeActor(15, RoleName.ESTUDIANTE)),
       existsBy: jest.fn().mockResolvedValue(true),
     } as never;
@@ -193,8 +194,113 @@ describe('InformesService', () => {
     );
   });
 
+  describe('getEstudiantes', () => {
+    it('devuelve lista liviana de estudiantes activos con plan_estudio para roles autorizados', async () => {
+      (usuarioRepo as unknown as { find: jest.Mock }).find.mockResolvedValueOnce(
+        [
+          {
+            id: 15,
+            nombre_completo: 'María Fernanda López',
+            ci: '5123456',
+            email: 'maria@uaa.edu.py',
+            password_hash: 'SECRET_HASH',
+            activo: true,
+            plan_estudio_id: 1,
+            plan_estudio: {
+              id: 1,
+              nombre_plan: 'Plan Sistemas 2024',
+              codigo_resolucion: 'RES-2024-01',
+              anio_vigencia: 2024,
+              vigente: true,
+              carrera: {
+                id: 10,
+                codigo: 'INF',
+                nombre: 'Ingeniería Informática',
+                titulo_otorgado: 'Ingeniero Informático',
+                duracion_semestres: 10,
+                facultad: {
+                  id: 1,
+                  codigo: 'FACyT',
+                  nombre: 'Facultad de Ciencias y Tecnología',
+                },
+              },
+            },
+          },
+        ],
+      );
+
+      const auditor = makeActor(50, 'AUDITOR' as RoleName);
+      const lista = await informesService.getEstudiantes(auditor);
+
+      expect(lista).toHaveLength(1);
+      expect(lista[0]).toEqual({
+        id: 15,
+        nombre: 'María Fernanda',
+        apellido: 'López',
+        nombre_completo: 'María Fernanda López',
+        ci: '5123456',
+        email: 'maria@uaa.edu.py',
+        plan_estudio_id: 1,
+        plan_estudio: {
+          id: 1,
+          nombre_plan: 'Plan Sistemas 2024',
+          codigo_resolucion: 'RES-2024-01',
+          anio_vigencia: 2024,
+          vigente: true,
+          carrera: {
+            id: 10,
+            codigo: 'INF',
+            nombre: 'Ingeniería Informática',
+            titulo_otorgado: 'Ingeniero Informático',
+            duracion_semestres: 10,
+            facultad: {
+              id: 1,
+              codigo: 'FACyT',
+              nombre: 'Facultad de Ciencias y Tecnología',
+            },
+          },
+        },
+      });
+      expect((lista[0] as unknown as Record<string, unknown>).password_hash).toBeUndefined();
+    });
+
+    it('bloquea con ForbiddenException a ESTUDIANTE y DOCENTE', async () => {
+      await expect(
+        informesService.getEstudiantes(makeActor(15, RoleName.ESTUDIANTE)),
+      ).rejects.toBeInstanceOf(ForbiddenException);
+
+      await expect(
+        informesService.getEstudiantes(makeActor(8, RoleName.DOCENTE)),
+      ).rejects.toBeInstanceOf(ForbiddenException);
+    });
+  });
+
   describe('getInformeMalla', () => {
-    it('agrupa materias por semestre con créditos, correlativas y créditos mínimos', async () => {
+    it('agrupa materias por semestre con créditos, correlativas, créditos mínimos y alumnos_cursando', async () => {
+      historialRepo.find.mockResolvedValueOnce([
+        {
+          id: 1,
+          usuario_id: 15,
+          asignatura_id: 1,
+          plan_estudio_id: 1,
+          estado: EstadoHistorial.EN_CURSO,
+        },
+        {
+          id: 2,
+          usuario_id: 16,
+          asignatura_id: 1,
+          plan_estudio_id: 1,
+          estado: EstadoHistorial.EN_CURSO,
+        },
+        {
+          id: 3,
+          usuario_id: 15,
+          asignatura_id: 2,
+          plan_estudio_id: 1,
+          estado: EstadoHistorial.EN_CURSO,
+        },
+      ] as HistorialAcademico[]);
+
       const informe = await informesService.getInformeMalla(1);
 
       expect(informe.facultad?.codigo).toBe('FACyT');
@@ -209,11 +315,14 @@ describe('InformesService', () => {
         creditos_sumados_materias: 20,
         total_correlativas: 1,
         materias_con_requisito_creditos: 1,
+        alumnos_cursando: 2,
       });
 
       expect(informe.semestres).toHaveLength(2);
       expect(informe.semestres[0].numero_semestre).toBe(1);
       expect(informe.semestres[0].creditos_semestre).toBe(10);
+      expect(informe.semestres[0].materias[0].alumnos_cursando).toBe(2);
+      expect(informe.semestres[0].materias[1].alumnos_cursando).toBe(1);
       expect(informe.semestres[1].numero_semestre).toBe(2);
       expect(
         informe.semestres[1].materias[0].correlativas.map((c) => c.codigo),
@@ -346,6 +455,29 @@ describe('InformesService', () => {
         { id: 1, plan_asignatura_id: 1002, requisito_plan_asignatura_id: 1001 },
       ] as Correlativa[]);
       asignaturaRepo.count.mockResolvedValueOnce(12);
+      historialRepo.find.mockResolvedValueOnce([
+        {
+          id: 1,
+          usuario_id: 15,
+          asignatura_id: 1,
+          plan_estudio_id: 100,
+          estado: EstadoHistorial.EN_CURSO,
+        },
+        {
+          id: 2,
+          usuario_id: 15,
+          asignatura_id: 2,
+          plan_estudio_id: 100,
+          estado: EstadoHistorial.EN_CURSO,
+        },
+        {
+          id: 3,
+          usuario_id: 16,
+          asignatura_id: 3,
+          plan_estudio_id: 200,
+          estado: EstadoHistorial.EN_CURSO,
+        },
+      ] as HistorialAcademico[]);
 
       const resumen = await informesService.getResumenOferta();
 
@@ -358,6 +490,7 @@ describe('InformesService', () => {
         total_asignaturas_catalogo: 12,
         total_asignaturas_en_planes: 3,
         total_correlativas: 1,
+        alumnos_cursando: 2,
       });
 
       expect(resumen.por_facultad).toEqual([
@@ -373,6 +506,7 @@ describe('InformesService', () => {
           total_asignaturas: 2,
           total_espacios_malla: 3,
           total_correlativas: 1,
+          alumnos_cursando: 1,
         },
         {
           facultad_id: 2,
@@ -386,6 +520,7 @@ describe('InformesService', () => {
           total_asignaturas: 1,
           total_espacios_malla: 2,
           total_correlativas: 0,
+          alumnos_cursando: 1,
         },
       ]);
     });

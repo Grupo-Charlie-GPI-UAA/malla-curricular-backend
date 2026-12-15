@@ -24,7 +24,7 @@ export class HistorialAcademico {
     @PrimaryGeneratedColumn()
     id: number;
 
-    @Column({ type: 'varchar', length: 10 })
+    @Column({ type: 'varchar', length: 20 })
     periodo: string;
 
     @Column({

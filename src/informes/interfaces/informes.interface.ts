@@ -19,6 +19,7 @@ export interface MateriaInformeMalla {
   horas_practicas: number;
   correlativas: MateriaReferencia[];
   creditos_minimos: number | null;
+  alumnos_cursando: number;
 }
 
 export interface SemestreInformeMalla {
@@ -46,6 +47,7 @@ export interface InformeMallaResponse {
     creditos_sumados_materias: number;
     total_correlativas: number;
     materias_con_requisito_creditos: number;
+    alumnos_cursando: number;
   };
   semestres: SemestreInformeMalla[];
 }
@@ -88,6 +90,7 @@ export interface InformeAvanceEstudianteResponse {
     ci: string;
     email: string;
     rol: string | null;
+    plan_estudio_id: number | null;
   };
   plan: PlanResumen;
   carrera: CarreraResumen | null;
@@ -119,6 +122,7 @@ export interface ResumenOfertaFacultad {
   total_asignaturas: number;
   total_espacios_malla: number;
   total_correlativas: number;
+  alumnos_cursando: number;
 }
 
 export interface ResumenOfertaResponse {
@@ -132,6 +136,25 @@ export interface ResumenOfertaResponse {
     total_asignaturas_catalogo: number;
     total_asignaturas_en_planes: number;
     total_correlativas: number;
+    alumnos_cursando: number;
   };
   por_facultad: ResumenOfertaFacultad[];
+}
+
+export interface EstudianteSelectorItem {
+  id: number;
+  nombre: string;
+  apellido: string;
+  nombre_completo: string;
+  ci: string;
+  email: string;
+  plan_estudio_id: number | null;
+  plan_estudio: {
+    id: number;
+    nombre_plan: string;
+    codigo_resolucion: string;
+    anio_vigencia: number;
+    vigente: boolean;
+    carrera: CarreraResumen | null;
+  } | null;
 }

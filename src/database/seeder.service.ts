@@ -6,10 +6,12 @@ import {
   RoleName,
   SYSTEM_ROLE_PERMISSIONS,
 } from '../auth/constants/roles.constant';
+import { HistorialAcademico } from '../historial-academico/entities/historial-academico.entity';
+import { PlanEstudio } from '../planes-estudio/entities/plan-estudio.entity';
 import { Rol } from '../roles/entities/rol.entity';
 import { Usuario } from '../usuarios/entities/usuario.entity';
 import { seedCorrelativas } from './seed-correlativas';
-import { seedMallas } from './seed-mallas';
+import { PlanCargado, seedMallas } from './seed-mallas';
 
 @Injectable()
 export class SeederService implements OnModuleInit {
@@ -32,6 +34,7 @@ export class SeederService implements OnModuleInit {
     await this.seedUsers(rolesMap);
     const { planesCargados } = await seedMallas(this.dataSource, this.logger);
     await seedCorrelativas(this.dataSource, planesCargados, this.logger);
+    await this.assignPlanToDemoEstudiante(planesCargados);
   }
 
   private async seedRoles(): Promise<Map<RoleName, Rol>> {
@@ -170,6 +173,63 @@ export class SeederService implements OnModuleInit {
           rol,
         }),
       );
+    }
+  }
+
+  private async assignPlanToDemoEstudiante(
+    planesCargados: PlanCargado[],
+  ): Promise<void> {
+    const estudiante = await this.usuarioRepository.findOne({
+      where: { email: 'estudiante@uaa.edu.py' },
+    });
+    if (!estudiante || estudiante.plan_estudio_id !== null) {
+      return;
+    }
+
+    const historialRepo = this.dataSource.getRepository(HistorialAcademico);
+    const historialConPlan = await historialRepo
+      .createQueryBuilder('h')
+      .where('h.usuario_id = :usuarioId', { usuarioId: estudiante.id })
+      .andWhere('h.plan_estudio_id IS NOT NULL')
+      .orderBy('h.id', 'ASC')
+      .getOne();
+
+    let targetPlanId: number | null = historialConPlan?.plan_estudio_id ?? null;
+
+    if (targetPlanId === null) {
+      const planCienciasComp = planesCargados.find((p) =>
+        p.file.toLowerCase().includes('ciencias_computacion'),
+      );
+      if (planCienciasComp) {
+        targetPlanId = planCienciasComp.planEstudioId;
+      }
+    }
+
+    if (targetPlanId === null) {
+      const planRepo = this.dataSource.getRepository(PlanEstudio);
+      const planMatch = await planRepo
+        .createQueryBuilder('p')
+        .innerJoinAndSelect('p.carrera', 'c')
+        .where('LOWER(c.nombre) LIKE :pattern', {
+          pattern: '%ciencias de la computaci%',
+        })
+        .orWhere('LOWER(p.nombre_plan) LIKE :pattern', {
+          pattern: '%ciencias de la computaci%',
+        })
+        .orderBy('p.vigente', 'DESC')
+        .addOrderBy('p.id', 'ASC')
+        .getOne();
+
+      targetPlanId = planMatch?.id ?? null;
+    }
+
+    if (targetPlanId !== null) {
+      this.logger.log(
+        `Asignando plan_estudio_id=${targetPlanId} al estudiante demo (${estudiante.email})`,
+      );
+      await this.usuarioRepository.update(estudiante.id, {
+        plan_estudio_id: targetPlanId,
+      });
     }
   }
 }
