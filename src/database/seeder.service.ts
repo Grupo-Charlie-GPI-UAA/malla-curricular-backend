@@ -10,6 +10,7 @@ import { HistorialAcademico } from '../historial-academico/entities/historial-ac
 import { PlanEstudio } from '../planes-estudio/entities/plan-estudio.entity';
 import { Rol } from '../roles/entities/rol.entity';
 import { Usuario } from '../usuarios/entities/usuario.entity';
+import { seedCohorteEstudiantes } from './seed-cohorte-estudiantes';
 import { seedCorrelativas } from './seed-correlativas';
 import { PlanCargado, seedMallas } from './seed-mallas';
 
@@ -35,6 +36,9 @@ export class SeederService implements OnModuleInit {
     const { planesCargados } = await seedMallas(this.dataSource, this.logger);
     await seedCorrelativas(this.dataSource, planesCargados, this.logger);
     await this.assignPlanToDemoEstudiante(planesCargados);
+    if (process.env.NODE_ENV !== 'test') {
+      await seedCohorteEstudiantes(this.dataSource, this.logger);
+    }
   }
 
   private async seedRoles(): Promise<Map<RoleName, Rol>> {

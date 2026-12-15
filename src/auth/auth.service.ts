@@ -57,9 +57,9 @@ export class AuthService {
     access_token: string;
     usuario: AuthenticatedUser;
   }> {
-    const usuario = await this.usuariosService.findByEmailWithPassword(
-      loginDto.email,
-    );
+    const normalizedEmail = loginDto.email.trim().toLowerCase();
+    const usuario =
+      await this.usuariosService.findByEmailWithPassword(normalizedEmail);
 
     if (!usuario || !usuario.password_hash) {
       throw new UnauthorizedException('Credenciales inválidas');
