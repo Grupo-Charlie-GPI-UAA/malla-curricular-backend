@@ -20,6 +20,10 @@ import {
   TipoPlanAsignatura,
 } from '../plan-asignaturas/entities/plan-asignatura.entity';
 import { PlanEstudio } from '../planes-estudio/entities/plan-estudio.entity';
+import {
+  calcularMetricasEstudiantes,
+  crearMetricasVacias,
+} from '../planes-estudio/estadisticas-estudiantes.service';
 import { Correlativa } from '../prerrequisitos/entities/correlativa.entity';
 import { Usuario } from '../usuarios/entities/usuario.entity';
 import {
@@ -145,21 +149,27 @@ export class InformesService {
       .map((pa) => pa.asignatura_id)
       .filter((id): id is number => id !== null);
 
-    const historialEnCurso =
+    const historialRelevante =
       asignaturaIds.length > 0
         ? await this.historialRepository.find({
             where: {
-              estado: EstadoHistorial.EN_CURSO,
+              estado: In([
+                EstadoHistorial.EN_CURSO,
+                EstadoHistorial.APROBADO,
+                EstadoHistorial.CONVALIDADO,
+              ]),
               asignatura_id: In(asignaturaIds),
             },
             loadEagerRelations: false,
           })
         : [];
 
-    const alumnosPorAsignatura = new Map<number, Set<number>>();
-    const alumnosEnPlan = new Set<number>();
+    const cursandoPorAsignatura = new Map<number, Set<number>>();
+    const aprobadosPorAsignatura = new Map<number, Set<number>>();
+    const cursandoEnPlan = new Set<number>();
+    const aprobadosEnPlan = new Set<number>();
 
-    for (const registro of historialEnCurso) {
+    for (const registro of historialRelevante) {
       if (
         registro.plan_estudio_id !== null &&
         registro.plan_estudio_id !== undefined &&
@@ -167,11 +177,25 @@ export class InformesService {
       ) {
         continue;
       }
-      alumnosEnPlan.add(registro.usuario_id);
-      const set =
-        alumnosPorAsignatura.get(registro.asignatura_id) ?? new Set<number>();
-      set.add(registro.usuario_id);
-      alumnosPorAsignatura.set(registro.asignatura_id, set);
+
+      if (registro.estado === EstadoHistorial.EN_CURSO) {
+        cursandoEnPlan.add(registro.usuario_id);
+        const set =
+          cursandoPorAsignatura.get(registro.asignatura_id) ??
+          new Set<number>();
+        set.add(registro.usuario_id);
+        cursandoPorAsignatura.set(registro.asignatura_id, set);
+      } else if (
+        registro.estado === EstadoHistorial.APROBADO ||
+        registro.estado === EstadoHistorial.CONVALIDADO
+      ) {
+        aprobadosEnPlan.add(registro.usuario_id);
+        const set =
+          aprobadosPorAsignatura.get(registro.asignatura_id) ??
+          new Set<number>();
+        set.add(registro.usuario_id);
+        aprobadosPorAsignatura.set(registro.asignatura_id, set);
+      }
     }
 
     const semestresMap = new Map<number, MateriaInformeMalla[]>();
@@ -205,7 +229,11 @@ export class InformesService {
         creditos_minimos: estructura.creditosMinimosPorPa.get(pa.id) ?? null,
         alumnos_cursando:
           pa.asignatura_id !== null
-            ? (alumnosPorAsignatura.get(pa.asignatura_id)?.size ?? 0)
+            ? (cursandoPorAsignatura.get(pa.asignatura_id)?.size ?? 0)
+            : 0,
+        alumnos_aprobados:
+          pa.asignatura_id !== null
+            ? (aprobadosPorAsignatura.get(pa.asignatura_id)?.size ?? 0)
             : 0,
       };
 
@@ -248,7 +276,8 @@ export class InformesService {
         creditos_sumados_materias: creditosSumadosMaterias,
         total_correlativas: estructura.correlativasCount,
         materias_con_requisito_creditos: estructura.requisitosCreditosCount,
-        alumnos_cursando: alumnosEnPlan.size,
+        alumnos_cursando: cursandoEnPlan.size,
+        alumnos_aprobados: aprobadosEnPlan.size,
       },
       semestres,
     };
@@ -434,19 +463,33 @@ export class InformesService {
       planAsignaturas,
       correlativas,
       totalAsignaturasCatalogo,
-      historialEnCurso,
+      estudiantes,
+      historial,
     ] = await Promise.all([
       this.facultadRepository.find({ order: { nombre: 'ASC', id: 'ASC' } }),
       this.carreraRepository.find({ loadEagerRelations: false }),
       this.planEstudioRepository.find({ loadEagerRelations: false }),
-      this.planAsignaturaRepository.find({ loadEagerRelations: false }),
-      this.correlativaRepository.find({ loadEagerRelations: false }),
-      this.asignaturaRepository.count(),
-      this.historialRepository.find({
-        where: { estado: EstadoHistorial.EN_CURSO },
+      this.planAsignaturaRepository.find({
+        relations: { asignatura: true },
         loadEagerRelations: false,
       }),
+      this.correlativaRepository.find({ loadEagerRelations: false }),
+      this.asignaturaRepository.count(),
+      this.usuarioRepository.find({
+        where: { rol: { nombre: RoleName.ESTUDIANTE } },
+        relations: { rol: true },
+        loadEagerRelations: false,
+      }),
+      this.historialRepository.find({ loadEagerRelations: false }),
     ]);
+
+    const metricasEstudiantes = calcularMetricasEstudiantes({
+      planes,
+      carreras,
+      planAsignaturas,
+      estudiantes,
+      historial,
+    });
 
     const carreraToFacultad = new Map<number, number>();
     for (const carrera of carreras) {
@@ -463,7 +506,6 @@ export class InformesService {
 
     const paToFacultad = new Map<number, number>();
     const asignaturasPorFacultad = new Map<number, Set<number>>();
-    const asignaturaToFacultades = new Map<number, Set<number>>();
     const espaciosPorFacultad = new Map<number, number>();
     const asignaturasEnPlanesGlobal = new Set<number>();
 
@@ -486,11 +528,6 @@ export class InformesService {
         const set = asignaturasPorFacultad.get(facultadId) ?? new Set<number>();
         set.add(pa.asignatura_id);
         asignaturasPorFacultad.set(facultadId, set);
-
-        const facSet =
-          asignaturaToFacultades.get(pa.asignatura_id) ?? new Set<number>();
-        facSet.add(facultadId);
-        asignaturaToFacultades.set(pa.asignatura_id, facSet);
       }
     }
 
@@ -505,35 +542,13 @@ export class InformesService {
       }
     }
 
-    const alumnosPorFacultad = new Map<number, Set<number>>();
-    const alumnosGlobal = new Set<number>();
-
-    for (const h of historialEnCurso) {
-      alumnosGlobal.add(h.usuario_id);
-
-      if (h.plan_estudio_id !== null && h.plan_estudio_id !== undefined) {
-        const facultadId = planToFacultad.get(h.plan_estudio_id);
-        if (facultadId !== undefined) {
-          const set = alumnosPorFacultad.get(facultadId) ?? new Set<number>();
-          set.add(h.usuario_id);
-          alumnosPorFacultad.set(facultadId, set);
-        }
-      } else {
-        const facIds = asignaturaToFacultades.get(h.asignatura_id);
-        if (facIds) {
-          for (const facultadId of facIds) {
-            const set = alumnosPorFacultad.get(facultadId) ?? new Set<number>();
-            set.add(h.usuario_id);
-            alumnosPorFacultad.set(facultadId, set);
-          }
-        }
-      }
-    }
-
     const porFacultad: ResumenOfertaFacultad[] = facultades.map((facultad) => {
       const carrerasFac = carreras.filter((c) => c.facultad_id === facultad.id);
       const carreraIdsFac = new Set(carrerasFac.map((c) => c.id));
       const planesFac = planes.filter((p) => carreraIdsFac.has(p.carrera_id));
+      const metricasFac =
+        metricasEstudiantes.porFacultad.get(facultad.id) ??
+        crearMetricasVacias();
 
       return {
         facultad_id: facultad.id,
@@ -547,7 +562,7 @@ export class InformesService {
         total_asignaturas: asignaturasPorFacultad.get(facultad.id)?.size ?? 0,
         total_espacios_malla: espaciosPorFacultad.get(facultad.id) ?? 0,
         total_correlativas: correlativasPorFacultad.get(facultad.id) ?? 0,
-        alumnos_cursando: alumnosPorFacultad.get(facultad.id)?.size ?? 0,
+        ...metricasFac,
       };
     });
 
@@ -562,7 +577,7 @@ export class InformesService {
         total_asignaturas_catalogo: totalAsignaturasCatalogo,
         total_asignaturas_en_planes: asignaturasEnPlanesGlobal.size,
         total_correlativas: correlativas.length,
-        alumnos_cursando: alumnosGlobal.size,
+        ...metricasEstudiantes.global,
       },
       por_facultad: porFacultad,
     };

@@ -276,7 +276,7 @@ describe('InformesService', () => {
   });
 
   describe('getInformeMalla', () => {
-    it('agrupa materias por semestre con créditos, correlativas, créditos mínimos y alumnos_cursando', async () => {
+    it('agrupa materias por semestre con créditos, correlativas, créditos mínimos, alumnos_cursando y alumnos_aprobados', async () => {
       historialRepo.find.mockResolvedValueOnce([
         {
           id: 1,
@@ -299,6 +299,20 @@ describe('InformesService', () => {
           plan_estudio_id: 1,
           estado: EstadoHistorial.EN_CURSO,
         },
+        {
+          id: 4,
+          usuario_id: 20,
+          asignatura_id: 1,
+          plan_estudio_id: 1,
+          estado: EstadoHistorial.APROBADO,
+        },
+        {
+          id: 5,
+          usuario_id: 21,
+          asignatura_id: 1,
+          plan_estudio_id: 1,
+          estado: EstadoHistorial.CONVALIDADO,
+        },
       ] as HistorialAcademico[]);
 
       const informe = await informesService.getInformeMalla(1);
@@ -316,13 +330,16 @@ describe('InformesService', () => {
         total_correlativas: 1,
         materias_con_requisito_creditos: 1,
         alumnos_cursando: 2,
+        alumnos_aprobados: 2,
       });
 
       expect(informe.semestres).toHaveLength(2);
       expect(informe.semestres[0].numero_semestre).toBe(1);
       expect(informe.semestres[0].creditos_semestre).toBe(10);
       expect(informe.semestres[0].materias[0].alumnos_cursando).toBe(2);
+      expect(informe.semestres[0].materias[0].alumnos_aprobados).toBe(2);
       expect(informe.semestres[0].materias[1].alumnos_cursando).toBe(1);
+      expect(informe.semestres[0].materias[1].alumnos_aprobados).toBe(0);
       expect(informe.semestres[1].numero_semestre).toBe(2);
       expect(
         informe.semestres[1].materias[0].correlativas.map((c) => c.codigo),
@@ -440,28 +457,36 @@ describe('InformesService', () => {
         { id: 20, facultad_id: 2, activo: true },
       ] as Carrera[]);
       planRepo.find.mockResolvedValueOnce([
-        { id: 100, carrera_id: 10, vigente: true },
-        { id: 101, carrera_id: 10, vigente: false },
-        { id: 200, carrera_id: 20, vigente: true },
+        { id: 100, carrera_id: 10, vigente: true, total_creditos: 10 },
+        { id: 101, carrera_id: 10, vigente: false, total_creditos: 10 },
+        { id: 200, carrera_id: 20, vigente: true, total_creditos: 10 },
       ] as PlanEstudio[]);
       planAsigRepo.find.mockResolvedValueOnce([
-        { id: 1001, plan_estudio_id: 100, asignatura_id: 1 },
-        { id: 1002, plan_estudio_id: 100, asignatura_id: 2 },
-        { id: 1003, plan_estudio_id: 101, asignatura_id: 2 }, // misma asignatura en otro plan
-        { id: 1004, plan_estudio_id: 200, asignatura_id: 3 },
-        { id: 1005, plan_estudio_id: 200, asignatura_id: null }, // espacio optativo
+        { id: 1001, plan_estudio_id: 100, asignatura_id: 1, asignatura: { creditos: 5 } },
+        { id: 1002, plan_estudio_id: 100, asignatura_id: 2, asignatura: { creditos: 5 } },
+        { id: 1003, plan_estudio_id: 101, asignatura_id: 2, asignatura: { creditos: 10 } },
+        { id: 1004, plan_estudio_id: 200, asignatura_id: 3, asignatura: { creditos: 10 } },
+        { id: 1005, plan_estudio_id: 200, asignatura_id: null, asignatura: null },
       ] as PlanAsignatura[]);
       corrRepo.find.mockResolvedValueOnce([
         { id: 1, plan_asignatura_id: 1002, requisito_plan_asignatura_id: 1001 },
       ] as Correlativa[]);
       asignaturaRepo.count.mockResolvedValueOnce(12);
+      (usuarioRepo as unknown as { find: jest.Mock }).find.mockResolvedValueOnce([
+        // Est 15: activo en plan 100 (5/10 cr) -> CURSANDO en FAC 1
+        { id: 15, activo: true, plan_estudio_id: 100, rol: { nombre: RoleName.ESTUDIANTE } },
+        // Est 17: inactivo en plan 100 (0/10 cr) -> INACTIVO en FAC 1
+        { id: 17, activo: false, plan_estudio_id: 100, rol: { nombre: RoleName.ESTUDIANTE } },
+        // Est 16: activo en plan 200 (10/10 cr) -> FINALIZADO en FAC 2
+        { id: 16, activo: true, plan_estudio_id: 200, rol: { nombre: RoleName.ESTUDIANTE } },
+      ]);
       historialRepo.find.mockResolvedValueOnce([
         {
           id: 1,
           usuario_id: 15,
           asignatura_id: 1,
           plan_estudio_id: 100,
-          estado: EstadoHistorial.EN_CURSO,
+          estado: EstadoHistorial.APROBADO,
         },
         {
           id: 2,
@@ -475,7 +500,7 @@ describe('InformesService', () => {
           usuario_id: 16,
           asignatura_id: 3,
           plan_estudio_id: 200,
-          estado: EstadoHistorial.EN_CURSO,
+          estado: EstadoHistorial.APROBADO,
         },
       ] as HistorialAcademico[]);
 
@@ -490,7 +515,11 @@ describe('InformesService', () => {
         total_asignaturas_catalogo: 12,
         total_asignaturas_en_planes: 3,
         total_correlativas: 1,
-        alumnos_cursando: 2,
+        inscriptos: 3,
+        cursando: 1,
+        finalizados: 1,
+        inactivos: 1,
+        alumnos_cursando: 1,
       });
 
       expect(resumen.por_facultad).toEqual([
@@ -506,6 +535,10 @@ describe('InformesService', () => {
           total_asignaturas: 2,
           total_espacios_malla: 3,
           total_correlativas: 1,
+          inscriptos: 2,
+          cursando: 1,
+          finalizados: 0,
+          inactivos: 1,
           alumnos_cursando: 1,
         },
         {
@@ -520,7 +553,11 @@ describe('InformesService', () => {
           total_asignaturas: 1,
           total_espacios_malla: 2,
           total_correlativas: 0,
-          alumnos_cursando: 1,
+          inscriptos: 1,
+          cursando: 0,
+          finalizados: 1,
+          inactivos: 0,
+          alumnos_cursando: 0,
         },
       ]);
     });

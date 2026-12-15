@@ -20,6 +20,7 @@ export interface MateriaInformeMalla {
   correlativas: MateriaReferencia[];
   creditos_minimos: number | null;
   alumnos_cursando: number;
+  alumnos_aprobados: number;
 }
 
 export interface SemestreInformeMalla {
@@ -48,6 +49,7 @@ export interface InformeMallaResponse {
     total_correlativas: number;
     materias_con_requisito_creditos: number;
     alumnos_cursando: number;
+    alumnos_aprobados: number;
   };
   semestres: SemestreInformeMalla[];
 }
@@ -122,6 +124,10 @@ export interface ResumenOfertaFacultad {
   total_asignaturas: number;
   total_espacios_malla: number;
   total_correlativas: number;
+  inscriptos: number;
+  cursando: number;
+  finalizados: number;
+  inactivos: number;
   alumnos_cursando: number;
 }
 
@@ -136,6 +142,10 @@ export interface ResumenOfertaResponse {
     total_asignaturas_catalogo: number;
     total_asignaturas_en_planes: number;
     total_correlativas: number;
+    inscriptos: number;
+    cursando: number;
+    finalizados: number;
+    inactivos: number;
     alumnos_cursando: number;
   };
   por_facultad: ResumenOfertaFacultad[];

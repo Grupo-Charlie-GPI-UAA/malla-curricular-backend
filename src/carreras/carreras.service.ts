@@ -7,9 +7,16 @@ import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 import { Facultad } from '../facultades/entities/facultad.entity';
 import { PlanEstudio } from '../planes-estudio/entities/plan-estudio.entity';
+import {
+  crearMetricasVacias,
+  EstadisticasEstudiantesService,
+  MetricasEstudiantes,
+} from '../planes-estudio/estadisticas-estudiantes.service';
 import { CreateCarreraDto } from './dto/create-carrera.dto';
 import { UpdateCarreraDto } from './dto/update-carrera.dto';
 import { Carrera } from './entities/carrera.entity';
+
+export type CarreraConEstadisticas = Carrera & MetricasEstudiantes;
 
 @Injectable()
 export class CarrerasService {
@@ -20,13 +27,27 @@ export class CarrerasService {
     private readonly facultadRepository: Repository<Facultad>,
     @InjectRepository(PlanEstudio)
     private readonly planEstudioRepository: Repository<PlanEstudio>,
+    private readonly estadisticasEstudiantesService: EstadisticasEstudiantesService,
   ) {}
 
-  async findAll(facultadId?: number): Promise<Carrera[]> {
-    return this.carreraRepository.find({
-      where: facultadId !== undefined ? { facultad_id: facultadId } : {},
-      relations: { facultad: true },
-      order: { id: 'ASC' },
+  async findAll(facultadId?: number): Promise<CarreraConEstadisticas[]> {
+    const [carreras, resumen] = await Promise.all([
+      this.carreraRepository.find({
+        where: facultadId !== undefined ? { facultad_id: facultadId } : {},
+        relations: { facultad: true },
+        order: { id: 'ASC' },
+      }),
+      this.estadisticasEstudiantesService.calcularResumen(),
+    ]);
+
+    return carreras.map((carrera) => {
+      const metricas =
+        resumen.porCarrera.get(carrera.id) ?? crearMetricasVacias();
+      return Object.assign(
+        Object.create(Object.getPrototypeOf(carrera)) as Carrera,
+        carrera,
+        metricas,
+      );
     });
   }
 

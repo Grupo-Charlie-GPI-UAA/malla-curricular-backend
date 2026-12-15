@@ -212,6 +212,64 @@ export class MallaDinamicaService {
     };
   }
 
+  async getMisPlanes(actor: Usuario): Promise<PlanEstudio[]> {
+    const [usuario, historial] = await Promise.all([
+      this.usuarioRepository.findOne({
+        where: { id: actor.id },
+        loadEagerRelations: false,
+      }),
+      this.historialRepository.find({
+        where: { usuario_id: actor.id },
+        loadEagerRelations: false,
+      }),
+    ]);
+
+    const principalPlanId =
+      usuario?.plan_estudio_id ?? actor.plan_estudio_id ?? null;
+    const planIds = new Set<number>();
+
+    if (principalPlanId !== null) {
+      planIds.add(principalPlanId);
+    }
+
+    const asignaturasSinPlan = new Set<number>();
+    for (const h of historial) {
+      if (h.plan_estudio_id !== null && h.plan_estudio_id !== undefined) {
+        planIds.add(h.plan_estudio_id);
+      } else {
+        asignaturasSinPlan.add(h.asignatura_id);
+      }
+    }
+
+    if (asignaturasSinPlan.size > 0) {
+      const pas = await this.planAsignaturaRepository.find({
+        where: { asignatura_id: In([...asignaturasSinPlan]) },
+        loadEagerRelations: false,
+      });
+      for (const pa of pas) {
+        planIds.add(pa.plan_estudio_id);
+      }
+    }
+
+    if (planIds.size === 0) {
+      return [];
+    }
+
+    const planes = await this.planEstudioRepository.find({
+      where: { id: In([...planIds]) },
+      relations: { carrera: { facultad: true } },
+      order: { id: 'ASC' },
+    });
+
+    return [...planes].sort((a, b) => {
+      if (principalPlanId !== null) {
+        if (a.id === principalPlanId && b.id !== principalPlanId) return -1;
+        if (b.id === principalPlanId && a.id !== principalPlanId) return 1;
+      }
+      return a.id - b.id;
+    });
+  }
+
   async getMallaPlan(
     planEstudioId: number,
     usuarioId?: number,

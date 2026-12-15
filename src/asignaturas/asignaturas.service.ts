@@ -17,6 +17,7 @@ import { PlanAsignatura } from '../plan-asignaturas/entities/plan-asignatura.ent
 
 export type AsignaturaConEstadisticas = Asignatura & {
   alumnos_cursando: number;
+  alumnos_aprobados: number;
 };
 
 @Injectable()
@@ -31,7 +32,7 @@ export class AsignaturasService {
   ) { }
 
   async findAll(): Promise<AsignaturaConEstadisticas[]> {
-    const [asignaturas, conteos] = await Promise.all([
+    const [asignaturas, conteosCursando, conteosAprobados] = await Promise.all([
       this.asignaturaRepository.find({ order: { id: 'ASC' } }),
       this.historialRepository
         .createQueryBuilder('h')
@@ -40,18 +41,41 @@ export class AsignaturasService {
         .where('h.estado = :estado', { estado: EstadoHistorial.EN_CURSO })
         .groupBy('h.asignatura_id')
         .getRawMany<{ asignatura_id: string | number; total: string | number }>(),
+      this.historialRepository
+        .createQueryBuilder('h')
+        .select('h.asignatura_id', 'asignatura_id')
+        .addSelect('COUNT(DISTINCT h.usuario_id)', 'total')
+        .where('h.estado IN (:...estados)', {
+          estados: [EstadoHistorial.APROBADO, EstadoHistorial.CONVALIDADO],
+        })
+        .groupBy('h.asignatura_id')
+        .getRawMany<{ asignatura_id: string | number; total: string | number }>(),
     ]);
 
-    const conteoPorAsignatura = new Map<number, number>();
-    for (const row of conteos) {
-      conteoPorAsignatura.set(Number(row.asignatura_id), Number(row.total) || 0);
+    const cursandoPorAsignatura = new Map<number, number>();
+    for (const row of conteosCursando) {
+      cursandoPorAsignatura.set(
+        Number(row.asignatura_id),
+        Number(row.total) || 0,
+      );
+    }
+
+    const aprobadosPorAsignatura = new Map<number, number>();
+    for (const row of conteosAprobados) {
+      aprobadosPorAsignatura.set(
+        Number(row.asignatura_id),
+        Number(row.total) || 0,
+      );
     }
 
     return asignaturas.map((asignatura) =>
       Object.assign(
         Object.create(Object.getPrototypeOf(asignatura)) as Asignatura,
         asignatura,
-        { alumnos_cursando: conteoPorAsignatura.get(asignatura.id) ?? 0 },
+        {
+          alumnos_cursando: cursandoPorAsignatura.get(asignatura.id) ?? 0,
+          alumnos_aprobados: aprobadosPorAsignatura.get(asignatura.id) ?? 0,
+        },
       ),
     );
   }

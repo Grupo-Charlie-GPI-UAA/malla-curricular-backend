@@ -19,7 +19,10 @@ import {
   ApiTags,
 } from '@nestjs/swagger';
 import { ALL_ROLES, RoleName } from '../auth/constants/roles.constant';
-import { RequireModule } from '../auth/decorators/require-module.decorator';
+import {
+  AllowCatalogRead,
+  RequireModule,
+} from '../auth/decorators/require-module.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { RolesGuard } from '../auth/guards/roles.guard';
@@ -34,6 +37,17 @@ import { MallaDinamicaService } from './malla-dinamica.service';
 @Controller('malla-dinamica')
 export class MallaDinamicaController {
   constructor(private readonly mallaDinamicaService: MallaDinamicaService) {}
+
+  @Get('mis-planes')
+  @AllowCatalogRead()
+  @Roles(...ALL_ROLES)
+  @ApiOperation({
+    summary:
+      'Listar los planes de estudio asociados al usuario autenticado (plan principal + planes con historial académico)',
+  })
+  getMisPlanes(@Request() req: { user: Usuario }) {
+    return this.mallaDinamicaService.getMisPlanes(req.user);
+  }
 
   @Get('plan/:planEstudioId')
   @Roles(...ALL_ROLES)

@@ -84,7 +84,7 @@ function makePlanAsignatura(
 
 describe('MallaDinamicaService', () => {
   let service: MallaDinamicaService;
-  let planRepo: jest.Mocked<Pick<Repository<PlanEstudio>, 'findOne'>>;
+  let planRepo: jest.Mocked<Pick<Repository<PlanEstudio>, 'find' | 'findOne'>>;
   let planAsigRepo: jest.Mocked<Pick<Repository<PlanAsignatura>, 'find'>>;
   let corrRepo: jest.Mocked<Pick<Repository<Correlativa>, 'find'>>;
   let reqCredRepo: jest.Mocked<Pick<Repository<RequisitoCreditos>, 'find'>>;
@@ -94,7 +94,9 @@ describe('MallaDinamicaService', () => {
       'find' | 'save' | 'insert' | 'update' | 'delete'
     >
   >;
-  let usuarioRepo: jest.Mocked<Pick<Repository<Usuario>, 'existsBy'>>;
+  let usuarioRepo: jest.Mocked<
+    Pick<Repository<Usuario>, 'existsBy' | 'findOne'>
+  >;
 
   let materiasBase: PlanAsignatura[];
   let correlativasBase: Correlativa[];
@@ -120,6 +122,7 @@ describe('MallaDinamicaService', () => {
     ] as RequisitoCreditos[];
 
     planRepo = {
+      find: jest.fn().mockResolvedValue([]),
       findOne: jest.fn().mockResolvedValue(makePlan()),
     } as never;
     planAsigRepo = {
@@ -140,6 +143,7 @@ describe('MallaDinamicaService', () => {
     } as never;
     usuarioRepo = {
       existsBy: jest.fn().mockResolvedValue(true),
+      findOne: jest.fn().mockResolvedValue(null),
     } as never;
 
     service = new MallaDinamicaService(
@@ -417,6 +421,56 @@ describe('MallaDinamicaService', () => {
       await expect(
         service.simular({ plan_estudio_id: 404, asignaturas_aprobadas_ids: [] }),
       ).rejects.toBeInstanceOf(NotFoundException);
+    });
+  });
+
+  describe('getMisPlanes', () => {
+    it('devuelve el plan principal primero seguido de otros planes distintos con historial', async () => {
+      const estudiante = makeActor(15, RoleName.ESTUDIANTE);
+      usuarioRepo.findOne.mockResolvedValueOnce({
+        id: 15,
+        plan_estudio_id: 20,
+      } as Usuario);
+      historialRepo.find.mockResolvedValueOnce([
+        { id: 1, usuario_id: 15, asignatura_id: 1, plan_estudio_id: 10 },
+        { id: 2, usuario_id: 15, asignatura_id: 2, plan_estudio_id: 20 }, // duplicado con plan principal
+      ] as HistorialAcademico[]);
+
+      const plan10 = {
+        id: 10,
+        nombre_plan: 'Plan Anterior',
+        carrera: { id: 1, nombre: 'Carrera A', facultad: { id: 1, nombre: 'FAC 1' } },
+      } as PlanEstudio;
+      const plan20 = {
+        id: 20,
+        nombre_plan: 'Plan Principal',
+        carrera: { id: 2, nombre: 'Carrera B', facultad: { id: 1, nombre: 'FAC 1' } },
+      } as PlanEstudio;
+
+      planRepo.find.mockResolvedValueOnce([plan10, plan20]);
+
+      const planes = await service.getMisPlanes(estudiante);
+
+      expect(planes.map((p) => p.id)).toEqual([20, 10]);
+      expect(planRepo.find).toHaveBeenCalledWith(
+        expect.objectContaining({
+          relations: { carrera: { facultad: true } },
+        }),
+      );
+    });
+
+    it('devuelve arreglo vacío si el usuario no tiene plan principal ni historial', async () => {
+      const estudiante = makeActor(15, RoleName.ESTUDIANTE);
+      usuarioRepo.findOne.mockResolvedValueOnce({
+        id: 15,
+        plan_estudio_id: null,
+      } as Usuario);
+      historialRepo.find.mockResolvedValueOnce([]);
+
+      const planes = await service.getMisPlanes(estudiante);
+
+      expect(planes).toEqual([]);
+      expect(planRepo.find).not.toHaveBeenCalled();
     });
   });
 });

@@ -5,6 +5,13 @@ import { Carrera } from '../carreras/entities/carrera.entity';
 import { CreatePlanEstudioDto } from './dto/create-plan-estudio.dto';
 import { UpdatePlanEstudioDto } from './dto/update-plan-estudio.dto';
 import { PlanEstudio } from './entities/plan-estudio.entity';
+import {
+  crearMetricasVacias,
+  EstadisticasEstudiantesService,
+  MetricasEstudiantes,
+} from './estadisticas-estudiantes.service';
+
+export type PlanEstudioConEstadisticas = PlanEstudio & MetricasEstudiantes;
 
 @Injectable()
 export class PlanesEstudioService {
@@ -13,13 +20,26 @@ export class PlanesEstudioService {
     private readonly planEstudioRepository: Repository<PlanEstudio>,
     @InjectRepository(Carrera)
     private readonly carreraRepository: Repository<Carrera>,
+    private readonly estadisticasEstudiantesService: EstadisticasEstudiantesService,
   ) {}
 
-  async findAll(carreraId?: number): Promise<PlanEstudio[]> {
-    return this.planEstudioRepository.find({
-      where: carreraId !== undefined ? { carrera_id: carreraId } : {},
-      relations: { carrera: true },
-      order: { id: 'ASC' },
+  async findAll(carreraId?: number): Promise<PlanEstudioConEstadisticas[]> {
+    const [planes, resumen] = await Promise.all([
+      this.planEstudioRepository.find({
+        where: carreraId !== undefined ? { carrera_id: carreraId } : {},
+        relations: { carrera: true },
+        order: { id: 'ASC' },
+      }),
+      this.estadisticasEstudiantesService.calcularResumen(),
+    ]);
+
+    return planes.map((plan) => {
+      const metricas = resumen.porPlan.get(plan.id) ?? crearMetricasVacias();
+      return Object.assign(
+        Object.create(Object.getPrototypeOf(plan)) as PlanEstudio,
+        plan,
+        metricas,
+      );
     });
   }
 
