@@ -1,4 +1,4 @@
-import {
+﻿import {
     Column,
     CreateDateColumn,
     Entity,
@@ -24,8 +24,8 @@ export class HistorialAcademico {
     @PrimaryGeneratedColumn()
     id: number;
 
-    @Column({ type: 'varchar', length: 20 })
-    periodo: string;
+    @Column({ type: 'varchar', length: 20, nullable: true, default: '2026/Otoño' })
+  periodo: string;
 
     @Column({
         type: 'numeric',
