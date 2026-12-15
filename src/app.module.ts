@@ -17,6 +17,8 @@ import { PrerrequisitosModule } from './prerrequisitos/prerrequisitos.module';
 import { RolesModule } from './roles/roles.module';
 import { UsuariosModule } from './usuarios/usuarios.module';
 import { HistorialAcademicoModule } from './historial-academico/historial-academico.module';
+import { InformesModule } from './informes/informes.module';
+import { MallaDinamicaModule } from './malla-dinamica/malla-dinamica.module';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -81,6 +83,8 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     PrerrequisitosModule,
     DatabaseModule,
     HistorialAcademicoModule,
+    MallaDinamicaModule,
+    InformesModule,
   ],
   controllers: [AppController],
   providers: [AppService],
