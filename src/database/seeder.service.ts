@@ -13,6 +13,7 @@ import { Usuario } from '../usuarios/entities/usuario.entity';
 import { seedCohorteEstudiantes } from './seed-cohorte-estudiantes';
 import { seedCorrelativas } from './seed-correlativas';
 import { PlanCargado, seedMallas } from './seed-mallas';
+import { seedRequisitosCreditos } from './seed-requisitos-creditos';
 
 @Injectable()
 export class SeederService implements OnModuleInit {
@@ -35,6 +36,7 @@ export class SeederService implements OnModuleInit {
     await this.seedUsers(rolesMap);
     const { planesCargados } = await seedMallas(this.dataSource, this.logger);
     await seedCorrelativas(this.dataSource, planesCargados, this.logger);
+    await seedRequisitosCreditos(this.dataSource, this.logger);
     await this.assignPlanToDemoEstudiante(planesCargados);
     if (process.env.NODE_ENV !== 'test') {
       await seedCohorteEstudiantes(this.dataSource, this.logger);
